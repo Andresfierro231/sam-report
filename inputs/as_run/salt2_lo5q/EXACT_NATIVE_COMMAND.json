@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/bin/sam-opt",
+    "-i",
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_domain_recovery_study_02/evaluations/f92e28a75606c7891d336c9a/actual/input.i",
+    "Outputs/file_base=sam",
+    "-snes_converged_reason",
+    "-ksp_converged_reason"
+  ],
+  "input_sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+  "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_domain_recovery_study_02/evaluations/f92e28a75606c7891d336c9a/actual/CASE_RECORD.md",
+  "case_source_sha256": {
+    "input.i": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+    "CASE_RECORD.md": "fd0ba95ea76af032754202d126887290161c84a72ff6930c4670bbb48782c5ca",
+    "MODEL_TRANSLATION.json": "3eae51d68f1abfa200b14f5d450a72fa7d82e6f7f3fdd6d57850ceef44c2ccd1",
+    "SOURCE_CHECKS.json": "f072c2d458db5c00365c6d9aeb22b13f30089ca30d967ce9221e5b622b60cde0",
+    "SOURCE_GEOMETRY.json": "241c80d347f673e119bb0de9182dacc188d36c412fe6a8df44b193e8e12e09a9",
+    "model_parameters.json": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+    "DIMENSIONS_AND_RESISTANCE.json": "6f9269ead44cd671b0ee9657dac7caef319daa169b7019832d874b1c7a0f7cf6"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "status": "DESCRIPTIVE_RECEIVED_JSON_TABLE_EXPORT_ONLY",
+  "cases": [
+    {
+      "case_id": "salt_1",
+      "case_use": "training_nominal",
+      "CFD_instantaneous_time_s": "7884",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -148.631958637465,
+        "sum_Q_CFD_W": -147.3652726017807,
+        "sum_Delta_SAM_minus_CFD_W": -1.2666860356843204,
+        "mean_absolute_difference_W": 0.2513463004536333,
+        "max_absolute_difference_W": 0.7757259645332333
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 13.0303678520865,
+        "sum_Q_CFD_W": 20.648981006788297,
+        "sum_Delta_SAM_minus_CFD_W": -7.618613154701798,
+        "mean_absolute_difference_W": 1.9046532886754495,
+        "max_absolute_difference_W": 4.3830503751608045
+      }
+    },
+    {
+      "case_id": "salt_2",
+      "case_use": "training_nominal",
+      "CFD_instantaneous_time_s": "7915",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -152.01747809827089,
+        "sum_Q_CFD_W": -159.89502605908024,
+        "sum_Delta_SAM_minus_CFD_W": 7.8775479608093555,
+        "mean_absolute_difference_W": 0.4923467475505847,
+        "max_absolute_difference_W": 1.9120947904350034
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 15.669436135163023,
+        "sum_Q_CFD_W": 23.418021232647213,
+        "sum_Delta_SAM_minus_CFD_W": -7.748585097484189,
+        "mean_absolute_difference_W": 1.9371462743710472,
+        "max_absolute_difference_W": 4.725852990712122
+      }
+    },
+    {
+      "case_id": "salt_3",
+      "case_use": "training_nominal",
+      "CFD_instantaneous_time_s": "7618",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -168.07898553561952,
+        "sum_Q_CFD_W": -177.00113854266237,
+        "sum_Delta_SAM_minus_CFD_W": 8.922153007042857,
+        "mean_absolute_difference_W": 0.5576345629401785,
+        "max_absolute_difference_W": 2.0361233296282517
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 17.31216740561616,
+        "sum_Q_CFD_W": 25.945193859718767,
+        "sum_Delta_SAM_minus_CFD_W": -8.633026454102607,
+        "mean_absolute_difference_W": 2.158256613525652,
+        "max_absolute_difference_W": 5.239670804669249
+      }
+    },
+    {
+      "case_id": "salt_4",
+      "case_use": "training_nominal",
+      "CFD_instantaneous_time_s": "10000",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -188.6404253461352,
+        "sum_Q_CFD_W": -198.59516613178897,
+        "sum_Delta_SAM_minus_CFD_W": 9.954740785653765,
+        "mean_absolute_difference_W": 0.6221712991033603,
+        "max_absolute_difference_W": 2.1406008277195987
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 19.41619867212875,
+        "sum_Q_CFD_W": 29.289126039617937,
+        "sum_Delta_SAM_minus_CFD_W": -9.872927367489186,
+        "mean_absolute_difference_W": 2.4682318418722966,
+        "max_absolute_difference_W": 5.916973227641781
+      }
+    },
+    {
+      "case_id": "salt2_lo5q",
+      "case_use": "retrospective_test",
+      "CFD_instantaneous_time_s": "10275",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -144.6758099061794,
+        "sum_Q_CFD_W": -149.4027796282493,
+        "sum_Delta_SAM_minus_CFD_W": 4.7269697220698905,
+        "mean_absolute_difference_W": 0.32021011416567835,
+        "max_absolute_difference_W": 1.0205197264437285
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 15.14536888536524,
+        "sum_Q_CFD_W": 23.023381466317023,
+        "sum_Delta_SAM_minus_CFD_W": -7.8780125809517845,
+        "mean_absolute_difference_W": 1.9695031452379461,
+        "max_absolute_difference_W": 4.721065500542528
+      }
+    },
+    {
+      "case_id": "salt2_hi5q",
+      "case_use": "retrospective_test",
+      "CFD_instantaneous_time_s": "9780",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -159.35131829093604,
+        "sum_Q_CFD_W": -170.6973722711659,
+        "sum_Delta_SAM_minus_CFD_W": 11.346053980229877,
+        "mean_absolute_difference_W": 0.7091283737643673,
+        "max_absolute_difference_W": 2.9178856861243556
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 16.18554375341558,
+        "sum_Q_CFD_W": 23.742589203752978,
+        "sum_Delta_SAM_minus_CFD_W": -7.5570454503374,
+        "mean_absolute_difference_W": 1.88926136258435,
+        "max_absolute_difference_W": 4.6962328201708745
+      }
+    },
+    {
+      "case_id": "salt2_lo10q",
+      "case_use": "retrospective_test",
+      "CFD_instantaneous_time_s": "14805",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -137.3261302711113,
+        "sum_Q_CFD_W": -141.0934736426536,
+        "sum_Delta_SAM_minus_CFD_W": 3.767343371542321,
+        "mean_absolute_difference_W": 0.2710491099687917,
+        "max_absolute_difference_W": 0.9712865166147084
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 14.612785276889502,
+        "sum_Q_CFD_W": 22.284823528936695,
+        "sum_Delta_SAM_minus_CFD_W": -7.672038252047194,
+        "mean_absolute_difference_W": 1.9180095630117986,
+        "max_absolute_difference_W": 4.57604119685844
+      }
+    },
+    {
+      "case_id": "salt2_hi10q",
+      "case_use": "retrospective_test",
+      "CFD_instantaneous_time_s": "13765",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -166.67757683960352,
+        "sum_Q_CFD_W": -177.11776659078507,
+        "sum_Delta_SAM_minus_CFD_W": 10.44018975118157,
+        "mean_absolute_difference_W": 0.6525118594488482,
+        "max_absolute_difference_W": 2.550098201629689
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 16.69407252680881,
+        "sum_Q_CFD_W": 24.79051577434467,
+        "sum_Delta_SAM_minus_CFD_W": -8.09644324753586,
+        "mean_absolute_difference_W": 2.024110811883965,
+        "max_absolute_difference_W": 4.960914964918609
+      }
+    },
+    {
+      "case_id": "salt4_lo10q",
+      "case_use": "retrospective_test",
+      "CFD_instantaneous_time_s": "15390",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -170.3981780109286,
+        "sum_Q_CFD_W": -176.7314789421959,
+        "sum_Delta_SAM_minus_CFD_W": 6.3333009312673045,
+        "mean_absolute_difference_W": 0.40495923606084694,
+        "max_absolute_difference_W": 1.1795566373085542
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 18.09682501369335,
+        "sum_Q_CFD_W": 27.484039162721025,
+        "sum_Delta_SAM_minus_CFD_W": -9.387214149027677,
+        "mean_absolute_difference_W": 2.3468035372569194,
+        "max_absolute_difference_W": 5.615436096368387
+      }
+    },
+    {
+      "case_id": "salt4_hi10q",
+      "case_use": "retrospective_test",
+      "CFD_instantaneous_time_s": "15650",
+      "inner": {
+        "rows": 16,
+        "sum_Q_SAM_W": -206.83762445320983,
+        "sum_Q_CFD_W": -219.96618362826246,
+        "sum_Delta_SAM_minus_CFD_W": 13.128559175052628,
+        "mean_absolute_difference_W": 0.8205349484407892,
+        "max_absolute_difference_W": 2.918215020388409
+      },
+      "direct_cap": {
+        "rows": 4,
+        "sum_Q_SAM_W": 20.69072993217203,
+        "sum_Q_CFD_W": 31.285309257653637,
+        "sum_Delta_SAM_minus_CFD_W": -10.594579325481607,
+        "mean_absolute_difference_W": 2.648644831370402,
+        "max_absolute_difference_W": 6.226906254200797
+      }
+    }
+  ],
+  "rows": 200,
+  "statistics_role": "Differences between supplied SAM steady and CFD instantaneous compact heat quantities; not physical errors, fitting objective, model ranking or acceptance score.",
+  "combined_inner_plus_cap_budget": null,
+  "physical_validation": false,
+  "native_wall_fidelity": false,
+  "calibration_admission": false,
+  "new_native_calls": 0
+}

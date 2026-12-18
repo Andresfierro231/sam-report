@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-18T04:55:01.424473+00:00",
+  "status": "BASELINE_RETAINED_AXIAL_EXTENSION_REQUIREMENTS_RECORDED",
+  "owner": "mainSAM",
+  "decision": "No direct full-model dim_wall=2 trial using current radial-equivalent conductivity tables",
+  "reason": "Radial common-temperature resistance equivalence does not qualify axial conductivity/geometry/connectivity; inspect directional operator or define a supported new conservative model first.",
+  "source_note": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/coordination/2026/12/14/thermal_model_next_step_01/2026-12-17/native_axial_transport_source_01/AXIAL_PROPERTY_COMPATIBILITY.md",
+  "next_candidate": "Separate small constant-solid-property cylindrical native dimension diagnostic source PREP, independently reviewed before any runtime",
+  "new_native_calls": 0,
+  "existing_model_inputs_changed": false,
+  "scientific_goal_complete": false
+}

@@ -1,0 +1,1389 @@
+{
+  "status": "SOURCE_ONLY_UNLUMPING_RESOLUTION_INVENTORY_NOT_ARCHITECTURE_SELECTION",
+  "representative_case": "salt_3",
+  "source_files": {
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/SOURCE_GEOMETRY.json": {
+      "sha256": "8ab516eb2b922297f016e0a59b7779cbacd523d3dc81c49fd2a61b752157d2a7",
+      "identity": [
+        50,
+        16837485107283655993,
+        132536,
+        1796982170000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/MODEL_TRANSLATION.json": {
+      "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5",
+      "identity": [
+        50,
+        2807019990319525568,
+        229560,
+        1796982170000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/DIMENSIONS_AND_RESISTANCE.json": {
+      "sha256": "3bab903ec086edbae87b2b5a375ad0c9d196a1ed096f02e9fa232ccd00e485e7",
+      "identity": [
+        50,
+        10457374450829437779,
+        198235,
+        1796982170000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/final_ten_case_heat_comparison_01/DIRECT_CAP_SOURCE_AUDIT.json": {
+      "sha256": "2cecb6eabefb87835380ffbe868760b150325541cb4875179b8cfa799b6643a4",
+      "identity": [
+        50,
+        8371834956413814305,
+        16128,
+        1797020381000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/sam_base.i": {
+      "sha256": "f59d1e233b2256ef84fb24d97c93938dfc7d1b65d37190be87ae4456a0164898",
+      "identity": [
+        50,
+        9237756346390248466,
+        317625,
+        1796982169000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/input.i": {
+      "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee",
+      "identity": [
+        50,
+        7355289266257565500,
+        309662,
+        1796982170000000000
+      ]
+    }
+  },
+  "source_file_count": 6,
+  "per_file_cap_B": 2097152,
+  "source_first_late_all_equal": true,
+  "actual_retained_expanded_input_ref": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/input.i",
+    "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee"
+  },
+  "shared_base_ref": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/sam_base.i",
+    "sha256": "f59d1e233b2256ef84fb24d97c93938dfc7d1b65d37190be87ae4456a0164898"
+  },
+  "cap_stub_to_four_core_sinks": [
+    {
+      "stub": "junction_upper_left_upper_stub",
+      "SAM_core_sink": "pipe_05",
+      "attached_source_cells": [
+        16
+      ],
+      "source_aux_variable": "pipe_05_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1644,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_05_endcap_qvol",
+          "block": "pipe_05",
+          "coupled_variables": "'temperature'",
+          "expression": "'-1149.5747793860805*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 69.31170592176291,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000386841,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_upper_left",
+        "junction_upper_left_upper_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    },
+    {
+      "stub": "junction_upper_right_right_stub",
+      "SAM_core_sink": "pipe_15",
+      "attached_source_cells": [
+        41
+      ],
+      "source_aux_variable": "pipe_15_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1652,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_15_endcap_qvol",
+          "block": "pipe_15",
+          "coupled_variables": "'temperature'",
+          "expression": "'-3351.6577342681853*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 84.46180608120984,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000505262,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_upper_right",
+        "junction_upper_right_right_extension",
+        "junction_upper_right_upper_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    },
+    {
+      "stub": "junction_upper_right_upper_stub",
+      "SAM_core_sink": "pipe_15",
+      "attached_source_cells": [
+        41
+      ],
+      "source_aux_variable": "pipe_15_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1652,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_15_endcap_qvol",
+          "block": "pipe_15",
+          "coupled_variables": "'temperature'",
+          "expression": "'-3351.6577342681853*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 91.77123670541864,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000386841,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_upper_right",
+        "junction_upper_right_right_extension",
+        "junction_upper_right_upper_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    },
+    {
+      "stub": "junction_lower_right_lower_stub",
+      "SAM_core_sink": "pipe_19",
+      "attached_source_cells": [
+        55
+      ],
+      "source_aux_variable": "pipe_19_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1660,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_19_endcap_qvol",
+          "block": "pipe_19",
+          "coupled_variables": "'temperature'",
+          "expression": "'-2820.6494186040541*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 65.94799399143895,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000386841,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_lower_right",
+        "junction_lower_right_lower_extension",
+        "junction_lower_right_right_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    },
+    {
+      "stub": "junction_lower_right_right_stub",
+      "SAM_core_sink": "pipe_19",
+      "attached_source_cells": [
+        55
+      ],
+      "source_aux_variable": "pipe_19_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1660,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_19_endcap_qvol",
+          "block": "pipe_19",
+          "coupled_variables": "'temperature'",
+          "expression": "'-2820.6494186040541*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 79.78060863062345,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000505262,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_lower_right",
+        "junction_lower_right_lower_extension",
+        "junction_lower_right_right_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    },
+    {
+      "stub": "junction_lower_left_left_stub",
+      "SAM_core_sink": "pipe_29",
+      "attached_source_cells": [
+        80
+      ],
+      "source_aux_variable": "pipe_29_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1668,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_29_endcap_qvol",
+          "block": "pipe_29",
+          "coupled_variables": "'temperature'",
+          "expression": "'-3185.5452918861756*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 80.28924498719647,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000505262,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_lower_left",
+        "junction_lower_left_left_extension",
+        "junction_lower_left_lower_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    },
+    {
+      "stub": "junction_lower_left_lower_stub",
+      "SAM_core_sink": "pipe_29",
+      "attached_source_cells": [
+        80
+      ],
+      "source_aux_variable": "pipe_29_endcap_qvol",
+      "source_aux_kernel": {
+        "first_line": 1668,
+        "values": {
+          "type": "ParsedAux",
+          "variable": "pipe_29_endcap_qvol",
+          "block": "pipe_29",
+          "coupled_variables": "'temperature'",
+          "expression": "'-3185.5452918861756*(temperature-299.78999999999996)'",
+          "execute_on": "'INITIAL LINEAR'"
+        }
+      },
+      "current_beta_from_audit": 0.4214328637393796,
+      "declared_external_h_W_m2K": 87.29542952374743,
+      "declared_Ta_K": 299.78999999999996,
+      "declared_area_m2_reference_only": 0.000386841,
+      "independent_branch_fluid_length_m": null,
+      "independent_branch_fluid_ID_m": null,
+      "independent_branch_OD_m": null,
+      "physical_stub_plane_or_normal": null,
+      "cofolded_sidewall_patch_set": [
+        "junction_lower_left",
+        "junction_lower_left_left_extension",
+        "junction_lower_left_lower_extension"
+      ],
+      "one_to_one_stub_to_sidewall_branch_connection_qualified": false,
+      "source_internal_radius_zero_is_not_physical_cap_radius": true
+    }
+  ],
+  "folded_core_and_sidewall_paths": [
+    {
+      "section": "pipe_05",
+      "core_component_source": {
+        "first_line": 977,
+        "values": {
+          "type": "PBPipe",
+          "input_parameters": "wall_stack_00",
+          "position": "'-1.9882178915208296e-17 0 0.9313944019'",
+          "orientation": "'7.6709057519043536e-16 0.70716364351369998 0.70704991428641639'",
+          "length": "0.025629163845226552",
+          "n_elems": "2",
+          "WF_user_option": "User",
+          "User_defined_WF_parameters": "'0 64 -1'",
+          "fluid_conduction": "false",
+          "heat_source_var": "pipe_05_endcap_qvol",
+          "HS_BC_type": "Convective",
+          "T_amb": "299.78999999999996",
+          "h_amb": "31.071420860773632",
+          "heat_source_solid": "'0 0'",
+          "material_wall": "'pipe_05_equivalent_layer_0 pipe_05_equivalent_layer_1'"
+        }
+      },
+      "core_source_cells": [
+        {
+          "source_cell_index": 16,
+          "D_m": 0.022098,
+          "corner": "upper_left",
+          "development_group": "upper_left",
+          "kind": "corner",
+          "length_m": 0.025629163845226552,
+          "name": "upper_left",
+          "span": "junction",
+          "xyz0": [
+            0.0,
+            0.9313944019,
+            -1.9882178915208296e-17
+          ],
+          "xyz1": [
+            0.018124012885,
+            0.9495155,
+            -2.2228887952355223e-19
+          ]
+        }
+      ],
+      "translation_frame": "Rigid permutation CFD (x,y,z) -> SAM (z,x,y); gravity transformed consistently.",
+      "SAM_position_m": [
+        -1.9882178915208296e-17,
+        0.0,
+        0.9313944019
+      ],
+      "SAM_orientation": [
+        7.670905751904354e-16,
+        0.7071636435137,
+        0.7070499142864164
+      ],
+      "SAM_attached_core_length_m": 0.025629163845226552,
+      "SAM_core_diameter_m": 0.022098,
+      "core_dimensions_are_not_branch_dimensions": true,
+      "selected_stack": {
+        "name": "wall_stack_00",
+        "radius_i": 0.011049,
+        "Dh": 0.022098,
+        "A": 0.000383526890928896,
+        "wall_thickness": [
+          0.006096001,
+          0.035559999999999994
+        ],
+        "material_wall": [
+          "cfd_material_00",
+          "cfd_material_01"
+        ],
+        "n_wall_elems": [
+          2,
+          8
+        ]
+      },
+      "declared_outer_diameter_m": null,
+      "OD_not_explicitly_named_in_selected_sources": true,
+      "primary_patch": "junction_upper_left_upper_extension",
+      "original_source_patches": [
+        "junction_upper_left",
+        "junction_upper_left_upper_extension",
+        "junction_upper_left_upper_stub"
+      ],
+      "layered_sidewall_paths": [
+        {
+          "patch": "junction_upper_left",
+          "attached_core_source_cell": 16,
+          "declared_source_area_m2": 0.002687301,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 4.782055063313091,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_upper_left_upper_extension",
+          "attached_core_source_cell": 16,
+          "declared_source_area_m2": 0.010633262,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 3.990595080780509,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        }
+      ],
+      "equivalent_conductivity": {
+        "primary_wall_replaces_parallel_patch_stacks": true,
+        "native_material_functions": [
+          {
+            "material_block": "MaterialProperties/pipe_05_equivalent_layer_0",
+            "source_line": 464,
+            "k_function": "pipe_05_equivalent_layer_0_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 81,
+            "rho_reference": "cfd_material_00_rho",
+            "Cp_reference": "cfd_material_00_Cp",
+            "k_table_values_not_evaluated": true
+          },
+          {
+            "material_block": "MaterialProperties/pipe_05_equivalent_layer_1",
+            "source_line": 470,
+            "k_function": "pipe_05_equivalent_layer_1_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 86,
+            "rho_reference": "cfd_material_01_rho",
+            "Cp_reference": "cfd_material_01_Cp",
+            "k_table_values_not_evaluated": true
+          }
+        ],
+        "factor_table_ref": {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/MODEL_TRANSLATION.json",
+          "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5",
+          "selector": "sections[?name=pipe_05].equivalent_conductivity_factor"
+        },
+        "factor_role": "Declared common-temperature parallel-radial-resistance reduction; not intrinsic material k or a transport/state model for an explicit branch",
+        "tables_not_evaluated": true
+      },
+      "already_aggregated_exterior": {
+        "convection_UA_W_K": 0.2637103925802055,
+        "native_h_amb_W_m2K": 31.07142086077363,
+        "radiation_mode": "NONLINEAR_NATIVE_T4",
+        "radiation_area_m2": 0.06354061781478532,
+        "radiation_emissivity": 0.9499999999999998,
+        "radiation_RZ_multiplier_m": 2.4792310119247136
+      },
+      "existing_in_out_connections": {
+        "join_06": {
+          "first_line": 1438,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_04(out)'",
+            "outputs": "'pipe_05(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        },
+        "join_07": {
+          "first_line": 1445,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_05(out)'",
+            "outputs": "'pipe_06(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        }
+      },
+      "unlumping_bookkeeping": [
+        "Repartition any explicitly relocated sidewall out of parent parallel-resistance/equivalent-k reduction; retain remaining paths without duplicateconductance.",
+        "Repartition associated convectionUA/radiationarea/source allocations between parent and branch rather than retaining both copies.",
+        "If explicitbranch/end-boundary replaces currentcap sink, remove or replace its ParsedAux fluid source; do not apply both oldbeta sink and the same explicittransfer.",
+        "No new table/property evaluation or architecture selected in this inventory."
+      ]
+    },
+    {
+      "section": "pipe_15",
+      "core_component_source": {
+        "first_line": 1141,
+        "values": {
+          "type": "PBPipe",
+          "input_parameters": "wall_stack_00",
+          "position": "'2.445177673258657e-18 0.86939534429999998 0.7040899028210762'",
+          "orientation": "'-4.5748585202368458e-15 0.70714225457798696 -0.70707130601542689'",
+          "length": "0.025629939041367886",
+          "n_elems": "2",
+          "WF_user_option": "User",
+          "User_defined_WF_parameters": "'0 64 -1'",
+          "fluid_conduction": "false",
+          "heat_source_var": "pipe_15_endcap_qvol",
+          "HS_BC_type": "Convective",
+          "T_amb": "299.78999999999996",
+          "h_amb": "25.50097804959556",
+          "heat_source_solid": "'0 0'",
+          "material_wall": "'pipe_15_equivalent_layer_0 pipe_15_equivalent_layer_1'"
+        }
+      },
+      "core_source_cells": [
+        {
+          "source_cell_index": 41,
+          "D_m": 0.022098,
+          "corner": "upper_right",
+          "development_group": "upper_right",
+          "kind": "corner",
+          "length_m": 0.025629939041367886,
+          "name": "upper_right",
+          "span": "junction",
+          "xyz0": [
+            0.8693953443,
+            0.7040899028210762,
+            2.445177673258657e-18
+          ],
+          "xyz1": [
+            0.8875193571784092,
+            0.6859677083500004,
+            -1.148081673232942e-16
+          ]
+        }
+      ],
+      "translation_frame": "Rigid permutation CFD (x,y,z) -> SAM (z,x,y); gravity transformed consistently.",
+      "SAM_position_m": [
+        2.445177673258657e-18,
+        0.8693953443,
+        0.7040899028210762
+      ],
+      "SAM_orientation": [
+        -4.574858520236846e-15,
+        0.707142254577987,
+        -0.7070713060154269
+      ],
+      "SAM_attached_core_length_m": 0.025629939041367886,
+      "SAM_core_diameter_m": 0.022098,
+      "core_dimensions_are_not_branch_dimensions": true,
+      "selected_stack": {
+        "name": "wall_stack_00",
+        "radius_i": 0.011049,
+        "Dh": 0.022098,
+        "A": 0.000383526890928896,
+        "wall_thickness": [
+          0.006096001,
+          0.035559999999999994
+        ],
+        "material_wall": [
+          "cfd_material_00",
+          "cfd_material_01"
+        ],
+        "n_wall_elems": [
+          2,
+          8
+        ]
+      },
+      "declared_outer_diameter_m": null,
+      "OD_not_explicitly_named_in_selected_sources": true,
+      "primary_patch": "junction_upper_right_upper_extension",
+      "original_source_patches": [
+        "junction_upper_right",
+        "junction_upper_right_right_extension",
+        "junction_upper_right_right_stub",
+        "junction_upper_right_upper_extension",
+        "junction_upper_right_upper_stub"
+      ],
+      "layered_sidewall_paths": [
+        {
+          "patch": "junction_upper_right",
+          "attached_core_source_cell": 41,
+          "declared_source_area_m2": 0.00292452,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 4.477204852890221,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_upper_right_right_extension",
+          "attached_core_source_cell": 41,
+          "declared_source_area_m2": 0.002183347,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 3.773006444474124,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_upper_right_upper_extension",
+          "attached_core_source_cell": 41,
+          "declared_source_area_m2": 0.005316631,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 4.522142308730042,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        }
+      ],
+      "equivalent_conductivity": {
+        "primary_wall_replaces_parallel_patch_stacks": true,
+        "native_material_functions": [
+          {
+            "material_block": "MaterialProperties/pipe_15_equivalent_layer_0",
+            "source_line": 560,
+            "k_function": "pipe_15_equivalent_layer_0_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 161,
+            "rho_reference": "cfd_material_00_rho",
+            "Cp_reference": "cfd_material_00_Cp",
+            "k_table_values_not_evaluated": true
+          },
+          {
+            "material_block": "MaterialProperties/pipe_15_equivalent_layer_1",
+            "source_line": 566,
+            "k_function": "pipe_15_equivalent_layer_1_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 166,
+            "rho_reference": "cfd_material_01_rho",
+            "Cp_reference": "cfd_material_01_Cp",
+            "k_table_values_not_evaluated": true
+          }
+        ],
+        "factor_table_ref": {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/MODEL_TRANSLATION.json",
+          "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5",
+          "selector": "sections[?name=pipe_15].equivalent_conductivity_factor"
+        },
+        "factor_role": "Declared common-temperature parallel-radial-resistance reduction; not intrinsic material k or a transport/state model for an explicit branch",
+        "tables_not_evaluated": true
+      },
+      "already_aggregated_exterior": {
+        "convection_UA_W_K": 0.21643929215839863,
+        "native_h_amb_W_m2K": 25.50097804959556,
+        "radiation_mode": "NONLINEAR_NATIVE_T4",
+        "radiation_area_m2": 0.04972605462163978,
+        "radiation_emissivity": 0.9499999999999998,
+        "radiation_RZ_multiplier_m": 1.940155009396615
+      },
+      "existing_in_out_connections": {
+        "join_16": {
+          "first_line": 1508,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_14(out)'",
+            "outputs": "'pipe_15(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        },
+        "join_17": {
+          "first_line": 1515,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_15(out)'",
+            "outputs": "'pipe_16(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        }
+      },
+      "unlumping_bookkeeping": [
+        "Repartition any explicitly relocated sidewall out of parent parallel-resistance/equivalent-k reduction; retain remaining paths without duplicateconductance.",
+        "Repartition associated convectionUA/radiationarea/source allocations between parent and branch rather than retaining both copies.",
+        "If explicitbranch/end-boundary replaces currentcap sink, remove or replace its ParsedAux fluid source; do not apply both oldbeta sink and the same explicittransfer.",
+        "No new table/property evaluation or architecture selected in this inventory."
+      ]
+    },
+    {
+      "section": "pipe_19",
+      "core_component_source": {
+        "first_line": 1209,
+        "values": {
+          "type": "PBPipe",
+          "input_parameters": "wall_stack_00",
+          "position": "'1.1908105356040277e-16 0.88751935717840924 -0.22730340275000044'",
+          "orientation": "'-4.7271420043730829e-15 -0.70747356122331806 -0.70673981080026615'",
+          "length": "0.025641960664990714",
+          "n_elems": "2",
+          "WF_user_option": "User",
+          "User_defined_WF_parameters": "'0 64 -1'",
+          "fluid_conduction": "false",
+          "heat_source_var": "pipe_19_endcap_qvol",
+          "HS_BC_type": "Convective",
+          "T_amb": "299.78999999999996",
+          "h_amb": "21.592421564325559",
+          "heat_source_solid": "'0 0'",
+          "material_wall": "'pipe_19_equivalent_layer_0 pipe_19_equivalent_layer_1'"
+        }
+      },
+      "core_source_cells": [
+        {
+          "source_cell_index": 55,
+          "D_m": 0.022098,
+          "corner": "lower_right",
+          "development_group": "lower_right",
+          "kind": "corner",
+          "length_m": 0.025641960664990714,
+          "name": "lower_right",
+          "span": "junction",
+          "xyz0": [
+            0.8875193571784092,
+            -0.22730340275000044,
+            1.1908105356040277e-16
+          ],
+          "xyz1": [
+            0.86937834795,
+            -0.24542559717892384,
+            -2.1321357735571934e-18
+          ]
+        }
+      ],
+      "translation_frame": "Rigid permutation CFD (x,y,z) -> SAM (z,x,y); gravity transformed consistently.",
+      "SAM_position_m": [
+        1.1908105356040277e-16,
+        0.8875193571784092,
+        -0.22730340275000044
+      ],
+      "SAM_orientation": [
+        -4.727142004373083e-15,
+        -0.7074735612233181,
+        -0.7067398108002662
+      ],
+      "SAM_attached_core_length_m": 0.025641960664990714,
+      "SAM_core_diameter_m": 0.022098,
+      "core_dimensions_are_not_branch_dimensions": true,
+      "selected_stack": {
+        "name": "wall_stack_00",
+        "radius_i": 0.011049,
+        "Dh": 0.022098,
+        "A": 0.000383526890928896,
+        "wall_thickness": [
+          0.006096001,
+          0.035559999999999994
+        ],
+        "material_wall": [
+          "cfd_material_00",
+          "cfd_material_01"
+        ],
+        "n_wall_elems": [
+          2,
+          8
+        ]
+      },
+      "declared_outer_diameter_m": null,
+      "OD_not_explicitly_named_in_selected_sources": true,
+      "primary_patch": "junction_lower_right_lower_extension",
+      "original_source_patches": [
+        "junction_lower_right",
+        "junction_lower_right_lower_extension",
+        "junction_lower_right_lower_stub",
+        "junction_lower_right_right_extension",
+        "junction_lower_right_right_stub"
+      ],
+      "layered_sidewall_paths": [
+        {
+          "patch": "junction_lower_right",
+          "attached_core_source_cell": 55,
+          "declared_source_area_m2": 0.00292452,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 4.424167894759508,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_lower_right_lower_extension",
+          "attached_core_source_cell": 55,
+          "declared_source_area_m2": 0.003544421,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 4.899832376164366,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_lower_right_right_extension",
+          "attached_core_source_cell": 55,
+          "declared_source_area_m2": 0.002183347,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 3.724506149106734,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        }
+      ],
+      "equivalent_conductivity": {
+        "primary_wall_replaces_parallel_patch_stacks": true,
+        "native_material_functions": [
+          {
+            "material_block": "MaterialProperties/pipe_19_equivalent_layer_0",
+            "source_line": 608,
+            "k_function": "pipe_19_equivalent_layer_0_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 201,
+            "rho_reference": "cfd_material_00_rho",
+            "Cp_reference": "cfd_material_00_Cp",
+            "k_table_values_not_evaluated": true
+          },
+          {
+            "material_block": "MaterialProperties/pipe_19_equivalent_layer_1",
+            "source_line": 614,
+            "k_function": "pipe_19_equivalent_layer_1_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 206,
+            "rho_reference": "cfd_material_01_rho",
+            "Cp_reference": "cfd_material_01_Cp",
+            "k_table_values_not_evaluated": true
+          }
+        ],
+        "factor_table_ref": {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/MODEL_TRANSLATION.json",
+          "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5",
+          "selector": "sections[?name=pipe_19].equivalent_conductivity_factor"
+        },
+        "factor_role": "Declared common-temperature parallel-radial-resistance reduction; not intrinsic material k or a transport/state model for an explicit branch",
+        "tables_not_evaluated": true
+      },
+      "already_aggregated_exterior": {
+        "convection_UA_W_K": 0.18335141864604426,
+        "native_h_amb_W_m2K": 21.59242156432556,
+        "radiation_mode": "NONLINEAR_NATIVE_T4",
+        "radiation_area_m2": 0.04127240905894542,
+        "radiation_emissivity": 0.95,
+        "radiation_RZ_multiplier_m": 1.6095652589973415
+      },
+      "existing_in_out_connections": {
+        "join_20": {
+          "first_line": 1536,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_18(out)'",
+            "outputs": "'pipe_19(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        },
+        "join_21": {
+          "first_line": 1543,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_19(out)'",
+            "outputs": "'pipe_20(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        }
+      },
+      "unlumping_bookkeeping": [
+        "Repartition any explicitly relocated sidewall out of parent parallel-resistance/equivalent-k reduction; retain remaining paths without duplicateconductance.",
+        "Repartition associated convectionUA/radiationarea/source allocations between parent and branch rather than retaining both copies.",
+        "If explicitbranch/end-boundary replaces currentcap sink, remove or replace its ParsedAux fluid source; do not apply both oldbeta sink and the same explicittransfer.",
+        "No new table/property evaluation or architecture selected in this inventory."
+      ]
+    },
+    {
+      "section": "pipe_29",
+      "core_component_source": {
+        "first_line": 1379,
+        "values": {
+          "type": "PBPipe",
+          "input_parameters": "wall_stack_00",
+          "position": "'0 0.01814100926 -2.3259662984815035e-18'",
+          "orientation": "'-1.0275313905625297e-16 -0.70747356152519469 0.7067398104980761'",
+          "length": "0.02564196069870232",
+          "n_elems": "2",
+          "WF_user_option": "User",
+          "User_defined_WF_parameters": "'0 64 -1'",
+          "fluid_conduction": "false",
+          "heat_source_var": "pipe_29_endcap_qvol",
+          "HS_BC_type": "Convective",
+          "T_amb": "299.78999999999996",
+          "h_amb": "18.092778191215928",
+          "heat_source_solid": "'0 0'",
+          "material_wall": "'pipe_29_equivalent_layer_0 pipe_29_equivalent_layer_1'"
+        }
+      },
+      "core_source_cells": [
+        {
+          "source_cell_index": 80,
+          "D_m": 0.022098,
+          "corner": "lower_left",
+          "development_group": "lower_left",
+          "kind": "corner",
+          "length_m": 0.02564196069870232,
+          "name": "lower_left",
+          "span": "junction",
+          "xyz0": [
+            0.01814100926,
+            -2.3259662984815035e-18,
+            0.0
+          ],
+          "xyz1": [
+            2.9632402004274983e-19,
+            0.01812219444499999,
+            -2.634791953348733e-18
+          ]
+        }
+      ],
+      "translation_frame": "Rigid permutation CFD (x,y,z) -> SAM (z,x,y); gravity transformed consistently.",
+      "SAM_position_m": [
+        0.0,
+        0.01814100926,
+        -2.3259662984815035e-18
+      ],
+      "SAM_orientation": [
+        -1.0275313905625297e-16,
+        -0.7074735615251947,
+        0.7067398104980761
+      ],
+      "SAM_attached_core_length_m": 0.02564196069870232,
+      "SAM_core_diameter_m": 0.022098,
+      "core_dimensions_are_not_branch_dimensions": true,
+      "selected_stack": {
+        "name": "wall_stack_00",
+        "radius_i": 0.011049,
+        "Dh": 0.022098,
+        "A": 0.000383526890928896,
+        "wall_thickness": [
+          0.006096001,
+          0.035559999999999994
+        ],
+        "material_wall": [
+          "cfd_material_00",
+          "cfd_material_01"
+        ],
+        "n_wall_elems": [
+          2,
+          8
+        ]
+      },
+      "declared_outer_diameter_m": null,
+      "OD_not_explicitly_named_in_selected_sources": true,
+      "primary_patch": "junction_lower_left",
+      "original_source_patches": [
+        "junction_lower_left",
+        "junction_lower_left_left_extension",
+        "junction_lower_left_left_stub",
+        "junction_lower_left_lower_extension",
+        "junction_lower_left_lower_stub"
+      ],
+      "layered_sidewall_paths": [
+        {
+          "patch": "junction_lower_left",
+          "attached_core_source_cell": 80,
+          "declared_source_area_m2": 0.002924521,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 4.430053787713603,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_lower_left_left_extension",
+          "attached_core_source_cell": 80,
+          "declared_source_area_m2": 0.002183347,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 3.7298904334527156,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        },
+        {
+          "patch": "junction_lower_left_lower_extension",
+          "attached_core_source_cell": 80,
+          "declared_source_area_m2": 0.001910429,
+          "wallpath_internal_radius_m": 0.011049,
+          "layers": [
+            {
+              "layer_index": 0,
+              "thickness_m": 0.006096001,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_00"
+              ],
+              "material_role_not_independently_identified": true
+            },
+            {
+              "layer_index": 1,
+              "thickness_m": 0.035559999999999994,
+              "exact_k_coefficient_matching_material_aliases": [
+                "cfd_material_01"
+              ],
+              "material_role_not_independently_identified": true
+            }
+          ],
+          "declared_h_W_m2K": 5.814527160888802,
+          "ambient_K": 299.78999999999996,
+          "declared_emissivity": 0.95,
+          "radiation_surroundings_K": 299.78999999999996,
+          "declared_source_W": 0.0,
+          "independent_branch_length_m": null,
+          "independent_branch_fluid_ID_m": null,
+          "independent_branch_OD_m": null,
+          "branch_endpoints_or_orientation": null,
+          "geometry_limit": "Wall-path radius/layers are declared; independent branch fluid passage/length/orientation is not established by patch name or area."
+        }
+      ],
+      "equivalent_conductivity": {
+        "primary_wall_replaces_parallel_patch_stacks": true,
+        "native_material_functions": [
+          {
+            "material_block": "MaterialProperties/pipe_29_equivalent_layer_0",
+            "source_line": 758,
+            "k_function": "pipe_29_equivalent_layer_0_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 326,
+            "rho_reference": "cfd_material_00_rho",
+            "Cp_reference": "cfd_material_00_Cp",
+            "k_table_values_not_evaluated": true
+          },
+          {
+            "material_block": "MaterialProperties/pipe_29_equivalent_layer_1",
+            "source_line": 764,
+            "k_function": "pipe_29_equivalent_layer_1_k",
+            "k_function_type": "PiecewiseLinear",
+            "k_table_source_line": 331,
+            "rho_reference": "cfd_material_01_rho",
+            "Cp_reference": "cfd_material_01_Cp",
+            "k_table_values_not_evaluated": true
+          }
+        ],
+        "factor_table_ref": {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/MODEL_TRANSLATION.json",
+          "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5",
+          "selector": "sections[?name=pipe_29].equivalent_conductivity_factor"
+        },
+        "factor_role": "Declared common-temperature parallel-radial-resistance reduction; not intrinsic material k or a transport/state model for an explicit branch",
+        "tables_not_evaluated": true
+      },
+      "already_aggregated_exterior": {
+        "convection_UA_W_K": 0.1536342991028754,
+        "native_h_amb_W_m2K": 18.092778191215928,
+        "radiation_mode": "NONLINEAR_NATIVE_T4",
+        "radiation_area_m2": 0.03347808402600208,
+        "radiation_emissivity": 0.95,
+        "radiation_RZ_multiplier_m": 1.3055976654584112
+      },
+      "existing_in_out_connections": {
+        "join_30": {
+          "first_line": 1606,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_28(out)'",
+            "outputs": "'pipe_29(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        },
+        "join_31": {
+          "first_line": 1613,
+          "values": {
+            "type": "PBSingleJunction",
+            "inputs": "'pipe_29(out)'",
+            "outputs": "'pipe_00(in)'",
+            "eos": "eos",
+            "K": "0"
+          }
+        }
+      },
+      "unlumping_bookkeeping": [
+        "Repartition any explicitly relocated sidewall out of parent parallel-resistance/equivalent-k reduction; retain remaining paths without duplicateconductance.",
+        "Repartition associated convectionUA/radiationarea/source allocations between parent and branch rather than retaining both copies.",
+        "If explicitbranch/end-boundary replaces currentcap sink, remove or replace its ParsedAux fluid source; do not apply both oldbeta sink and the same explicittransfer.",
+        "No new table/property evaluation or architecture selected in this inventory."
+      ]
+    }
+  ],
+  "current_topology": {
+    "component_types": {
+      "PBPipe": 28,
+      "PBOneDFluidComponent": 4,
+      "PBSingleJunction": 32
+    },
+    "fluid_components": 32,
+    "ring_single_in_out_junctions": 32,
+    "separate_named_stub_fluid_or_wall_components": false,
+    "explicit_referenced_field_names": [
+      "T_solid",
+      "pipe_05_endcap_qvol",
+      "pipe_15_endcap_qvol",
+      "pipe_19_endcap_qvol",
+      "pipe_29_endcap_qvol",
+      "pressure",
+      "temperature",
+      "velocity"
+    ],
+    "field_name_scope": "Input/postprocessor/coupling references, not a complete native DOF or variable-generation audit.",
+    "direct_cap_qvol_unknown_role": "Four ParsedAux fields depend algebraically on existing core temperature; not independently solved cap/branch temperature or thermal storage.",
+    "declared_source_graph_one_closed_cycle": true,
+    "graph_check_basis": "Pure parsing of32PBSingleJunction single input/output source declarations; no native or geometry evaluation."
+  },
+  "switches": {
+    "all32_fluid_conduction_explicitly_false": true,
+    "selected_four_stacks_hs_type": "cylinder",
+    "selected_four_stacks_dim_wall": "1",
+    "radial_wall_elems_literal": [
+      2,
+      8
+    ],
+    "explicit_axial_wall_conduction_switch": null,
+    "dim_wall_native_semantics_not_requalified": true,
+    "executioner": {
+      "first_line": 3196,
+      "values": {
+        "type": "Steady",
+        "nl_rel_tol": "1e-8",
+        "nl_abs_tol": "1e-8",
+        "nl_max_its": "30",
+        "l_tol": "1e-6",
+        "l_max_its": "200"
+      }
+    },
+    "no_transient_or_branch_storage_contract_selected": true
+  },
+  "geometry_limits": [
+    "Sourcecorecells have declared endpoints/diameter/length; SAM positions/orientations are recorded with stated rigidpermutation, not new mesh/physicalgeometry proof.",
+    "Corejunction section lengths are not off-pathbranch lengths.",
+    "No independent branchfluid ID/OD, branch centerline endpoints, branchsidewall axiallength or capnormal is declared in these six sources.",
+    "Wallpath internalradius and radialthicknesses are not a license to infer branchfluid D, shape or length from area/patchname.",
+    "No ODvalue is inferred; raw radii and radialthickness declarations are retained."
+  ],
+  "property_limits": [
+    "Existing source material aliases/polynomial/table references retained; no property/table function evaluated.",
+    "Equivalentk only preserves declared radialparallelresistance at its common-temperature nodes, not omitted branchthermalcapacity/axialtransport.",
+    "Preparation-status text and stale branch_transport_factor/extra_seriesR metadata are retained historically; actualcurrentbeta comes from auditedexpandedinput, not stale0.65.",
+    "A new branch fluid/property range and phase-validity contract would be needed; below420K boundary/owner records do not authorize originalgate or table extension."
+  ],
+  "required_resolution_before_any_architecture": [
+    "Exact physicalstub\u2194sidewall\u2194corebranch connection and its orientation/support; names alone do not establish individualbranch geometry.",
+    "Conservative core-to-branch energy exchange law and branch-end condition, with whether massflow/recirculation/advection/conduction/mixing is represented stated explicitly.",
+    "Native-supported fluid/wall axial/radial transport switches for the selected dimensionality; currentfluid_conduction=false cannot be silently carried into a new no-throughflow thermalpath.",
+    "Physicalbranchfluid/solidvolumes, layergeometry/materialproperties/applicability needed if newcapacities/temperatures are introduced; currentequivalentk is not that information.",
+    "Patch-by-patch removal/reallocation of existingequivalentk, exteriorUA/radiation/source and directcapsink terms so eachphysicalpath appears once.",
+    "Newobservationoperator distinguishing branchfluid, patchtrace, solidcap and coremean temperatures without fitting h/Ta/R to the desired heat."
+  ],
+  "new_model_state_resistance_parameter_or_runtime_selected": false,
+  "prohibited_operations": {
+    "property_evaluations": 0,
+    "native_help_or_inputcheck": 0,
+    "CPP_imports": 0,
+    "model_implementation": 0,
+    "field_or_mesh_reads": 0,
+    "new_runtime": 0
+  }
+}

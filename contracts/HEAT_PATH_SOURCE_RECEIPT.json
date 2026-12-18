@@ -1,0 +1,28 @@
+{
+  "status": "BOUNDED_SOURCE_READINESS_COMPLETE_FOR_RECEIVING",
+  "utc": "2026-12-18T05:10:13.657687+00:00",
+  "case_count": 10,
+  "issued_support_rows": 200,
+  "section_definition_rows": 320,
+  "evaluations": 0,
+  "new_calls": 0,
+  "fields_read": 0,
+  "claims": "No result acceptance, new score, physical crosswalk or balance sum",
+  "artifacts": {
+    "SOURCE_PATH_MATRIX.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/SOURCE_PATH_MATRIX.json",
+      "sha256": "0b2c67cb6a8b7aa4364b295a3978697cab3ed29724d50b5ec80af6776cd7e5e8",
+      "locator": "root"
+    },
+    "SECTION_CROSSWALK.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/SECTION_CROSSWALK.json",
+      "sha256": "5d2f2f8692633493d841ed12d4979fd2acd3f01ec5c7c8db65c477669fe4d17b",
+      "locator": "root"
+    },
+    "PATH_LEDGER_SCHEMA.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/PATH_LEDGER_SCHEMA.json",
+      "sha256": "f120052828b925e859d82354b57ab8d3ea07b85b8bcd2745b65b0800c83f38b9",
+      "locator": "root"
+    }
+  }
+}

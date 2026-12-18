@@ -1,0 +1,144 @@
+{
+  "status": "EXACT_RECORD_FOUND_SOURCE_NAVIGATION_COMPLETE",
+  "thread_id": "01a28775-cc6c-7060-87e1-d7db3fff9be1",
+  "completed_utc": "2026-12-18T04:44:59.908806+00:00",
+  "model_and_inputs_before_claim": {
+    "case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/CASE_RECORD.md",
+    "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/input.i",
+    "resolved_config": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/CONFIG_RESOLVED.json",
+    "caveat": "CASE_RECORD retains prepared/not-yet-executed boilerplate; actual invocation is established by original completion and independent receiving, not that boilerplate."
+  },
+  "request_id": "0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb",
+  "distinct_failure": "Request21 operational source/process-monitor failure; four calls charged, zero GP learning rows, original Salt1 not accepted. Not either later axis-study Salt1 property-domain rejection.",
+  "failed_case": {
+    "case": "salt_1",
+    "output": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual",
+    "pid": 826078,
+    "start_ticks": 1050050769,
+    "job": "3670736",
+    "step": "74",
+    "native_proof_nonce": "c8f58abd22501ce30acb618c88afceffca735df0845465c3",
+    "genuine_native_invocation_verified": true,
+    "owned_native_terminal_cleanup_verified": true,
+    "original_case_status": "NATIVE_PROCESS_REJECTED",
+    "original_native_process_accepted": false,
+    "phase_native_exit_proxy": -9,
+    "case_context_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/RECEIVING_REQUEST_CONTEXT.json",
+      "sha256": "02aad4709c65f65a85148c5d3df86ee6d3fbc62b64d5d2a0f6de7ae1e061ce07",
+      "bytes": 960
+    },
+    "completion_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/completion.json",
+      "sha256": "cda9255805fa353af51f76ce860c174582a87ad125ce8b12fda2dc30c69cacea",
+      "bytes": 8089
+    },
+    "phase_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/completion.json",
+      "sha256": "7969ca147ae25b743c92694c138498d451de1b1125b9973bf43086da61037267",
+      "bytes": 6371
+    },
+    "leaf_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/leaf.json",
+      "sha256": "85790a81205379ed40784202e7ae8abbc3380039b40d20bdb174f9c241defea2",
+      "bytes": 5654
+    },
+    "command_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/command.json",
+      "sha256": "c46481829e9905f3f6268d454473ee08746557daac5fdf5642383594f10303d6",
+      "bytes": 6786
+    },
+    "initial_proof_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/native_initial_proof.json",
+      "sha256": "8484b43064e0500e8698f8b10ae5db40cb863d26ba658b70db40f92a754c9cdb",
+      "bytes": 6589
+    },
+    "final_proof_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/native_final_proof.json",
+      "sha256": "dbeca33acce551a7d578797bb86f7e9d468fe706d58aad6c9995fad092bc16e7",
+      "bytes": 6592
+    },
+    "step_quiet_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/step_final.json",
+      "sha256": "1ddcdb875a16171e2cb57d5b7ede4b6a55a00f83f3b1a5a72fc25bd21d1712c4",
+      "bytes": 206
+    },
+    "executed_source_config_ref": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/CONFIG_RESOLVED.json",
+      "sha256": "2d6ef1559b9ccae2dc3b7205fdf8e401f98196b5f00c147e6dd57da786deca87",
+      "bytes": 69760
+    }
+  },
+  "original_completion_status": "NATIVE_PROCESS_REJECTED",
+  "original_completion_input_sha256": "86e7c42128c00aa2ab59ca4e5963511ebb634d4a8b4bbb03c5b34b36a8529bb3",
+  "actual_input_hash_matches_completion": true,
+  "diagnosis": {
+    "initial_failure": "Helper thread disappeared during /proc snapshot while original main identity and expected argv were present; incomplete sample became definitive rejection",
+    "later_empty_argv": "Diagnostic during watchdog teardown, not initial rejection cause or acceptance evidence",
+    "cause_limit": "Race consistent with finalization-time thread exit; saved evidence does not qualify original external post-MPI endpoint or a normally accepted Salt1 process",
+    "existing_result_files_missing": [
+      "native/CHILD_RESULT.json",
+      "native/RESULT.json"
+    ]
+  },
+  "limits": [
+    "Navigation only; no scientific reclassification, replay, retry or new run.",
+    "Native RESULT/CHILD_RESULT absent according to original diagnosis; not substituted from later cases.",
+    "Original Salt1 external post-MPI endpoint remains unqualified; finalization race is evidence-limited diagnosis."
+  ],
+  "route": [
+    "campaign README -> final_assessment_01 README -> training_freeze_01 RECEIPT -> campaign_receiving_01 STATUS_DRAFT state_ref -> STATE operational_recoveries -> NEUTRAL_AUTHORITY -> original request21 RECEIPT and DIAGNOSIS -> Salt1 actual case/deck/completion"
+  ],
+  "evidence": [
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/request21_operational_01/RECEIPT.json",
+      "exists": true,
+      "sha256": "911a6b00831ff599406d2078d70ab4855e54c72099c0d8e45ae24f4842a30910"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/diagnosis/2026-12-14_callback_failure_01/DIAGNOSIS.json",
+      "exists": true,
+      "sha256": "61c0609ef79bf75126ab9c871f827f45530cb55d051c3025bf17aea0da2c0265"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/coordination/2026/12/14/recovery_root_authority_01/NEUTRAL_AUTHORITY.json",
+      "exists": true,
+      "sha256": "837c503121cce5e675e9dd5714f4a9e2e509755ad6436906f7f67160be03e6a6"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/STATE.json",
+      "exists": true,
+      "sha256": "9d912d1f8d5aa61d18a80a267f8ac222c0061e7ee0fddebdd6daa9dc9accaf2e"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/CASE_RECORD.md",
+      "exists": true,
+      "sha256": "720edaaff505e71969a2005fc2565f532385fe23abb2607218304aca762e9f8e"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/input.i",
+      "exists": true,
+      "sha256": "86e7c42128c00aa2ab59ca4e5963511ebb634d4a8b4bbb03c5b34b36a8529bb3"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/completion.json",
+      "exists": true,
+      "sha256": "cda9255805fa353af51f76ce860c174582a87ad125ce8b12fda2dc30c69cacea"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/CONFIG_RESOLVED.json",
+      "exists": true,
+      "sha256": "2d6ef1559b9ccae2dc3b7205fdf8e401f98196b5f00c147e6dd57da786deca87"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/native_session/source_92846f65411d0bf2/evaluations/5027d9a2450b9a9401859aab/actual/native/command.json",
+      "exists": true,
+      "sha256": "c46481829e9905f3f6268d454473ee08746557daac5fdf5642383594f10303d6"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/WRAPPER_TERMINAL.json",
+      "exists": true,
+      "sha256": "42199f743535cf41cf48873702473f7512b6b30390a0bc720a01d795912f7acc"
+    }
+  ]
+}

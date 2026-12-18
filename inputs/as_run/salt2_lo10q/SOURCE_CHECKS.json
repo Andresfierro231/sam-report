@@ -1,0 +1,174 @@
+{
+  "status": "PASS_STATIC_CASE_SOURCE_INVARIANTS_NATIVE_UNCHECKED",
+  "input_sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752",
+  "source_config_path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/reference/sources/salt2_lo10q/SOURCE_CONFIG.json",
+  "source_config_sha256": "49ad48ad9bb371a78933257b1308bccd3de4390483a6e6d4c5bee64f929acabb",
+  "shared_geometry_layers_material_laws_checked_by_exact_source_comparison": true,
+  "section_checks": [
+    {
+      "name": "pipe_00",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_01",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_02_fit_in",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_02_quartz",
+      "annular_source_W": 36.99999999999999,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_02_fit_out",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_03",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_04",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_05",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_06",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_07",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_08",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_09",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_10",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_11",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_12",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_13",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_14",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_15",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_16",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_17",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_18",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_19",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_20",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_21",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_22",
+      "annular_source_W": 0.204384620432009,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_23",
+      "annular_source_W": 79.50561537956797,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_24",
+      "annular_source_W": 79.72703205165563,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_25",
+      "annular_source_W": 79.31826281632597,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_26",
+      "annular_source_W": 0.3747051320183769,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_27",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_28",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    },
+    {
+      "name": "pipe_29",
+      "annular_source_W": 0.0,
+      "source_and_boundary_laws_consistent": true
+    }
+  ],
+  "total_solid_power_W": 276.12999999999994,
+  "prescribed_cooler_W": -122.71566591500002,
+  "native_syntax_qualified": false,
+  "native_calls": 0,
+  "limits": "New static algebra/source checks only, not native parser or solver acceptance. Equivalent-k resistance tables inherited from common geometry/layer exact comparison, not new physical validation."
+}

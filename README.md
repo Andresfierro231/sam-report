@@ -1,0 +1,36 @@
+# SAM–TAMU CFD thermal and hydraulic assessment
+
+Active author-selected source: [Andresfierro231/sam-report](https://github.com/Andresfierro231/sam-report). This is a **working paper**, not a completed physical-validation claim or a submission-ready manuscript.
+
+Read [REPORT.md](REPORT.md) or the [compiled paper](paper.pdf). The main text includes **four nominal training cases and all six previously exposed retrospective tests**. It introduces SAM, explains an actual Salt3 input, retains complete case/model/BC tables before results, and discusses section heat paths, hydraulic diagnostics and thermal performance evidence. Cooler duty is supplied, not independently predicted. No new SAM/CFD solve, field extraction, fitting or scoring was performed for this manuscript integration.
+
+Local owner checkout:
+`/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/manuscripts/sam-report`
+
+## Model, inputs and evidence
+
+[MODEL_AND_INPUTS.md](MODEL_AND_INPUTS.md) contains all ten reader-facing case records. [SOURCE_INDEX.md](SOURCE_INDEX.md) and [SOURCE_INDEX.json](SOURCE_INDEX.json) identify original absolute paths, compact preserved copies and hashes. [data/INPUT_MANIFEST.json](data/INPUT_MANIFEST.json) selects the exact shared base/coefficient/masks and archived standalone execution evidence. All files under inputs/as_run retain original source/preparation headers; command, completion and canonical receiving establish subsequent execution. Portable include masks are reconstructions, not newly executed cases. The annotated Salt3 excerpt is explanatory, not a separate runnable deck.
+
+[TECHNICAL_REPORT.md](TECHNICAL_REPORT.md) is the earlier issued report snapshot; its dated publication statements remain historical. Overleaf is superseded as the active target and is not a blocker for this GitHub paper. Original main.tex is preserved at initial Git revision 55b7716809220428921837f6c9983bbca06ba836 and in [history/initial_main.tex](history/initial_main.tex), including its original comments.
+
+Source/documented/assembled axial terms remain distinct. Selected fluid_conduction=false and dim_wall=1, or 112 axial fluid elements/wall samples, do not establish compiled axial solid connectivity. Radial equivalent-k does not qualify isotropic axial use. MainSAM’s retained-baseline decision is linked in the manuscript. Scientific runtime/budget authority remains with MainSAM.
+
+## Reproduce the paper
+
+On TACC, from this checkout:
+
+```bash
+bash reproduce.sh
+```
+
+This runs the existing-evidence assembly, plots the issued signed heat differences, renders native LaTeX, compiles after loading texlive/2023 in the same shell, and checks the package. Python requires NumPy and Matplotlib; the plotter uses options compatible with the installed plotting environment. BUILD_RECEIPT.json records the actual compiler. Render/figure hashes prevent compiling stale sources or missing figures. main.tex, paper.pdf, figures and receipts are tracked; transient build logs/auxiliaries stay under ignored build/.
+
+The figure source is sources/heat/SIGNED_HEAT_COMPARISON.csv, not raw fields. The producer checks all200 rows, membership across all10 cases and text bounds; it does not compute a new performance score. No image/PDF pages were visually inspected. Source generation is deterministic except receipt timestamps and compiler/PDF metadata; matching source hashes do not prove physical validity.
+
+## Incomplete analysis and ownership
+
+The paper’s evidence-status table distinguishes quantified flow/fluid-T discrepancies, grouped heat/native pressure diagnostics, imposed cooler duty and unresolved matched quantities. No arbitrary letter grades, new tolerances or probability intervals are introduced. PAPER001 frozen source-definition review, PAPER003 conservative physical-section/path ledger, PAPER004 matched pressure assessment, PAPER005 wall/profile/path assessment and PAPER006/007 metrics/pipeline receiving remain explicit tasks until their owner receipts arrive.
+
+One Sol operational coordinator owns task receiving/navigation. Writer alone owns this checkout and index; analysts deliver compact evidence through the author-request bundle. Do not repeat finished solver campaigns, fit to retrospective test outcomes, overwrite immutable inputs, modify reviewed SOURCE_CHECK, or infer geometry/support from nearest points or names. Author instructions require named approval before any visual figure/PDF inspection. Scoped normal GitHub commits/pushes are authorized; no force push, secret export or raw bulk payloads.
+
+Coordinator source definitions are preserved in contracts/: all10, typed gaps and separate legacy/terminal lanes. CONTRACT_FREEZE_RECEIPT.json is SOURCE_DEFINITIONS_FROZEN_REVIEW_PENDING; heat-path schemas are source-only, with physical32 mapping NULL. No observation admission or new scoring follows from import. data/CONTRACT_IMPORT.json records exact hashes.

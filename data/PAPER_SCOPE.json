@@ -1,0 +1,20 @@
+{
+  "training": [
+    "salt_1",
+    "salt_2",
+    "salt_3",
+    "salt_4"
+  ],
+  "retrospective_tests": [
+    "salt2_lo5q",
+    "salt2_hi5q",
+    "salt2_lo10q",
+    "salt2_hi10q",
+    "salt4_lo10q",
+    "salt4_hi10q"
+  ],
+  "author_confirmed_all_six": true,
+  "new_solver_calls": 0,
+  "source": "Author REQUEST.md/TASKS.json; original case records in SOURCE_INDEX.json",
+  "status": "Working paper; all-ten supported results present, missing matched/path analysis explicitly assigned"
+}

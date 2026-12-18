@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-18T05:07:20.567070+00:00",
+  "exit_code": 0,
+  "elapsed_wall_s": 3.3368415150034707,
+  "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+  "warnings": [],
+  "pdf": "build/main.pdf",
+  "visual_inspection": false,
+  "scope": "Working paper compile only; no scientific validation",
+  "valid_for_current_report": false,
+  "reason": "Plot/render failed before compile; receipt describes the preserved initial template, not the integrated paper"
+}

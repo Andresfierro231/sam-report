@@ -1,0 +1,94 @@
+{
+  "status": "COMPLETE_RECEIVED_JSON_EXPORT",
+  "source_first_late": {
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/final_ten_case_heat_comparison_01/export_heat_summary.py": {
+      "sha256": "e490810265a4403fb6055fc03132659f4a9377dabbdee246dd3629e56b5ff9f3",
+      "first_identity": [
+        50,
+        3948171174061014552,
+        6995,
+        1797019440000000000
+      ],
+      "late_identity": [
+        50,
+        3948171174061014552,
+        6995,
+        1797019440000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/coordination/legacy_rev03_ten_case_heat_actual_02/RECEIPT.json": {
+      "sha256": "3073aea4af7cac4a76d9e61fe8879650e245035bdb9fe4be9d3326bd7bfafc01",
+      "first_identity": [
+        50,
+        4743785602456090000,
+        3257,
+        1797019307000000000
+      ],
+      "late_identity": [
+        50,
+        4743785602456090000,
+        3257,
+        1797019307000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_rev03_ten_case_heat_comparison_02/COMPARISON.json": {
+      "sha256": "f628d3836f81e5eaf7b3c52b1a8e83cc4c6682ede2f1de7af915254b403a673e",
+      "first_identity": [
+        50,
+        7434460256796078016,
+        110172,
+        1797019217000000000
+      ],
+      "late_identity": [
+        50,
+        7434460256796078016,
+        110172,
+        1797019217000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_rev03_ten_case_heat_comparison_02/INDEX.json": {
+      "sha256": "1ed62c439dfc59206d3207b0b159b2948e588a942fa68f906ef9fed5a945afc9",
+      "first_identity": [
+        50,
+        1857808490629864734,
+        74059,
+        1797019213000000000
+      ],
+      "late_identity": [
+        50,
+        1857808490629864734,
+        74059,
+        1797019213000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_rev03_ten_case_heat_comparison_02/COMPLETION.json": {
+      "sha256": "fcedfde67f50f62b5e28838a4687ca187b35480eaf199f5ed7633e3eea3641d3",
+      "first_identity": [
+        50,
+        10365907627536614765,
+        274419,
+        1797019218000000000
+      ],
+      "late_identity": [
+        50,
+        10365907627536614765,
+        274419,
+        1797019218000000000
+      ]
+    }
+  },
+  "outputs": {
+    "SIGNED_HEAT_COMPARISON.csv": "14b6eab96cc5293dc3cb57b77f4983e49910c23375c6468d812ba227fb409b3f",
+    "DESCRIPTIVE_STATISTICS.json": "4b7c23992796f9ec7c4b711c32501864d4310ac459c2f556b4267c73e988a3a5"
+  },
+  "rows": 200,
+  "new_native_calls": 0,
+  "raw_field_log_or_operator_replay": false,
+  "CPU": 126,
+  "AS_limit_GiB": 4,
+  "CPU_limit_s": 30,
+  "lease_handles_closed": true,
+  "affinity_restored": true,
+  "elapsed_s": 0.2434111121110618,
+  "completed_utc": "2026-12-11T20:04:19.986446+00:00"
+}

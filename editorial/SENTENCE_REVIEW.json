@@ -1,0 +1,2387 @@
+{
+  "scope": "Agent editorial review of actual prose/equations; segmentation is a working aid",
+  "REPORT_md_sha256": "d00c2789df4b27c6f5816f0d2906ad1cfad6aabefca1362a2c801cccd3a2ef63",
+  "paragraphs": [
+    {
+      "id": 1,
+      "section": "Abstract",
+      "text": "A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper assesses an existing SAM model against four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new solve, parameter fit or scientific release is introduced.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "This working paper assesses an existing SAM model against four nominal CFD training cases and all six previously exposed heater-power tests.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Cooler duty remains a supplied boundary condition.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 6,
+          "text": "No new solve, parameter fit or scientific release is introduced.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "section": "Introduction: SAM and the question addressed here",
+      "text": "The System Analysis Module (SAM), developed at Argonne National Laboratory, is a system-analysis code for advanced non-light-water reactors. Its scope includes rapid whole-plant transient analysis, pipe networks and coupled fluid/solid components. SAM uses MOOSE with libMesh and PETSc for its computational framework, finite-element infrastructure and algebraic solvers. These capabilities make a pipe-and-wall representation available for engineering studies, but they do not establish the accuracy of a particular loop reduction. [SAM program description](https://www.anl.gov/nse/system-analysis-module).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The System Analysis Module (SAM), developed at Argonne National Laboratory, is a system-analysis code for advanced non-light-water reactors.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Its scope includes rapid whole-plant transient analysis, pipe networks and coupled fluid/solid components.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "SAM uses MOOSE with libMesh and PETSc for its computational framework, finite-element infrastructure and algebraic solvers.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "These capabilities make a pipe-and-wall representation available for engineering studies, but they do not establish the accuracy of a particular loop reduction. [SAM program description](https://www.anl.gov/nse/system-analysis-module).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "section": "Introduction: SAM and the question addressed here",
+      "text": "The SAM User\u2019s Guide describes component inputs, heat structures and example problems. It documents the fluid axial-conduction switch and distinguishes one-dimensional heat structures from two-dimensional wall meshes. Those descriptions help interpret a model deck; they do not certify the operator assembled by an older installed executable. This study therefore separates selected inputs, documented interface intent and available historical build evidence. [SAM User\u2019s Guide, April 2025, Sections 4.4.1\u20134.4.3](https://publications.anl.gov/anlpubs/2025/05/196122.pdf).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The SAM User\u2019s Guide describes component inputs, heat structures and example problems.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It documents the fluid axial-conduction switch and distinguishes one-dimensional heat structures from two-dimensional wall meshes.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Those descriptions help interpret a model deck; they do not certify the operator assembled by an older installed executable.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "This study therefore separates selected inputs, documented interface intent and available historical build evidence. [SAM User\u2019s Guide, April 2025, Sections 4.4.1\u20134.4.3](https://publications.anl.gov/anlpubs/2025/05/196122.pdf).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "section": "Introduction: SAM and the question addressed here",
+      "text": "Natural circulation couples the temperature field to buoyancy and hydraulic resistance. Heating changes fluid density, the resulting buoyancy drives flow, and the flow redistributes thermal energy. Wall conduction, exterior convection, radiation and exposed ends determine how much of the specified heating reaches the fluid or escapes to ambient. Agreement in net power or mass circulation can therefore coexist with errors in local temperatures and heat-transfer paths. The comparison must inspect these mechanisms separately.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Natural circulation couples the temperature field to buoyancy and hydraulic resistance.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Heating changes fluid density, the resulting buoyancy drives flow, and the flow redistributes thermal energy.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Wall conduction, exterior convection, radiation and exposed ends determine how much of the specified heating reaches the fluid or escapes to ambient.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Agreement in net power or mass circulation can therefore coexist with errors in local temperatures and heat-transfer paths.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "The comparison must inspect these mechanisms separately.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "section": "Introduction: SAM and the question addressed here",
+      "text": "The engineering question is whether one fixed pair of fitted thermal and hydraulic coefficients gives useful agreement across changes in heating under the supplied cooler duties. The retained model solves pressure, velocity, bulk fluid temperature and radial wall temperatures. Geometry, source properties and boundary inputs are fixed; the cap-transport attenuation and distributed-friction multiplier were calibrated and then frozen. Their numerical values are identified in the case record below, before any result.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The engineering question is whether one fixed pair of fitted thermal and hydraulic coefficients gives useful agreement across changes in heating under the supplied cooler duties.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The retained model solves pressure, velocity, bulk fluid temperature and radial wall temperatures.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Geometry, source properties and boundary inputs are fixed; the cap-transport attenuation and distributed-friction multiplier were calibrated and then frozen.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Their numerical values are identified in the case record below, before any result.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "section": "Introduction: SAM and the question addressed here",
+      "text": "The main comparison contains Salt1\u2013Salt4 for training and all six retrospective tests: Salt2 at \u22125%, +5%, \u221210% and +10% heater power, and Salt4 at \u221210% and +10%. Prior exposure prevents a blind-validation interpretation. Computational agreement with these CFD observations is also distinct from validation against experiments or transfer to ACU/VCU facilities. The paper reports existing discrepancies in their native units and uses evidence status where a defensible performance tolerance is unavailable.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The main comparison contains Salt1\u2013Salt4 for training and all six retrospective tests: Salt2 at \u22125%, +5%, \u221210% and +10% heater power, and Salt4 at \u221210% and +10%.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Prior exposure prevents a blind-validation interpretation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Computational agreement with these CFD observations is also distinct from validation against experiments or transfer to ACU/VCU facilities.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The paper reports existing discrepancies in their native units and uses evidence status where a defensible performance tolerance is unavailable.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "section": "Introduction: SAM and the question addressed here",
+      "text": "The resulting argument proceeds from actual cases and inputs to governing balances and heat paths, then to flow/temperature discrepancies, regional heat-transfer differences and native pressure diagnostics. The final analysis ledger identifies the work still required for matched physical-section budgets, pressure assessment and thermal-profile grades. This ledger keeps the paper actionable while preserving the retained baseline and scientific owner\u2019s release authority.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The resulting argument proceeds from actual cases and inputs to governing balances and heat paths, then to flow/temperature discrepancies, regional heat-transfer differences and native pressure diagnostics.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The final analysis ledger identifies the work still required for matched physical-section budgets, pressure assessment and thermal-profile grades.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "This ledger keeps the paper actionable while preserving the retained baseline and scientific owner\u2019s release authority.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "section": "Case and input contract before results",
+      "text": "The following common table, ten case-specific tables and archived standalone inputs define the cases used throughout this report. All numerical comparisons later in the report are conditional on these definitions. The archived records retain their original preparation headers; actual command, completion and canonical receiving records establish subsequent execution. The archived omission statements below are declared model assumptions, not independent proof of the historical assembled axial terms. The selected fluid_conduction=false and dim_wall=1 switches, newer documented interface and remaining build-evidence limits are distinguished in the axial-interface section.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The following common table, ten case-specific tables and archived standalone inputs define the cases used throughout this report.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All numerical comparisons later in the report are conditional on these definitions.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The archived records retain their original preparation headers; actual command, completion and canonical receiving records establish subsequent execution.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The archived omission statements below are declared model assumptions, not independent proof of the historical assembled axial terms.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "The selected fluid_conduction=false and dim_wall=1 switches, newer documented interface and remaining build-evidence limits are distinguished in the axial-interface section.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "section": "Case and input contract before results",
+      "text": "Complete paired CFD and original SAM case routes: [case_table_before_results](sources/case_table_before_results.md) (source S005).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Complete paired CFD and original SAM case routes: [case_table_before_results](sources/case_table_before_results.md) (source S005).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "section": "salt_1: nominal training",
+      "text": "Actual standalone [input](inputs/as_run/salt_1/input.i), original [case record](inputs/as_run/salt_1/CASE_RECORD.md), [native command](inputs/as_run/salt_1/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_1/completion.json), and portable [mask](inputs/training/salt_1.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt_1/input.i), original [case record](inputs/as_run/salt_1/CASE_RECORD.md), [native command](inputs/as_run/salt_1/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_1/completion.json), and portable [mask](inputs/training/salt_1.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "section": "salt_2: nominal training",
+      "text": "Actual standalone [input](inputs/as_run/salt_2/input.i), original [case record](inputs/as_run/salt_2/CASE_RECORD.md), [native command](inputs/as_run/salt_2/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_2/completion.json), and portable [mask](inputs/training/salt_2.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt_2/input.i), original [case record](inputs/as_run/salt_2/CASE_RECORD.md), [native command](inputs/as_run/salt_2/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_2/completion.json), and portable [mask](inputs/training/salt_2.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "section": "salt_3: nominal training",
+      "text": "Actual standalone [input](inputs/as_run/salt_3/input.i), original [case record](inputs/as_run/salt_3/CASE_RECORD.md), [native command](inputs/as_run/salt_3/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_3/completion.json), and portable [mask](inputs/training/salt_3.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt_3/input.i), original [case record](inputs/as_run/salt_3/CASE_RECORD.md), [native command](inputs/as_run/salt_3/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_3/completion.json), and portable [mask](inputs/training/salt_3.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "section": "salt_4: nominal training",
+      "text": "Actual standalone [input](inputs/as_run/salt_4/input.i), original [case record](inputs/as_run/salt_4/CASE_RECORD.md), [native command](inputs/as_run/salt_4/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_4/completion.json), and portable [mask](inputs/training/salt_4.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt_4/input.i), original [case record](inputs/as_run/salt_4/CASE_RECORD.md), [native command](inputs/as_run/salt_4/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_4/completion.json), and portable [mask](inputs/training/salt_4.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "section": "salt2_lo5q: previously exposed retrospective test",
+      "text": "Actual standalone [input](inputs/as_run/salt2_lo5q/input.i), original [case record](inputs/as_run/salt2_lo5q/CASE_RECORD.md), [native command](inputs/as_run/salt2_lo5q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_lo5q/completion.json), and portable [mask](inputs/testing/salt2_lo5q.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt2_lo5q/input.i), original [case record](inputs/as_run/salt2_lo5q/CASE_RECORD.md), [native command](inputs/as_run/salt2_lo5q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_lo5q/completion.json), and portable [mask](inputs/testing/salt2_lo5q.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "section": "salt2_hi5q: previously exposed retrospective test",
+      "text": "Actual standalone [input](inputs/as_run/salt2_hi5q/input.i), original [case record](inputs/as_run/salt2_hi5q/CASE_RECORD.md), [native command](inputs/as_run/salt2_hi5q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_hi5q/completion.json), and portable [mask](inputs/testing/salt2_hi5q.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt2_hi5q/input.i), original [case record](inputs/as_run/salt2_hi5q/CASE_RECORD.md), [native command](inputs/as_run/salt2_hi5q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_hi5q/completion.json), and portable [mask](inputs/testing/salt2_hi5q.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "section": "salt2_lo10q: previously exposed retrospective test",
+      "text": "Actual standalone [input](inputs/as_run/salt2_lo10q/input.i), original [case record](inputs/as_run/salt2_lo10q/CASE_RECORD.md), [native command](inputs/as_run/salt2_lo10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_lo10q/completion.json), and portable [mask](inputs/testing/salt2_lo10q.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt2_lo10q/input.i), original [case record](inputs/as_run/salt2_lo10q/CASE_RECORD.md), [native command](inputs/as_run/salt2_lo10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_lo10q/completion.json), and portable [mask](inputs/testing/salt2_lo10q.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "section": "salt2_hi10q: previously exposed retrospective test",
+      "text": "Actual standalone [input](inputs/as_run/salt2_hi10q/input.i), original [case record](inputs/as_run/salt2_hi10q/CASE_RECORD.md), [native command](inputs/as_run/salt2_hi10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_hi10q/completion.json), and portable [mask](inputs/testing/salt2_hi10q.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt2_hi10q/input.i), original [case record](inputs/as_run/salt2_hi10q/CASE_RECORD.md), [native command](inputs/as_run/salt2_hi10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt2_hi10q/completion.json), and portable [mask](inputs/testing/salt2_hi10q.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "section": "salt4_lo10q: previously exposed retrospective test",
+      "text": "Actual standalone [input](inputs/as_run/salt4_lo10q/input.i), original [case record](inputs/as_run/salt4_lo10q/CASE_RECORD.md), [native command](inputs/as_run/salt4_lo10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt4_lo10q/completion.json), and portable [mask](inputs/testing/salt4_lo10q.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt4_lo10q/input.i), original [case record](inputs/as_run/salt4_lo10q/CASE_RECORD.md), [native command](inputs/as_run/salt4_lo10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt4_lo10q/completion.json), and portable [mask](inputs/testing/salt4_lo10q.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "section": "salt4_hi10q: previously exposed retrospective test",
+      "text": "Actual standalone [input](inputs/as_run/salt4_hi10q/input.i), original [case record](inputs/as_run/salt4_hi10q/CASE_RECORD.md), [native command](inputs/as_run/salt4_hi10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt4_hi10q/completion.json), and portable [mask](inputs/testing/salt4_hi10q.i). All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json. Preparation wording above is preserved history; it is not a statement that execution is pending.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Actual standalone [input](inputs/as_run/salt4_hi10q/input.i), original [case record](inputs/as_run/salt4_hi10q/CASE_RECORD.md), [native command](inputs/as_run/salt4_hi10q/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt4_hi10q/completion.json), and portable [mask](inputs/testing/salt4_hi10q.i).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "All original absolute paths and SHA256 identities appear in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Preparation wording above is preserved history; it is not a statement that execution is pending.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "section": "Received observation definitions and scientific lanes",
+      "text": "The coordinator\u2019s [source-definition freeze](contracts/CONTRACT_FREEZE_RECEIPT.json), [case matrix](contracts/CASE_MATRIX.json) and [observation contract](contracts/CASE_AND_OBSERVATIONS.md) freeze all ten case identities, exact provenance and existing observation definitions. The status is SOURCE_DEFINITIONS_FROZEN_REVIEW_PENDING. This does not select a new model lane, admit observations or authorize scoring. Original candidate headers in the copied packet remain preserved under the coordinator\u2019s freeze notice.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The coordinator\u2019s [source-definition freeze](contracts/CONTRACT_FREEZE_RECEIPT.json), [case matrix](contracts/CASE_MATRIX.json) and [observation contract](contracts/CASE_AND_OBSERVATIONS.md) freeze all ten case identities, exact provenance and existing observation definitions.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The status is SOURCE_DEFINITIONS_FROZEN_REVIEW_PENDING.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "This does not select a new model lane, admit observations or authorize scoring.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Original candidate headers in the copied packet remain preserved under the coordinator\u2019s freeze notice.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "section": "Received observation definitions and scientific lanes",
+      "text": "The quantitative tables in this paper retain the legacy frozen comparison. Three later terminal-winner input lanes remain separately identified in the matrix; they are not merged with the legacy decks merely because a coefficient point is shared. The original training contract contains four flow and fourteen fluid-temperature rows, while the separate later common comparison uses four flows and five temperatures. All six retrospective cases retain six flows and twelve temperatures. Those row sets and their objectives are not interchangeable.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The quantitative tables in this paper retain the legacy frozen comparison.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Three later terminal-winner input lanes remain separately identified in the matrix; they are not merged with the legacy decks merely because a coefficient point is shared.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The original training contract contains four flow and fourteen fluid-temperature rows, while the separate later common comparison uses four flows and five temperatures.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "All six retrospective cases retain six flows and twelve temperatures.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Those row sets and their objectives are not interchangeable.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "section": "Received observation definitions and scientific lanes",
+      "text": "The following received operator/window definitions explain the support before any reported errors. Typed missing windows remain NULL rather than assumed steady averages.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The following received operator/window definitions explain the support before any reported errors.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Typed missing windows remain NULL rather than assumed steady averages.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "section": "What is fixed, fitted, enforced, predicted or unknown",
+      "text": "Prescribing both heater power and cooler duty constrains the total steady exterior rejection through the reduced energy balance. It leaves circulation, fluid and solid temperatures, and the allocation between wall and cap paths to be solved. Agreement with a supplied duty therefore tests bookkeeping rather than an independent cooler forecast.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Prescribing both heater power and cooler duty constrains the total steady exterior rejection through the reduced energy balance.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It leaves circulation, fluid and solid temperatures, and the allocation between wall and cap paths to be solved.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Agreement with a supplied duty therefore tests bookkeeping rather than an independent cooler forecast.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "The retained standalone inputs select `fluid_conduction=false` and `dim_wall=1`. These settings are source evidence for the selected configuration. Fluid advection still transports energy axially; disabling fluid conduction is not a statement that all axial heat transport is absent.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The retained standalone inputs select `fluid_conduction=false` and `dim_wall=1`.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "These settings are source evidence for the selected configuration.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Fluid advection still transports energy axially; disabling fluid conduction is not a statement that all axial heat transport is absent.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "The 112 axial elements describe the fluid discretization. Wall temperatures sampled at axial locations do not by themselves prove that solid conduction connects those locations. The original case records\u2019 omission statements are retained as declared model assumptions; they are not independent proof of every term assembled by the historical executable.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The 112 axial elements describe the fluid discretization.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Wall temperatures sampled at axial locations do not by themselves prove that solid conduction connects those locations.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The original case records\u2019 omission statements are retained as declared model assumptions; they are not independent proof of every term assembled by the historical executable.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "The April 2025 SAM User\u2019s Guide, Sections 4.4.1\u20134.4.3, documents the fluid axial-conduction switch and distinguishes one-dimensional heat structures from two-dimensional wall meshes. In that documented interface, the axial count describes intervals between one-dimensional structures versus axial elements of a two-dimensional structure. This newer guide establishes documented intent, not compiled-build proof for the January 29, 2025 lite installation.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The April 2025 SAM User\u2019s Guide, Sections 4.4.1\u20134.4.3, documents the fluid axial-conduction switch and distinguishes one-dimensional heat structures from two-dimensional wall meshes.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "In that documented interface, the axial count describes intervals between one-dimensional structures versus axial elements of a two-dimensional structure.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "This newer guide establishes documented intent, not compiled-build proof for the January 29, 2025 lite installation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "The inspected installed package contains examples and only two MOOSE headers, with no SAM C++ component headers/source identified in that package. Packaged examples establish available example inputs; they were not executed for this clarification. The matching component-to-kernel implementation, cross-component wall connectivity and assembled axial terms remain unqualified by the inspected source evidence. This package-level absence is not proof that no matching source exists elsewhere.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The inspected installed package contains examples and only two MOOSE headers, with no SAM C++ component headers/source identified in that package.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Packaged examples establish available example inputs; they were not executed for this clarification.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The matching component-to-kernel implementation, cross-component wall connectivity and assembled axial terms remain unqualified by the inspected source evidence.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "This package-level absence is not proof that no matching source exists elsewhere.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "The [MainSAM source note](sources/axial_interface/README.md), [exact source checks](sources/axial_interface/SOURCE_CHECK.json) and [directional-property constraint](sources/axial_interface/AXIAL_PROPERTY_COMPATIBILITY.md) preserve the evidence and its limits. The preserved note records its review status at that snapshot; its living source has since advanced, as recorded separately in SOURCE_INDEX.json. No model, parameter, source allocation, gate or run changed, and no diagnostic execution is released by this report.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The [MainSAM source note](sources/axial_interface/README.md), [exact source checks](sources/axial_interface/SOURCE_CHECK.json) and [directional-property constraint](sources/axial_interface/AXIAL_PROPERTY_COMPATIBILITY.md) preserve the evidence and its limits.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The preserved note records its review status at that snapshot; its living source has since advanced, as recorded separately in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "No model, parameter, source allocation, gate or run changed, and no diagnostic execution is released by this report.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "The current scalar equivalent-conductivity tables preserve parallel radial conduction at the declared common-temperature supports. They do not independently establish an axial conductivity law, axial solid area or connectivity. If the native two-dimensional operator applies that scalar conductivity isotropically, the radial equivalence factors could also modify axial transport. This is a conditional method risk, not a claim about an observed assembled operator or calculated axial heat rate.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The current scalar equivalent-conductivity tables preserve parallel radial conduction at the declared common-temperature supports.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "They do not independently establish an axial conductivity law, axial solid area or connectivity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "If the native two-dimensional operator applies that scalar conductivity isotropically, the radial equivalence factors could also modify axial transport.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "This is a conditional method risk, not a claim about an observed assembled operator or calculated axial heat rate.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "section": "Selected axial switches, documented interface and assembled terms",
+      "text": "An extension therefore requires the actual directional operator, supported axial geometry/connectivity and a conservative reassignment of each moved path. Changing the wall dimension cannot be described as a harmless refinement of the retained model. [MainSAM\u2019s method decision](sources/axial_interface/sam_METHOD_DECISION.json) retains the baseline and selects no full-model dim_wall=2 trial with the current radial-equivalent tables. A separate constant-conductivity cylindrical component diagnostic is only a possible next source-preparation task; no run is selected.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "An extension therefore requires the actual directional operator, supported axial geometry/connectivity and a conservative reassignment of each moved path.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Changing the wall dimension cannot be described as a harmless refinement of the retained model. [MainSAM\u2019s method decision](sources/axial_interface/sam_METHOD_DECISION.json) retains the baseline and selects no full-model dim_wall=2 trial with the current radial-equivalent tables.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "A separate constant-conductivity cylindrical component diagnostic is only a possible next source-preparation task; no run is selected.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "section": "Governing balances and heat paths",
+      "text": "Let s be axial distance [m], A the flow area [m2], rho the density [kg/m3], u the signed velocity [m/s], p the static pressure [Pa], T the bulk temperature [K], cp the specific heat [J/(kg K)], and g_s the signed axial gravity [m/s2]. Let mass flow $\\dot m=\\rho u A$ be in kg/s, $D_h$ be hydraulic diameter [m], and $f_D$ be Darcy friction factor. The terms $q'_{{wf}}$, $q'_c$ and $q'_{{cap}}$ are wall-to-fluid, signed cooler and outward cap powers per axial metre [W/m]. For a constant-area section, the reduced steady balances can be expressed as",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Let s be axial distance [m], A the flow area [m2], rho the density [kg/m3], u the signed velocity [m/s], p the static pressure [Pa], T the bulk temperature [K], cp the specific heat [J/(kg K)], and g_s the signed axial gravity [m/s2].",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Let mass flow $\\dot m=\\rho u A$ be in kg/s, $D_h$ be hydraulic diameter [m], and $f_D$ be Darcy friction factor.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The terms $q'_{{wf}}$, $q'_c$ and $q'_{{cap}}$ are wall-to-fluid, signed cooler and outward cap powers per axial metre [W/m].",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "For a constant-area section, the reduced steady balances can be expressed as",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "section": "Governing balances and heat paths",
+      "text": "Wall-to-fluid exchange is positive into fluid; cooler source is signed negative and cap rejection positive outward. These are the explanatory steady sensible balances; the exact native weak form and source allocation remain in the executed inputs. Full enthalpy/internal-energy and pressure-work parity with CFD has not been demonstrated.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Wall-to-fluid exchange is positive into fluid; cooler source is signed negative and cap rejection positive outward.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "These are the explanatory steady sensible balances; the exact native weak form and source allocation remain in the executed inputs.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Full enthalpy/internal-energy and pressure-work parity with CFD has not been demonstrated.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "section": "Governing balances and heat paths",
+      "text": "For dynamic viscosity mu [Pa s], Reynolds number Re=rho|u|Dh/mu and the retained multiplier eta,",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "For dynamic viscosity mu [Pa s], Reynolds number Re=rho|u|Dh/mu and the retained multiplier eta,",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "section": "Governing balances and heat paths",
+      "text": "Extra native junction K is zero. Historical developing-friction and explicit bend-loss models use a different closure and cannot be silently substituted for this equation.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Extra native junction K is zero.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Historical developing-friction and explicit bend-loss models use a different closure and cannot be silently substituted for this equation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "section": "Governing balances and heat paths",
+      "text": "For a cylindrical layer j of conductivity kj [W/(m K)], inner and outer radii rj and rj+1 [m], and length L [m], its constant-property resistance Rj [K/W] and fluid film resistance Rfilm [K/W], with film coefficient hi [W/(m2 K)], are",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "For a cylindrical layer j of conductivity kj [W/(m K)], inner and outer radii rj and rj+1 [m], and length L [m], its constant-property resistance Rj [K/W] and fluid film resistance Rfilm [K/W], with film coefficient hi [W/(m2 K)], are",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "section": "Governing balances and heat paths",
+      "text": "Native SAM solves the radial layer temperatures and deposits heat uniformly in the specified solid annulus, with power Ps [W] and volumetric source qvol [W/m3] related by",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Native SAM solves the radial layer temperatures and deposits heat uniformly in the specified solid annulus, with power Ps [W] and volumetric source qvol [W/m3] related by",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "section": "Governing balances and heat paths",
+      "text": "At the exterior, convection and radiation reject heat to ambient Ta [K]. With exterior area Ao [m2], surface temperature To [K], convection coefficient ha [W/(m2 K)], emissivity epsilon and Stefan\u2013Boltzmann constant sigma [W/(m2 K4)], the retained paths have the form",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "At the exterior, convection and radiation reject heat to ambient Ta [K].",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "With exterior area Ao [m2], surface temperature To [K], convection coefficient ha [W/(m2 K)], emissivity epsilon and Stefan\u2013Boltzmann constant sigma [W/(m2 K4)], the retained paths have the form",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "section": "Governing balances and heat paths",
+      "text": "Source areas and native cylindrical normalization are recorded per section. The equivalent conductivity k_eff=g(T) k_source, with dimensionless geometry factor g(T), matches the source parallel-path resistance at common-temperature table nodes. It is a geometry reduction coefficient, not intrinsic measured conductivity; different layer temperatures can break that common-temperature equivalence.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Source areas and native cylindrical normalization are recorded per section.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The equivalent conductivity k_eff=g(T) k_source, with dimensionless geometry factor g(T), matches the source parallel-path resistance at common-temperature table nodes.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "It is a geometry reduction coefficient, not intrinsic measured conductivity; different layer temperatures can break that common-temperature equivalence.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "section": "Governing balances and heat paths",
+      "text": "The installed input uses the native Default/Pipe fluid film option. Its registry defaults and recorded coefficient do not establish the exact installed Nu/Re/Pr formula, regime logic, length fallback or entry reset. No constant Nusselt number is assumed here. This unresolved closure body limits physical interpretation without preventing documentation of the actual selected input.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The installed input uses the native Default/Pipe fluid film option.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Its registry defaults and recorded coefficient do not establish the exact installed Nu/Re/Pr formula, regime logic, length fallback or entry reset.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "No constant Nusselt number is assumed here.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "This unresolved closure body limits physical interpretation without preventing documentation of the actual selected input.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "section": "Governing balances and heat paths",
+      "text": "The four cap paths instead use solved core bulk temperature Tbar_s and prescribed ambient, with grouped conductance Us [W/K] and cap heat Qcap,s [W]:",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The four cap paths instead use solved core bulk temperature Tbar_s and prescribed ambient, with grouped conductance Us [W/K] and cap heat Qcap,s [W]:",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "section": "Governing balances and heat paths",
+      "text": "Beta scales these four direct sinks only. It does not scale wall conductivity. Seven source cap patches map to four sinks; eleven layered side-wall paths are already folded into equivalent wall terms. Adding those side-wall paths again would count them twice. Separate branch temperatures, branch geometry and conservative core-to-branch transport are unresolved, so a cap discrepancy cannot uniquely identify an insulation resistance.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Beta scales these four direct sinks only.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It does not scale wall conductivity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Seven source cap patches map to four sinks; eleven layered side-wall paths are already folded into equivalent wall terms.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Adding those side-wall paths again would count them twice.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Separate branch temperatures, branch geometry and conservative core-to-branch transport are unresolved, so a cap discrepancy cannot uniquely identify an insulation resistance.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "section": "Governing balances and heat paths",
+      "text": "Let P be total solid generation, Qw outward solid exterior transfer, Qwf wall-to-fluid transfer, Qc the signed cooler source and Qcap outward direct-cap transfer, all [W]. The reduced ledgers are",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Let P be total solid generation, Qw outward solid exterior transfer, Qwf wall-to-fluid transfer, Qc the signed cooler source and Qcap outward direct-cap transfer, all [W].",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The reduced ledgers are",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "section": "Governing balances and heat paths",
+      "text": "Cap heat is counted once. The core cooler sections pipe_10 and pipe_11 have no native wall or film state; a zero wall-to-fluid entry there records an absent exchange path, not zero applied cooler removal. Adjacent ordinary-wall temperatures cannot be reassigned to unsupported cooler surfaces.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Cap heat is counted once.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The core cooler sections pipe_10 and pipe_11 have no native wall or film state; a zero wall-to-fluid entry there records an absent exchange path, not zero applied cooler removal.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Adjacent ordinary-wall temperatures cannot be reassigned to unsupported cooler surfaces.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "section": "Governing balances and heat paths",
+      "text": "Equation/source discussion: [report_model_equations](sources/report_model_equations.md) (source S004); cap grouping: [accepted interpretation](sources/heat/DIRECT_CAP_INTERPRETATION.md); current source inventory: [current_source_inventory](sources/current_source_inventory.md) (source S014).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Equation/source discussion: [report_model_equations](sources/report_model_equations.md) (source S004); cap grouping: [accepted interpretation](sources/heat/DIRECT_CAP_INTERPRETATION.md); current source inventory: [current_source_inventory](sources/current_source_inventory.md) (source S014).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "section": "Dimensions, topology and material laws",
+      "text": "These tables transcribe the retained Salt3 geometry/translation packet shared by the declared model. Case-specific boundary values and powers remain in the ten tables above. Stack identifiers refer to source material combinations, not additional adjustable parameters.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "These tables transcribe the retained Salt3 geometry/translation packet shared by the declared model.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Case-specific boundary values and powers remain in the ten tables above.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Stack identifiers refer to source material combinations, not additional adjustable parameters.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "section": "Dimensions, topology and material laws",
+      "text": "For each source property a(T)=sum a_n T^n, T is kelvin. The following coefficient vectors start at n=0 and omit trailing zeros. Conductivity units are W/(m K), density kg/m3 and specific heat J/(kg K). They are source-assumed laws; the input applies its documented equivalent conductivity transformation. Tabulation over 250\u2013900 K does not establish physical applicability over that whole range.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "For each source property a(T)=sum a_n T^n, T is kelvin.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The following coefficient vectors start at n=0 and omit trailing zeros.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Conductivity units are W/(m K), density kg/m3 and specific heat J/(kg K).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "They are source-assumed laws; the input applies its documented equivalent conductivity transformation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Tabulation over 250\u2013900 K does not establish physical applicability over that whole range.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "section": "Dimensions, topology and material laws",
+      "text": "Fluid density is rho(T)=2293.6\u22120.7497T kg/m3 and cp=1423.47 J/(kg K). Viscosity and conductivity are the exact 102-knot source tables in the executed deck, not newly evaluated laws. The numerical fluid gate is 420\u2013695 K; it does not establish cold-branch phase applicability. Steel, insulation, quartz and heater-stack source IDs, their exact tables and resistance transformations are preserved in [salt3_DIMENSIONS_AND_RESISTANCE.json](sources/salt3_DIMENSIONS_AND_RESISTANCE.json.json) (source S020) and [salt3_MODEL_TRANSLATION.json](sources/salt3_MODEL_TRANSLATION.json.json) (source S018).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Fluid density is rho(T)=2293.6\u22120.7497T kg/m3 and cp=1423.47 J/(kg K).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Viscosity and conductivity are the exact 102-knot source tables in the executed deck, not newly evaluated laws.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The numerical fluid gate is 420\u2013695 K; it does not establish cold-branch phase applicability.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Steel, insulation, quartz and heater-stack source IDs, their exact tables and resistance transformations are preserved in [salt3_DIMENSIONS_AND_RESISTANCE.json](sources/salt3_DIMENSIONS_AND_RESISTANCE.json.json) (source S020) and [salt3_MODEL_TRANSLATION.json](sources/salt3_MODEL_TRANSLATION.json.json) (source S018).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "section": "Input composition and actual execution",
+      "text": "The portable case masks load the base model, then the frozen coefficients, then override case-specific boundary/source values. For example:",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The portable case masks load the base model, then the frozen coefficients, then override case-specific boundary/source values.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "For example:",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "section": "Input composition and actual execution",
+      "text": "The base retains its historical beta default near 0.65. The later coefficient include overrides it to 0.4214328637393796; reading the base alone gives the wrong retained model. Portable include composition is an archived reconstruction, not proof of a new solve. The standalone inputs under inputs/as_run are the actual executed decks and control their historical identity. All ten masks, the complete base and coefficients are included, with exact hashes in SOURCE_INDEX.json.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The base retains its historical beta default near 0.65.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The later coefficient include overrides it to 0.4214328637393796; reading the base alone gives the wrong retained model.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Portable include composition is an archived reconstruction, not proof of a new solve.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The standalone inputs under inputs/as_run are the actual executed decks and control their historical identity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "All ten masks, the complete base and coefficients are included, with exact hashes in SOURCE_INDEX.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "section": "Worked actual input: Salt3",
+      "text": "The preceding Salt3 case table defines the physical question, inputs, boundary/initial conditions, mesh and gates for this example. The following selected lines are copied from its actual executed standalone deck; omitted placement, functions and other components remain in the complete input. This annotated excerpt is explanatory and is not a separate executable case.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The preceding Salt3 case table defines the physical question, inputs, boundary/initial conditions, mesh and gates for this example.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The following selected lines are copied from its actual executed standalone deck; omitted placement, functions and other components remain in the complete input.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "This annotated excerpt is explanatory and is not a separate executable case.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "section": "Worked actual input: Salt3",
+      "text": "Global SC_WF carries the retained Darcy multiplier. The ordinary wall parameter object supplies hydraulic area/diameter, cylindrical radius, layer thicknesses, materials and radial elements; pipe_00 references that object and adds its actual axial length and fluid mesh. User_defined_WF_parameters selects the 64/Re friction form, while fluid_conduction=false is an explicit fluid switch. These friction settings do not identify the native thermal film correlation. The wall dimension declaration does not independently prove axial solid connectivity.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Global SC_WF carries the retained Darcy multiplier.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The ordinary wall parameter object supplies hydraulic area/diameter, cylindrical radius, layer thicknesses, materials and radial elements; pipe_00 references that object and adds its actual axial length and fluid mesh.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "User_defined_WF_parameters selects the 64/Re friction form, while fluid_conduction=false is an explicit fluid switch.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "These friction settings do not identify the native thermal film correlation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "The wall dimension declaration does not independently prove axial solid connectivity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "section": "Worked actual input: Salt3",
+      "text": "The [complete Salt3 executed input](inputs/as_run/salt_3/input.i), [native command](inputs/as_run/salt_3/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_3/completion.json) and [source translation](inputs/as_run/salt_3/MODEL_TRANSLATION.json) preserve the complete case. [MODEL_AND_INPUTS.md](MODEL_AND_INPUTS.md) provides all ten full case records and the source/input index. The shared base/coefficient/mask composition above is a later portable reconstruction; it is not substituted for the standalone deck that actually ran.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The [complete Salt3 executed input](inputs/as_run/salt_3/input.i), [native command](inputs/as_run/salt_3/EXACT_NATIVE_COMMAND.json), [completion](inputs/as_run/salt_3/completion.json) and [source translation](inputs/as_run/salt_3/MODEL_TRANSLATION.json) preserve the complete case. [MODEL_AND_INPUTS.md](MODEL_AND_INPUTS.md) provides all ten full case records and the source/input index.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The shared base/coefficient/mask composition above is a later portable reconstruction; it is not substituted for the standalone deck that actually ran.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "section": "Worked actual input: Salt3",
+      "text": "Each case\u2019s exact command preserves application path, launcher/CLI overrides and runtime configuration. Completion and native endpoint proofs remain distinct from source preparation and numerical acceptance. Source-to-binary correspondence is limited by the original evidence; hashing today cannot recreate a historical build proof.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Each case\u2019s exact command preserves application path, launcher/CLI overrides and runtime configuration.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Completion and native endpoint proofs remain distinct from source preparation and numerical acceptance.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Source-to-binary correspondence is limited by the original evidence; hashing today cannot recreate a historical build proof.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "section": "Solver acceptance and execution records",
+      "text": "The requested and accepted time scheme is Steady in all ten cases; there is no physical timestep to report. The following completion entries record elapsed wall seconds for each original evaluation wrapper. They are not summed as elapsed campaign time and are not pure linear-solver timings.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The requested and accepted time scheme is Steady in all ten cases; there is no physical timestep to report.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The following completion entries record elapsed wall seconds for each original evaluation wrapper.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "They are not summed as elapsed campaign time and are not pure linear-solver timings.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "section": "Solver acceptance and execution records",
+      "text": "These statuses admit the declared reduced outputs under their original gates. They do not assess every closure or demonstrate CFD reproduction. Nonlinear stopping, mesh sensitivity and conservation answer different questions; a small reduced balance can coexist with appreciable temperature discrepancy.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "These statuses admit the declared reduced outputs under their original gates.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "They do not assess every closure or demonstrate CFD reproduction.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Nonlinear stopping, mesh sensitivity and conservation answer different questions; a small reduced balance can coexist with appreciable temperature discrepancy.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "The original deterministic bounded coordinate-poll fit varied beta and eta only. It used engineering-scaled flow and fluid-temperature errors with case/family balancing; absent or rejected observations were unavailable, never zero errors. The frozen temperature scales came from historical six-point ranges, not measurement standard deviations. Leave-one-nominal-out variation describes sensitivity to training membership with prior model-development exposure, not independent statistical samples or coefficient confidence intervals.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The original deterministic bounded coordinate-poll fit varied beta and eta only.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It used engineering-scaled flow and fluid-temperature errors with case/family balancing; absent or rejected observations were unavailable, never zero errors.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The frozen temperature scales came from historical six-point ranges, not measurement standard deviations.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Leave-one-nominal-out variation describes sensitivity to training membership with prior model-development exposure, not independent statistical samples or coefficient confidence intervals.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "`/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/assessment_metrics_01/training_replay_01/README.md`",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "`/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/assessment_metrics_01/training_replay_01/README.md`",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "The coordinate-poll fit selected $\\beta=0.4214328637393796$ and $\\eta=1.774810169339359$. The same pair was used for the six fixed test predictions. All ten cases passed the original declared reduced-model checks. That numerical result allows their inputs and supported observations to be received; it does not establish close CFD agreement.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The coordinate-poll fit selected $\\beta=0.4214328637393796$ and $\\eta=1.774810169339359$.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The same pair was used for the six fixed test predictions.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "All ten cases passed the original declared reduced-model checks.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "That numerical result allows their inputs and supported observations to be received; it does not establish close CFD agreement.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "Let $e_i=\\widehat y_i-y_i$ be model prediction minus its assessed reference. Flow errors have units kg/s and temperature errors have units K. For $N$ observations within one family, root mean square error is",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Let $e_i=\\widehat y_i-y_i$ be model prediction minus its assessed reference.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Flow errors have units kg/s and temperature errors have units K.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "For $N$ observations within one family, root mean square error is",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "The following values are copied from the issued statistics; no calculation or scoring was repeated for this draft.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The following values are copied from the issued statistics; no calculation or scoring was repeated for this draft.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "The available test rows overpredict their references: reported mean signed errors are 0.00077544476 kg/s for flow and 8.8447369 K for fluid temperature. The larger reported test temperature error is a warning for the supported comparison. Training and test stations, sample counts, operators and time windows differ, so these two RMSE values do not by themselves isolate generalization error or define a prediction interval. The dimensionless weighted optimization objective is a separate quantity, not a percentage error.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The available test rows overpredict their references: reported mean signed errors are 0.00077544476 kg/s for flow and 8.8447369 K for fluid temperature.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The larger reported test temperature error is a warning for the supported comparison.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Training and test stations, sample counts, operators and time windows differ, so these two RMSE values do not by themselves isolate generalization error or define a prediction interval.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The dimensionless weighted optimization objective is a separate quantity, not a percentage error.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "The training reconstruction exactly reproduced the published objective without refitting. Its residual rows were newly reconstructed after freeze, rather than recovered from a producer-published training-error table. Its preservation step also physically hashed test-bearing parent files while logically decoding and scoring only training responses. That distinction is retained in the provenance clarification:",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The training reconstruction exactly reproduced the published objective without refitting.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Its residual rows were newly reconstructed after freeze, rather than recovered from a producer-published training-error table.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Its preservation step also physically hashed test-bearing parent files while logically decoding and scoring only training responses.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "That distinction is retained in the provenance clarification:",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "[Training reconstruction: physical hash access and logical response use](/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/assessment_metrics_01/training_replay_01/PROVENANCE_ADDENDUM.md)",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "[Training reconstruction: physical hash access and logical response use](/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/assessment_metrics_01/training_replay_01/PROVENANCE_ADDENDUM.md)",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "section": "Fitting method, observed errors and uncertainty",
+      "text": "`/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/assessment_metrics_01/training_replay_01/PROVENANCE_ADDENDUM.md`",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "`/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/assessment_metrics_01/training_replay_01/PROVENANCE_ADDENDUM.md`",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "section": "Per-case supported flow and temperature errors",
+      "text": "These are copied stored descriptive statistics, with signed bias defined as prediction minus reference. The training rows were reconstructed after freeze with the original scorer; test rows were already stored. Displayed per-case values are rounded to nine significant digits; preserved CSV values are unchanged. Family counts and operator differences prevent interpreting them as identical sampling. Native units remain separate. The actual case tables precede these results; no new scoring is performed.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "These are copied stored descriptive statistics, with signed bias defined as prediction minus reference.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The training rows were reconstructed after freeze with the original scorer; test rows were already stored.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Displayed per-case values are rounded to nine significant digits; preserved CSV values are unchanged.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Family counts and operator differences prevent interpreting them as identical sampling.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Native units remain separate.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 6,
+          "text": "The actual case tables precede these results; no new scoring is performed.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "section": "Six retrospective tests",
+      "text": "No measurement-noise distribution, input covariance or calibrated discrepancy distribution is supplied. Reference temporal support and observation operators differ. Mesh sensitivity, calibration-member sensitivity and reference discrepancy therefore cannot be combined into a probability-based uncertainty band without another justified model.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "No measurement-noise distribution, input covariance or calibrated discrepancy distribution is supplied.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Reference temporal support and observation operators differ.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Mesh sensitivity, calibration-member sensitivity and reference discrepancy therefore cannot be combined into a probability-based uncertainty band without another justified model.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "section": "Hydraulic and thermal performance evidence",
+      "text": "The error tables above quantify supported observations; they do not supply universal pass/fail tolerances for a physical loop. The following evidence statuses grade what can presently be assessed. They are descriptive reporting categories, not new numerical gates, arbitrary letter grades or probability statements. PAPER-006 must establish any additional justified performance criteria before new scoring.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The error tables above quantify supported observations; they do not supply universal pass/fail tolerances for a physical loop.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The following evidence statuses grade what can presently be assessed.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "They are descriptive reporting categories, not new numerical gates, arbitrary letter grades or probability statements.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "PAPER-006 must establish any additional justified performance criteria before new scoring.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "section": "Hydraulic and thermal performance evidence",
+      "text": "A useful assessment can therefore report flow/temperature errors and inspect grouped heat/pressure diagnostics now. It must leave unavailable wall, local-loss and complete-path conclusions open. No result has been promoted from an imposed input or a numerical receipt into independent physical validation.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "A useful assessment can therefore report flow/temperature errors and inspect grouped heat/pressure diagnostics now.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It must leave unavailable wall, local-loss and complete-path conclusions open.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "No result has been promoted from an imposed input or a numerical receipt into independent physical validation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "section": "Section heat-transfer and heat-loss pathways",
+      "text": "The actual cases, stacks and boundary laws above define where heat can move. Solid heating is applied in specified heater annuli; the quartz test section has its own source. Coupled walls exchange heat with the fluid through the native film treatment, conduct radially through the selected layers, and reject heat through exterior convection and radiation. The cap sinks instead connect solved core-fluid temperature directly to ambient through their grouped transport law. Prescribed cooler removal enters the fluid ledger and is not an independently predicted heat-exchanger capacity.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The actual cases, stacks and boundary laws above define where heat can move.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Solid heating is applied in specified heater annuli; the quartz test section has its own source.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Coupled walls exchange heat with the fluid through the native film treatment, conduct radially through the selected layers, and reject heat through exterior convection and radiation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The cap sinks instead connect solved core-fluid temperature directly to ambient through their grouped transport law.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Prescribed cooler removal enters the fluid ledger and is not an independently predicted heat-exchanger capacity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "section": "Section heat-transfer and heat-loss pathways",
+      "text": "The accepted local comparison groups are the available shared reporting units. They are not a newly proven one-to-one match between every physical CFD section and every native wall. The table gives exact issued group membership from the saved heat comparison, with compact display IDs used in the figure. Per-case rows remain authoritative; a physical32 mapping and conservative full path ledger remain NULL/unqualified in the received PAPER-003 source-only schemas. No source area, nearest coordinate or name similarity is used to create a new match.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The accepted local comparison groups are the available shared reporting units.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "They are not a newly proven one-to-one match between every physical CFD section and every native wall.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The table gives exact issued group membership from the saved heat comparison, with compact display IDs used in the figure.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Per-case rows remain authoritative; a physical32 mapping and conservative full path ledger remain NULL/unqualified in the received PAPER-003 source-only schemas.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "No source area, nearest coordinate or name similarity is used to create a new match.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "section": "Section heat-transfer and heat-loss pathways",
+      "text": "The [machine-readable group map](data/COMPARISON_GROUPS.json) and [all signed case/group rates](sources/heat/SIGNED_HEAT_COMPARISON.csv) retain CFD patch membership, signs and watts. The following common model-path table identifies what each quantity means before the numerical heat comparison.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The [machine-readable group map](data/COMPARISON_GROUPS.json) and [all signed case/group rates](sources/heat/SIGNED_HEAT_COMPARISON.csv) retain CFD patch membership, signs and watts.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The following common model-path table identifies what each quantity means before the numerical heat comparison.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "section": "Regional heat comparison for all four training and six retrospective tests",
+      "text": "The case/model/BC tables above and paired CFD case routes control these results. Positive inner transfer is fluid to wall: SAM is minus stored wall-to-fluid heat, while CFD is outward native heat.q integrated on its named patches. Multiple SAM sections share a CFD group; there are sixteen shared inner groups, not 28 independent wall observations. Direct-cap rates remain a separate four-path family. The published tables below are copied without refitting or recomputing scientific fields.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The case/model/BC tables above and paired CFD case routes control these results.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Positive inner transfer is fluid to wall: SAM is minus stored wall-to-fluid heat, while CFD is outward native heat.q integrated on its named patches.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Multiple SAM sections share a CFD group; there are sixteen shared inner groups, not 28 independent wall observations.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Direct-cap rates remain a separate four-path family.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "The published tables below are copied without refitting or recomputing scientific fields.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "section": "Definitions and signs",
+      "text": "Let $Q_{S,g}$ and $Q_{C,g}$ be the SAM and CFD heat-transfer rates for shared group $g$, in watts. For inner groups, positive heat transfer is fluid to wall. The SAM quantity is minus the stored wall-to-fluid rate, summed only over the sections assigned to that group. The CFD quantity is the outward native heat.q integral over its assigned patches. Direct-cap rates are positive from fluid to ambient and are reported independently.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Let $Q_{S,g}$ and $Q_{C,g}$ be the SAM and CFD heat-transfer rates for shared group $g$, in watts.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "For inner groups, positive heat transfer is fluid to wall.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The SAM quantity is minus the stored wall-to-fluid rate, summed only over the sections assigned to that group.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The CFD quantity is the outward native heat.q integral over its assigned patches.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Direct-cap rates are positive from fluid to ambient and are reported independently.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "section": "Definitions and signs",
+      "text": "Here N is the number of groups in that family; D_MA and D_max [W] are the mean and maximum absolute differences.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Here N is the number of groups in that family; D_MA and D_max [W] are the mean and maximum absolute differences.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "section": "Definitions and signs",
+      "text": "Here $D_{\\mathrm{MA}}$ is the mean absolute numerical difference and $D_{\\max}$ is the largest absolute numerical difference, both in watts. They describe the supplied computational quantities; neither is a physical error estimate, a new training objective or an acceptance score. The signed sums below are taken within each path family. Inner and direct-cap totals are never added to construct a new global heat budget.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Here $D_{\\mathrm{MA}}$ is the mean absolute numerical difference and $D_{\\max}$ is the largest absolute numerical difference, both in watts.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "They describe the supplied computational quantities; neither is a physical error estimate, a new training objective or an acceptance score.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The signed sums below are taken within each path family.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Inner and direct-cap totals are never added to construct a new global heat budget.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "section": "Sixteen shared inner-wall groups",
+      "text": "The table summarizes all sixteen groups per case. Negative signed inner totals mean that the selected heated/cooled wall groups transfer net energy into the fluid under the chosen sign convention; they are not negative exterior heat losses. A net sum may hide offsetting local differences, so the mean and maximum absolute differences are also reported. Full group membership and signed values remain in the CSV.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The table summarizes all sixteen groups per case.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Negative signed inner totals mean that the selected heated/cooled wall groups transfer net energy into the fluid under the chosen sign convention; they are not negative exterior heat losses.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "A net sum may hide offsetting local differences, so the mean and maximum absolute differences are also reported.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Full group membership and signed values remain in the CSV.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "section": "Four direct-cap paths",
+      "text": "These are the reduced model's direct fluid-to-ambient cap paths and their separately mapped CFD patches. SAM gives a lower summed cap rate than CFD in every case in this table. That is a descriptive difference between the two defined paths; it does not establish an identified end-loss resistance or justify changing the fitted model.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "These are the reduced model's direct fluid-to-ambient cap paths and their separately mapped CFD patches.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "SAM gives a lower summed cap rate than CFD in every case in this table.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "That is a descriptive difference between the two defined paths; it does not establish an identified end-loss resistance or justify changing the fitted model.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "section": "Four direct-cap paths",
+      "text": "Full signed rates and group membership: [200-row CSV](sources/heat/SIGNED_HEAT_COMPARISON.csv). A small preview follows; all rates are watts. The original accepted report and export receipt identify arithmetic, original input joins and independent receiving: [heat_result_report](sources/heat_result_report.md) (source S006).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Full signed rates and group membership: [200-row CSV](sources/heat/SIGNED_HEAT_COMPARISON.csv).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "A small preview follows; all rates are watts.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The original accepted report and export receipt identify arithmetic, original input joins and independent receiving: [heat_result_report](sources/heat_result_report.md) (source S006).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "section": "Four direct-cap paths",
+      "text": "The smaller summed SAM cap rate in each case identifies a discrepancy in the declared comparison. It does not isolate a missing resistance: the four-sink reduction uses core temperatures while local branch/cap temperatures and boundary-operator equivalence remain unresolved. No new target or coefficient update follows from this transcription.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The smaller summed SAM cap rate in each case identifies a discrepancy in the declared comparison.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It does not isolate a missing resistance: the four-sink reduction uses core temperatures while local branch/cap temperatures and boundary-operator equivalence remain unresolved.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "No new target or coefficient update follows from this transcription.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "section": "Heat-transfer differences across all ten cases",
+      "text": "The actual case/model/BC tables above control every row. The figure displays the issued signed difference, SAM minus CFD, in watts for each shared group; it performs no new field extraction or scoring. Rows preserve the four training cases followed by all six retrospective tests. Left columns I01\u2013I16 are the shared inner-wall groups; right columns C01\u2013C04 are the separate cap paths defined in the group map. Positive values mean larger SAM fluid-to-wall or fluid-to-ambient transfer under that family\u2019s sign convention. A common color scale compares magnitudes but does not make the two families additive or statistically independent.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The actual case/model/BC tables above control every row.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The figure displays the issued signed difference, SAM minus CFD, in watts for each shared group; it performs no new field extraction or scoring.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Rows preserve the four training cases followed by all six retrospective tests.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Left columns I01\u2013I16 are the shared inner-wall groups; right columns C01\u2013C04 are the separate cap paths defined in the group map.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Positive values mean larger SAM fluid-to-wall or fluid-to-ambient transfer under that family\u2019s sign convention.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 6,
+          "text": "A common color scale compares magnitudes but does not make the two families additive or statistically independent.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "section": "Heat-transfer differences across all ten cases",
+      "text": "![Signed regional heat-transfer differences in watts for all four training and six retrospective cases. Source: issued SIGNED_HEAT_COMPARISON.csv; display groups: COMPARISON_GROUPS.json. Color shows descriptive computational differences, not physical error bounds.](figures/heat_difference.svg)",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "![Signed regional heat-transfer differences in watts for all four training and six retrospective cases.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Source: issued SIGNED_HEAT_COMPARISON.csv; display groups: COMPARISON_GROUPS.json.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Color shows descriptive computational differences, not physical error bounds.](figures/heat_difference.svg)",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "section": "Heat-transfer differences across all ten cases",
+      "text": "The cap and inner groups retain different physical meanings. Interpret their patterns using the pathway table and unresolved branch-temperature/operator qualifications, rather than treating a uniform color as a fitted local resistance. The [plot receipt](data/FIGURE_RECEIPT.json) identifies its source hash and programmatic layout checks; the figure has not been visually inspected.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The cap and inner groups retain different physical meanings.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Interpret their patterns using the pathway table and unresolved branch-temperature/operator qualifications, rather than treating a uniform color as a fitted local resistance.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The [plot receipt](data/FIGURE_RECEIPT.json) identifies its source hash and programmatic layout checks; the figure has not been visually inspected.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "section": "Pressure differences, friction and buoyancy",
+      "text": "For axial coordinate s [m], length L [m], static pressure p [Pa], density rho [kg/m3], velocity u [m/s], viscosity mu [Pa s], diameter Dh [m] and vertical tangent tz, define static difference Delta p, signed gravity G, selected wall term W, acceleration A and diagnostic remainder R, all in pascals:",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "For axial coordinate s [m], length L [m], static pressure p [Pa], density rho [kg/m3], velocity u [m/s], viscosity mu [Pa s], diameter Dh [m] and vertical tangent tz, define static difference Delta p, signed gravity G, selected wall term W, acceleration A and diagnostic remainder R, all in pascals:",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "section": "Pressure differences, friction and buoyancy",
+      "text": "Static pressure difference includes gravity and acceleration; it is not irreversible friction loss. R is a reconstructed diagnostic, not the assembled native momentum residual or a new convergence criterion. Variable-density acceleration is not generally an endpoint dynamic-pressure difference.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Static pressure difference includes gravity and acceleration; it is not irreversible friction loss.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "R is a reconstructed diagnostic, not the assembled native momentum residual or a new convergence criterion.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Variable-density acceleration is not generally an endpoint dynamic-pressure difference.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "section": "Pressure differences, friction and buoyancy",
+      "text": "The historical master\u2019s models use separate developing-flow multipliers, leg corrections and bend/contraction/expansion terms. Their pressure budgets retain their own case/source definitions and cannot be presented as native SAM budgets. Global terms without a supported section allocation stay unallocated. The diagnostic below is copied from the issued native table; it does not infer measured CFD irreversible loss from Cartesian traction.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The historical master\u2019s models use separate developing-flow multipliers, leg corrections and bend/contraction/expansion terms.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Their pressure budgets retain their own case/source definitions and cannot be presented as native SAM budgets.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Global terms without a supported section allocation stay unallocated.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The diagnostic below is copied from the issued native table; it does not infer measured CFD irreversible loss from Cartesian traction.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "section": "Native Salt2 pressure budget",
+      "text": "The Salt2 case/model/BC and exact input table above controls this fixed nominal example. It is not selected for the smallest error. The table separates static pressure, gravity, selected distributed wall resistance and acceleration, all in Pa, using the definitions above. The linked CSV retains all 320 rows for all ten cases; these rows are diagnostic reconstructions and add no new acceptance gate.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The Salt2 case/model/BC and exact input table above controls this fixed nominal example.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "It is not selected for the smallest error.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The table separates static pressure, gravity, selected distributed wall resistance and acceleration, all in Pa, using the definitions above.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The linked CSV retains all 320 rows for all ten cases; these rows are diagnostic reconstructions and add no new acceptance gate.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "section": "Native Salt2 pressure budget",
+      "text": "Complete [native pressure CSV](sources/pressure/NATIVE_PRESSURE_BUDGETS.csv), with the preceding table as its preview. On vertical pipe_00, gravity nearly balances static pressure; horizontal pipe_06 instead has zero gravity. Their static differences should therefore not be compared as friction losses. The issued [pressure report](sources/pressure/PRESSURE_LOSS_DISTRIBUTIONS.md) retains original provenance and limits.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Complete [native pressure CSV](sources/pressure/NATIVE_PRESSURE_BUDGETS.csv), with the preceding table as its preview.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "On vertical pipe_00, gravity nearly balances static pressure; horizontal pipe_06 instead has zero gravity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Their static differences should therefore not be compared as friction losses.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "The issued [pressure report](sources/pressure/PRESSURE_LOSS_DISTRIBUTIONS.md) retains original provenance and limits.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "section": "Native Salt2 pressure budget",
+      "text": "Pressure formulations and current source-defined coverage: [pressure_current](sources/pressure_current.md) (source S011); historical model assumptions before those comparisons: [master_case_table](sources/master_case_table.md) (source S009). The comparison retains the unresolved P6 name rather than substituting C6 or F6.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Pressure formulations and current source-defined coverage: [pressure_current](sources/pressure_current.md) (source S011); historical model assumptions before those comparisons: [master_case_table](sources/master_case_table.md) (source S009).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The comparison retains the unresolved P6 name rather than substituting C6 or F6.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "section": "Histories, failures and the retained decision",
+      "text": "The original finite searches and their rejected cases remain evidence. A native executable reaching finality can still fail a fluid-temperature-domain gate; an operational wrapper failure is different from a rejected scientific state. Later reports do not erase either category or loosen the original tolerances.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The original finite searches and their rejected cases remain evidence.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "A native executable reaching finality can still fail a fluid-temperature-domain gate; an operational wrapper failure is different from a rejected scientific state.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Later reports do not erase either category or loosen the original tolerances.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "section": "Histories, failures and the retained decision",
+      "text": "The December14 directional study has its own sixteen executed cases, boundary records and gates, linked before its outcomes below. Its case family changes coefficient directions and is separate from the ten-case retained comparison.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The December14 directional study has its own sixteen executed cases, boundary records and gates, linked before its outcomes below.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Its case family changes coefficient directions and is separate from the ten-case retained comparison.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "section": "Histories, failures and the retained decision",
+      "text": "Read [axis_case_table](sources/axis_case_table.md) (source S013) before the directional-study outcome; full results and failure rows are in [axis_study](sources/axis_study.md) (source S012).",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Read [axis_case_table](sources/axis_case_table.md) (source S013) before the directional-study outcome; full results and failure rows are in [axis_study](sources/axis_study.md) (source S012).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "section": "Histories, failures and the retained decision",
+      "text": "The issued directional-study decision retains the original coefficient pair: fourteen of sixteen cases passed the study gates, while two Salt1 states failed the original property-domain gate after accepted native execution. Neither admitted change improved the saved training objective. The six retrospective tests were not reassessed by that directional study. These finite results do not establish a global optimum.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The issued directional-study decision retains the original coefficient pair: fourteen of sixteen cases passed the study gates, while two Salt1 states failed the original property-domain gate after accepted native execution.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Neither admitted change improved the saved training objective.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The six retrospective tests were not reassessed by that directional study.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "These finite results do not establish a global optimum.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "section": "Histories, failures and the retained decision",
+      "text": "Before interpreting the distinct operational failure, read its [actual full case/model/BC table](sources/failures/CASE_RECORD.md), [executed input](sources/failures/input.i), [runtime configuration](sources/failures/CONFIG_RESOLVED.json), [native command](sources/failures/command.json) and [original completion](sources/failures/completion.json). The source-linked [failure trace](sources/failures/failure_trace.json) preserves exact original identities and review receipts. It is a different Salt1 invocation from the accepted retained case above.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Before interpreting the distinct operational failure, read its [actual full case/model/BC table](sources/failures/CASE_RECORD.md), [executed input](sources/failures/input.i), [runtime configuration](sources/failures/CONFIG_RESOLVED.json), [native command](sources/failures/command.json) and [original completion](sources/failures/completion.json).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The source-linked [failure trace](sources/failures/failure_trace.json) preserves exact original identities and review receipts.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "It is a different Salt1 invocation from the accepted retained case above.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "section": "Histories, failures and the retained decision",
+      "text": "That original operational completion remains NATIVE_PROCESS_REJECTED. The saved diagnosis records a helper thread disappearing during a process snapshot while the main process identity and expected arguments were present. This is consistent with a finalization race, but it does not qualify the missing external post-MPI endpoint or make the original invocation accepted. Later empty-argument diagnostics arose during teardown and are not substituted as the initial cause. Missing native result files remain missing; no retry or result reclassification follows from this report.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "That original operational completion remains NATIVE_PROCESS_REJECTED.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The saved diagnosis records a helper thread disappearing during a process snapshot while the main process identity and expected arguments were present.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "This is consistent with a finalization race, but it does not qualify the missing external post-MPI endpoint or make the original invocation accepted.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Later empty-argument diagnostics arose during teardown and are not substituted as the initial cause.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "Missing native result files remain missing; no retry or result reclassification follows from this report.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "section": "Histories, failures and the retained decision",
+      "text": "The older report preserves held CFD full-frame recoveries, rejected native/calibration states and historical master-model failures. Their actual cases, controls and explanations remain in [report_model_equations](sources/report_model_equations.md) (source S004); no unsupported failed-case values are promoted into this report. The current source inventory is complete, not an active unfinished campaign.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The older report preserves held CFD full-frame recoveries, rejected native/calibration states and historical master-model failures.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Their actual cases, controls and explanations remain in [report_model_equations](sources/report_model_equations.md) (source S004); no unsupported failed-case values are promoted into this report.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The current source inventory is complete, not an active unfinished campaign.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "section": "Remaining evidence and what can continue",
+      "text": "Independent branch dimensions and connectivity, conservative core-to-branch transport, and cold-temperature property/phase applicability remain missing for selecting a new thermal architecture. This is a source-specific scientific HOLD. It does not prevent reporting accepted computations, preserving inputs or resolving source documentation. MainSAM retains authority over scientific selection, budgets and release.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Independent branch dimensions and connectivity, conservative core-to-branch transport, and cold-temperature property/phase applicability remain missing for selecting a new thermal architecture.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "This is a source-specific scientific HOLD.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "It does not prevent reporting accepted computations, preserving inputs or resolving source documentation.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "MainSAM retains authority over scientific selection, budgets and release.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "section": "Remaining evidence and what can continue",
+      "text": "The defensible current use is inspection of the declared model\u2019s conditional responses and regional discrepancies. Independent cooler prediction, physically qualified local wall/pressure equivalence, full energy correspondence and uncertainty intervals need separate evidence. Report completion and a successful LaTeX build establish documentation readiness only; they do not resolve those scientific limits.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The defensible current use is inspection of the declared model\u2019s conditional responses and regional discrepancies.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Independent cooler prediction, physically qualified local wall/pressure equivalence, full energy correspondence and uncertainty intervals need separate evidence.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Report completion and a successful LaTeX build establish documentation readiness only; they do not resolve those scientific limits.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "section": "Incomplete analysis and coordinated next actions",
+      "text": "The all-ten scope is fixed. Existing supported results are published here without claiming that the physical-section analysis is complete. The operational Sol coordinator receives the following missing deliverables; MainSAM alone authorizes scientific runtime and budgets, and the writer alone integrates reviewed material into this checkout.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The all-ten scope is fixed.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Existing supported results are published here without claiming that the physical-section analysis is complete.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The operational Sol coordinator receives the following missing deliverables; MainSAM alone authorizes scientific runtime and budgets, and the writer alone integrates reviewed material into this checkout.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "section": "Incomplete analysis and coordinated next actions",
+      "text": "The writer\u2019s exact coordination request, task ACK and publication receipt are retained with the author request bundle. Each incoming analysis must identify its actual case, input/config/CLI/completion, physical support, signs/units, exposure and evidence limits. Unavailable quantities remain explicit rather than receiving plausible values. This working-paper status allows useful source publication while the named assessment work proceeds.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The writer\u2019s exact coordination request, task ACK and publication receipt are retained with the author request bundle.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Each incoming analysis must identify its actual case, input/config/CLI/completion, physical support, signs/units, exposure and evidence limits.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Unavailable quantities remain explicit rather than receiving plausible values.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "This working-paper status allows useful source publication while the named assessment work proceeds.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "section": "Sources, reproducibility and publication",
+      "text": "The active author-selected source is GitHub Andresfierro231/sam-report. The original main.tex is preserved in Git history and history/initial_main.tex. The earlier blocked Overleaf route and issued local technical report are historical evidence, not current publication dependencies. SOURCE_INDEX.md/JSON preserve exact original paths, compact copies and hashes; TECHNICAL_REPORT.md is the prior issued existing-evidence report, including its historical status statements. MODEL_AND_INPUTS.md and inputs/ preserve the runnable historical standalone decks separately from portable include reconstructions.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "The active author-selected source is GitHub Andresfierro231/sam-report.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "The original main.tex is preserved in Git history and history/initial_main.tex.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The earlier blocked Overleaf route and issued local technical report are historical evidence, not current publication dependencies.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "SOURCE_INDEX.md/JSON preserve exact original paths, compact copies and hashes; TECHNICAL_REPORT.md is the prior issued existing-evidence report, including its historical status statements.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 5,
+          "text": "MODEL_AND_INPUTS.md and inputs/ preserve the runnable historical standalone decks separately from portable include reconstructions.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "section": "Sources, reproducibility and publication",
+      "text": "Run python3 tools/plot_heat_difference.py to reproduce the figure from the issued CSV, python3 tools/render_latex.py to render this Markdown into native LaTeX, and bash build.sh to compile. These operations do not launch SAM/CFD or recompute the original scores. The checked PDF is paper.pdf; build receipts record actual compiler identity. Visual PDF/image inspection requires separate named approval.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Run python3 tools/plot_heat_difference.py to reproduce the figure from the issued CSV, python3 tools/render_latex.py to render this Markdown into native LaTeX, and bash build.sh to compile.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "These operations do not launch SAM/CFD or recompute the original scores.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "The checked PDF is paper.pdf; build receipts record actual compiler identity.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 4,
+          "text": "Visual PDF/image inspection requires separate named approval.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "section": "References",
+      "text": "[R1] Argonne National Laboratory. [System Analysis Module program description](https://www.anl.gov/nse/system-analysis-module). Accessed December17,2026. Used for SAM\u2019s purpose, framework and component capabilities, not validation of this loop.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "[R1] Argonne National Laboratory. [System Analysis Module program description](https://www.anl.gov/nse/system-analysis-module).",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Accessed December17,2026.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 3,
+          "text": "Used for SAM\u2019s purpose, framework and component capabilities, not validation of this loop.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "section": "References",
+      "text": "[R2] Rui Hu and colleagues. [SAM User\u2019s Guide](https://publications.anl.gov/anlpubs/2025/05/196122.pdf), ANL/NSE-19/18 Rev.2, April2025, Sections4.4.1\u20134.4.3. Used as documented interface intent, not source-to-binary proof for the January2025 lite package.",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "[R2] Rui Hu and colleagues. [SAM User\u2019s Guide](https://publications.anl.gov/anlpubs/2025/05/196122.pdf), ANL/NSE-19/18 Rev.2, April2025, Sections4.4.1\u20134.4.3.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        },
+        {
+          "id": 2,
+          "text": "Used as documented interface intent, not source-to-binary proof for the January2025 lite package.",
+          "review": "Checked for purpose, preceding connection and need here; section-specific findings in WRITING_REVIEW.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "11,12,13,14,15",
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/bin/python3.11",
+    "-s",
+    "-B",
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/execution/native_request_rev02.py",
+    "--child-spec",
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/0fda725a2b7d7a81240418362e90286c149197f912c1035dc5590ad91cb863cb/native/CHILD_SPEC.json",
+    "--child-spec-sha256",
+    "b98923bd94d506653fb84e5306764e279fd28174d56e6cc5209d3ede2f15bedf"
+  ],
+  "pid": 826008,
+  "exit_code": 1,
+  "owned_controller_reaped": true,
+  "elapsed_s": 343.503127489239,
+  "output_bytes": 4945,
+  "guard_actions": [],
+  "error": null,
+  "underlying_native_cleanup_inferred_from_controller": false
+}

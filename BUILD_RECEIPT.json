@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-18T05:12:15.535344+00:00",
+  "exit_code": 0,
+  "elapsed_wall_s": 3.2838015779998386,
+  "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+  "warnings": [],
+  "pdf": "build/main.pdf",
+  "visual_inspection": false,
+  "valid_for_current_report": true,
+  "REPORT_md_sha256": "d00c2789df4b27c6f5816f0d2906ad1cfad6aabefca1362a2c801cccd3a2ef63",
+  "main_tex_sha256": "427b57ff2aa819fd12a79d50cd373c191b03c128c07c949fcccdd319c4a1b956",
+  "scope": "Working paper compile only; no scientific validation"
+}

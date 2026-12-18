@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/bin/python3.11",
+    "-s",
+    "-B",
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/models/nominal_constrained_poll_03/receive_case.py",
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_domain_recovery_study_02/evaluations/19a226d6845f3a7796209f44/actual",
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/legacy_domain_recovery_study_02/evaluations/19a226d6845f3a7796209f44/RECEIVING_REQUEST_CONTEXT.json",
+    "ae57a018bcd5defe09b443b2e4aab8c61de6486a917e5f6f519af92da306a74f"
+  ]
+}

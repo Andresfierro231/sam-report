@@ -1,0 +1,1365 @@
+{
+  "scope": "Working paper, compact original inputs/provenance, frozen source definitions, issued diagnostic plot and build/editorial evidence; no raw fields",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 70,
+      "sha256": "6ecb9d74a2da3522a39aa3b4f86b6ae276bfa3ce5b33eae4f2e1f5c7b137eba5"
+    },
+    {
+      "path": "BUILD_RECEIPT.json",
+      "bytes": 534,
+      "sha256": "91677fcd7736bcbdb809e719fc05f9a4ec4e5a0411afaa4bd4976155051e4fc0"
+    },
+    {
+      "path": "MANUSCRIPT_STATUS.json",
+      "bytes": 1682,
+      "sha256": "772df771d69faed324fec1fbae20512f73692a2f530359f4ba9d6a2f112dd6a1"
+    },
+    {
+      "path": "MODEL_AND_INPUTS.md",
+      "bytes": 42302,
+      "sha256": "57b2b515490b6a08288c385a3c0895f73330eba8fa7f222f494090551f14d5d3"
+    },
+    {
+      "path": "PAPER_CHECKS.json",
+      "bytes": 940,
+      "sha256": "f31f4c54a4fcea9cfab03744c8979982d6e2c44861ffb39881d315641c57d2b5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4956,
+      "sha256": "a03d197b526e856132c0655ca2a24181599d024e208171938137b225a74238dd"
+    },
+    {
+      "path": "RENDER_RECEIPT.json",
+      "bytes": 316,
+      "sha256": "d6cb4c80463f6567d8f686a5cbd7b04e2f3289f8d56322d4a680554fec9446de"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 100550,
+      "sha256": "d00c2789df4b27c6f5816f0d2906ad1cfad6aabefca1362a2c801cccd3a2ef63"
+    },
+    {
+      "path": "SOURCE_INDEX.json",
+      "bytes": 119933,
+      "sha256": "8e5fb527c1508a8b70a4a219f512f6b2173823d84641cdfba3839554eba3f1d1"
+    },
+    {
+      "path": "SOURCE_INDEX.md",
+      "bytes": 103910,
+      "sha256": "821b74e4c7992a62d572759b576f40787029e8c2cf8893612a30dbdc274bf145"
+    },
+    {
+      "path": "TECHNICAL_REPORT.md",
+      "bytes": 80825,
+      "sha256": "b37c2d37f2dfe1fa7be1a2f609bed8b18d2092aa3a1935965721a6f19f02bb1e"
+    },
+    {
+      "path": "build.sh",
+      "bytes": 2066,
+      "sha256": "810cc9a736a3b2d84f01ee8937d908485683c57aa6bbca9df70a7bfe17be280b"
+    },
+    {
+      "path": "contracts/CASE_AND_OBSERVATIONS.md",
+      "bytes": 71980,
+      "sha256": "ea5df5432c4d15823a11dbe19852b2bdbe2577d16362b0137bb010d3b7f86161"
+    },
+    {
+      "path": "contracts/CASE_MATRIX.json",
+      "bytes": 1677239,
+      "sha256": "2f5954db513ac18ec6d1eb6a25b5765bcd7f929408439767781bd0e3598d0b32"
+    },
+    {
+      "path": "contracts/CONTRACT_FREEZE_RECEIPT.json",
+      "bytes": 3600,
+      "sha256": "3e2342c4f954cbac0ec7d96dd49764f48d93d90c92f59c883b51685ca31e7898"
+    },
+    {
+      "path": "contracts/HEAT_PATH_SOURCE_RECEIPT.json",
+      "bytes": 1614,
+      "sha256": "a90a1808c9a2a4334b1f53ef0d7bc78cf326e511620eff0efdf13788febf322c"
+    },
+    {
+      "path": "contracts/PATH_LEDGER_SCHEMA.json",
+      "bytes": 3035,
+      "sha256": "f120052828b925e859d82354b57ab8d3ea07b85b8bcd2745b65b0800c83f38b9"
+    },
+    {
+      "path": "contracts/SECTION_CROSSWALK.json",
+      "bytes": 784659,
+      "sha256": "5d2f2f8692633493d841ed12d4979fd2acd3f01ec5c7c8db65c477669fe4d17b"
+    },
+    {
+      "path": "contracts/SOURCE_PATH_MATRIX.json",
+      "bytes": 449011,
+      "sha256": "0b2c67cb6a8b7aa4364b295a3978697cab3ed29724d50b5ec80af6776cd7e5e8"
+    },
+    {
+      "path": "data/COMPARISON_GROUPS.json",
+      "bytes": 4708,
+      "sha256": "7fde541544e78f304f68c2c10f96c26c37620a51d56877636b92c9cd2f085f0f"
+    },
+    {
+      "path": "data/CONTRACT_IMPORT.json",
+      "bytes": 3149,
+      "sha256": "246dbe828e3c4282deb48bde11692baf52bc25d3a0d4076bd91969bf1d773ca2"
+    },
+    {
+      "path": "data/FIGURE_RECEIPT.json",
+      "bytes": 974,
+      "sha256": "b67c65462e635d5e00873535c1f78a5c30a7715b12084c32fc06bb6c8bdbc0cb"
+    },
+    {
+      "path": "data/INPUT_MANIFEST.json",
+      "bytes": 91654,
+      "sha256": "680af931568b86e496edca69a6a7d9644963249be9d09243783392fdb9cfc6a0"
+    },
+    {
+      "path": "data/PAPER_SCOPE.json",
+      "bytes": 486,
+      "sha256": "e525853074b59619cbd11063d9ffe896af4cf6d6faee0f3a3b79358aafff7eba"
+    },
+    {
+      "path": "editorial/SENTENCE_REVIEW.json",
+      "bytes": 157854,
+      "sha256": "4caa935275eae97e9c17a781fdfa93fbceb62daff3f2356f30dc531794d8e528"
+    },
+    {
+      "path": "editorial/WRITING_REVIEW.md",
+      "bytes": 6490,
+      "sha256": "bbcaebcf85569c184d60104afa4e94355f46160f3ef56ba978627df9f3f61447"
+    },
+    {
+      "path": "figures/heat_difference.pdf",
+      "bytes": 22475,
+      "sha256": "fce3c5c2b4d1efe3b0706f3fa4f0dbb802382d094cfe920109dbb581f46c3983"
+    },
+    {
+      "path": "figures/heat_difference.svg",
+      "bytes": 32112,
+      "sha256": "ae5c6eb4c9c0ed14afc0a4cf2a71241d5574c671e2a2f418287f93218665bc25"
+    },
+    {
+      "path": "history/BUILD_RECEIPT.initial_template.json",
+      "bytes": 481,
+      "sha256": "3e8087b052762b75c59a48325c65b0af5e4af28b98f7c5de2aeae32c9ac386a7"
+    },
+    {
+      "path": "history/BUILD_RECEIPT.missing_figure.json",
+      "bytes": 697,
+      "sha256": "9a159edafe9c864569f3f7f62533cf2dec4bb219c3b6ebdda53dff340bed8151"
+    },
+    {
+      "path": "history/initial_main.tex",
+      "bytes": 215,
+      "sha256": "bc4898e735dae96f5c55ca157fed8d33ab440927ea2d8e11e42dd7a6f9c898fb"
+    },
+    {
+      "path": "history/initial_template.pdf",
+      "bytes": 38883,
+      "sha256": "d0fc0aab93347c82d0ce0bc77f99195a85981170ff9dba359e0b977f7b425815"
+    },
+    {
+      "path": "inputs/MANIFEST.json",
+      "bytes": 211426,
+      "sha256": "b970b8ad948d396d9582026244b5076412ccfbe5a6cf55b9d165fae2c47c02f9"
+    },
+    {
+      "path": "inputs/README.md",
+      "bytes": 6734,
+      "sha256": "5518c0b1f9a9678432392d37f0b28f2a9a826a0e0c16cbd9dfe68ff9432e9617"
+    },
+    {
+      "path": "inputs/WORKED_SALT3_EXCERPT.txt",
+      "bytes": 1082,
+      "sha256": "3f2b1da519e541ebdf379266896d5e77145a53e00d4279a3a678237356a4f981"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/BALANCES.json",
+      "bytes": 30424,
+      "sha256": "d35d88c8d12d9e3f20f72e7670f57983b8d73da6e4c8fa598e240ea2cccdc161"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/CASE_RECORD.md",
+      "bytes": 4794,
+      "sha256": "29dc16b5845c92c80da16ee4e5dbeb40d5a2c7cf1706ccbd2c3ea3f355b794f7"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/CONFIG_RESOLVED.json",
+      "bytes": 133264,
+      "sha256": "9a2df090918b41017e1ec2c20c6589e73fccdbbc49a0397c13436106c6654913"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 197132,
+      "sha256": "ba52d30d057137641888f36eb38672fc22063547bb28d7eea827343bc449d385"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1506,
+      "sha256": "db191e3ad5722a7204c9659932098e72357d492bba0854af80b235430d573764"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 917,
+      "sha256": "0be64439192bd7ad94bef65ec189ec2207bdcfb529c65b897b82a2826b4db9dc"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/EXODUS_SCHEMA.json",
+      "bytes": 96063,
+      "sha256": "133284b31f41785f3ba11efdb7825ab5099f5929b85d7927cd4df3c5f2bdb7d5"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/MODEL_TRANSLATION.json",
+      "bytes": 229516,
+      "sha256": "1045b9cae64cbb16627384f9ca20b6a23907355eb05073d41febad45c6c61979"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/OBSERVABLES.json",
+      "bytes": 145435,
+      "sha256": "81a66558e4bf352f550c5c329bff11ebc1f8bfead5d9ccda444efb31331a34e9"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/SOURCE_CHECKS.json",
+      "bytes": 4864,
+      "sha256": "de85f3b459326e74202afde4eb2514e789775a47ee8037a533ee4ce49899e1e1"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/SOURCE_GEOMETRY.json",
+      "bytes": 130099,
+      "sha256": "0870a1f7726da5b4945934c51f851e5b2e809f43aa98b0f0b2195761efb600ca"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/analysis_completion.json",
+      "bytes": 271,
+      "sha256": "a8c13ee8962b57dc810ad479a20a32e1a008d7e79f2b1d92469d7718f0451267"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/completion.json",
+      "bytes": 14288,
+      "sha256": "73e863f69c392d43528a11c3f54a3b17ac65154dec3fdf6e3ce8b87399a8c64a"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/input.i",
+      "bytes": 308942,
+      "sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi10q/prepared_mask.i",
+      "bytes": 6630,
+      "sha256": "d20989f249ad7e902ce526d7ea745c654d66919bb0c0e3545434078ee3e2445e"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/BALANCES.json",
+      "bytes": 30405,
+      "sha256": "d2a05e25d6f78d0f04aefc67b004ab4efb04574f1d3b6ee294effc3ce7cbdadc"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/CASE_RECORD.md",
+      "bytes": 4791,
+      "sha256": "d00a2dbf9b928c8107c7b0b03c9d84f00804ca4ad86b8c0ce90af36754b6d13b"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/CONFIG_RESOLVED.json",
+      "bytes": 133264,
+      "sha256": "5d98609e942e774e48e81e7ee8b4b06e1d7828c21b187dc5cd248c5c8934fa9f"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 197107,
+      "sha256": "2a808961f2a367ecdc7199296305506fe1a5e6e694008903dfe3cae5eb019177"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1506,
+      "sha256": "1b4a97c192f62b3f51b88878d9750ec1950896e2364c191a4ecd65515d9d2389"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 917,
+      "sha256": "220d1fc4fbc7910591364fd2a7362f6bd33a2294c01fd576a6f626b3c6a27f97"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/EXODUS_SCHEMA.json",
+      "bytes": 96063,
+      "sha256": "403134b330c34a878e8ad4c72aa51331e8ff4358c26ddda7625abc0930f49314"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/MODEL_TRANSLATION.json",
+      "bytes": 229507,
+      "sha256": "bf542a8681685f86a6dfeefa2b08b29130db86a749f676cec62911372757d8cf"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/OBSERVABLES.json",
+      "bytes": 145413,
+      "sha256": "59a86457873a3181e25a0b3119caf46877c80f996175bb37ab038728acebdf5a"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/SOURCE_CHECKS.json",
+      "bytes": 4848,
+      "sha256": "818c8f3beeb0a59ceaad3809191e7faec0aaa72200bbb9d29530053c49597412"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/SOURCE_GEOMETRY.json",
+      "bytes": 130101,
+      "sha256": "4b079c3eb4904a9d95039c09586326d528d09bc4317535b2cb8fe1a7efce6d88"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/analysis_completion.json",
+      "bytes": 271,
+      "sha256": "42e2ae2b223ae329363595f1fbcea8dbd6bdaa6064acd0aceea9fd98a0e631f2"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/completion.json",
+      "bytes": 14286,
+      "sha256": "3492d4650e58cf4981899038dc5e3f0ad03119ef05752608d13f655a5c1d1e21"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/input.i",
+      "bytes": 308940,
+      "sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt2_hi5q/prepared_mask.i",
+      "bytes": 6627,
+      "sha256": "3e25c29227d237f9d1cf874838859296abbf9ed0f13478c0e859c543df0159dd"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/BALANCES.json",
+      "bytes": 30390,
+      "sha256": "11ec3c127581590339d99e8f02cc34bdb907acf42c1b6fb297e0dc0d648fdc95"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/CASE_RECORD.md",
+      "bytes": 4782,
+      "sha256": "cf14b074fd002f2f5d0eea56b44c9f358c6ca03e178c142a9cd0d81f1e6b4bfd"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/CONFIG_RESOLVED.json",
+      "bytes": 133264,
+      "sha256": "98d5286d104b524a69f36f26a5b45b8619ec289fa7056938bf32aac00e9e6872"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 197117,
+      "sha256": "e73846aa08a5f7a39d2acc45df912a99bde988a18ab167b4a7d790e7a48f115a"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1506,
+      "sha256": "d1a8198fee3da3032ac98a1071e56ebe8d09e61c5237a574e05f90de7dbf8313"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 917,
+      "sha256": "5bb2ab88761b790a49e40f14898fc57af52c41cac963bcc3d2019f575aed02a4"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/EXODUS_SCHEMA.json",
+      "bytes": 96063,
+      "sha256": "7b669a4f512d96d889823c25231b5f3d5c0463af7499062c7b87d85f2524582c"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/MODEL_TRANSLATION.json",
+      "bytes": 229511,
+      "sha256": "9751cc2c2e52e1d29d9429608cf6aa82ce17038ff6505e499b0cd915f5fba7ec"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/OBSERVABLES.json",
+      "bytes": 145328,
+      "sha256": "2d8146e912b0a93e9f545a4a6dd4156e7bdfd659c563fa29ec369776a13e22e9"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/SOURCE_CHECKS.json",
+      "bytes": 4862,
+      "sha256": "a3fef38434cd1a1e085d4f33d45663ea3ee52a20be7747b114d47a836ef31fc6"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/SOURCE_GEOMETRY.json",
+      "bytes": 130104,
+      "sha256": "49ad48ad9bb371a78933257b1308bccd3de4390483a6e6d4c5bee64f929acabb"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/analysis_completion.json",
+      "bytes": 271,
+      "sha256": "45854ce759b647fa67e398cabdd687944301c2a08b216120872d25ee026e87cb"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/completion.json",
+      "bytes": 14285,
+      "sha256": "5efea98e17f78adc04bbe2a8e908b74a0aab3f9765a92e67ac12fd0f52579473"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/input.i",
+      "bytes": 308941,
+      "sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo10q/prepared_mask.i",
+      "bytes": 6629,
+      "sha256": "8f9f853009a0262ce9e2e2cf7cdd93107616c726f65d7989411f8b442b4151eb"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/BALANCES.json",
+      "bytes": 30400,
+      "sha256": "80edf19f70481fe3b69aef87deea05bdab4249ace8053de6a7627909a8f7763e"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/CASE_RECORD.md",
+      "bytes": 4791,
+      "sha256": "fd0ba95ea76af032754202d126887290161c84a72ff6930c4670bbb48782c5ca"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/CONFIG_RESOLVED.json",
+      "bytes": 133264,
+      "sha256": "7a57e1be3f84fc35d7c924b46e5c70d280b8fcd547c5bd8c8087987c617396d5"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 197132,
+      "sha256": "6f9269ead44cd671b0ee9657dac7caef319daa169b7019832d874b1c7a0f7cf6"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1506,
+      "sha256": "77a240abdd9a03ed043653a1a26d8d2f43237ae06140e6f4b2609bc7a06099da"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 917,
+      "sha256": "bab953879c15582013da0158d06f74c55eeafbe525cefb218a5a50c39cb9d63a"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/EXODUS_SCHEMA.json",
+      "bytes": 96063,
+      "sha256": "365ab68f6cc3b89cce3e55ff11ab8b04f30fe5b4865cf76855dcb2ab8f77eade"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/MODEL_TRANSLATION.json",
+      "bytes": 229509,
+      "sha256": "3eae51d68f1abfa200b14f5d450a72fa7d82e6f7f3fdd6d57850ceef44c2ccd1"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/OBSERVABLES.json",
+      "bytes": 145365,
+      "sha256": "0a73cbd71d21f2b58e9f8415f5ab1d4eaf87557d1aa73d8462207d14cbdd006f"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/SOURCE_CHECKS.json",
+      "bytes": 4858,
+      "sha256": "f072c2d458db5c00365c6d9aeb22b13f30089ca30d967ce9221e5b622b60cde0"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/SOURCE_GEOMETRY.json",
+      "bytes": 130101,
+      "sha256": "241c80d347f673e119bb0de9182dacc188d36c412fe6a8df44b193e8e12e09a9"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/analysis_completion.json",
+      "bytes": 271,
+      "sha256": "9c040b877bb5c2c7a034bb9aa7e66f99393646c58e684f52b7644937da247062"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/completion.json",
+      "bytes": 14285,
+      "sha256": "81585cb72630e553b16c92f7fa60eb695029de0537eeea3a785f87aa4070a274"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/input.i",
+      "bytes": 308942,
+      "sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt2_lo5q/prepared_mask.i",
+      "bytes": 6629,
+      "sha256": "0d3a84eda60d4b91f066fedc6eb3f37e85cd27ef442cbd0953d49dc3b3222424"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/BALANCES.json",
+      "bytes": 30404,
+      "sha256": "c2a133e7d036e9af044cd84c2725d1482e7592ca34a4746dac5d294e79106e89"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/CASE_RECORD.md",
+      "bytes": 4806,
+      "sha256": "f2cb7af92e1df0a11d85ad85b041f8ebcd22c41d05e0cbfee506ffcb3d10acad"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/CONFIG_RESOLVED.json",
+      "bytes": 133264,
+      "sha256": "0b346f0557a4b840352d70dbf6b057b7e5eeb9e7de52b05b91d298ceba3a41aa"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 198227,
+      "sha256": "9367a02a7a92dc9832ae5d8970b9a687d8425a6625d46edfb2382c02b0712526"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1506,
+      "sha256": "1fa18a141a8f4de2a0e602d578c940747d0aae3ddb29a55aebcba39bbcc9ac14"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 917,
+      "sha256": "b9e593a1a844dbbc70979c858f173f07991f59bc838e1e4ac99f3ef2a85ca9f6"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/EXODUS_SCHEMA.json",
+      "bytes": 96063,
+      "sha256": "63952e8fab18e386ba7651448d411c3256770add831b79188632ccdbb5e3dbe1"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/MODEL_TRANSLATION.json",
+      "bytes": 229558,
+      "sha256": "62ea973f3b4dc010759b975dbc9ae0b2cced7885463f91e884753e380e65cf7a"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/OBSERVABLES.json",
+      "bytes": 145308,
+      "sha256": "bc7055c47246530a4cd479efb66ec34ba65921e174363031c41e45a8c6a49ecb"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/SOURCE_CHECKS.json",
+      "bytes": 4864,
+      "sha256": "633670c63f8a8a772256e05b3b53d2e5d7fc49d39c70d2e2552709e509eacd03"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/SOURCE_GEOMETRY.json",
+      "bytes": 132862,
+      "sha256": "4a2716ea68a670b8f55d661d8d57fb27db4fc8fe08488f0836477ab63cd013d9"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/analysis_completion.json",
+      "bytes": 270,
+      "sha256": "9735c38e39c258d76dda35cd55c1168060ea4126b13fd48cd979d3365ed84aff"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/completion.json",
+      "bytes": 14285,
+      "sha256": "46028a8f1b4b3f0d7499ae7609cf74f0864600f430161d84dda70d7979abb7d1"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/input.i",
+      "bytes": 309666,
+      "sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt4_hi10q/prepared_mask.i",
+      "bytes": 6646,
+      "sha256": "3dfffe815396fc9f02b1a2627debff43b97e7c78c6528daccdcdd2bee96605af"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/BALANCES.json",
+      "bytes": 30373,
+      "sha256": "af9b429b961030bc2ad83e0527828ed30972dfc01d50ee6297f698091c9f8d2e"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/CASE_RECORD.md",
+      "bytes": 4806,
+      "sha256": "c00fcb11f7ebc823bbcb0e969ddd77ba973774e84746d903f8dfa877d309440b"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/CONFIG_RESOLVED.json",
+      "bytes": 133264,
+      "sha256": "439f576bde91fec36fbc757a9cb57e2b30d56505a1c9cfd89a8ca7bd2d79b725"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 198219,
+      "sha256": "0c9de811e9360dfe13ad2085ac8f894db33cad8c9d48fb757d01e34d693c9fd3"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1506,
+      "sha256": "cb8a76cae9e1a4f279732771eebfcdc39a9138cd63e38bb3bcbfba1cedaba495"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 917,
+      "sha256": "017905d88e648dd62613f5a76c226bd6431e0cdaf44a4309454c963b59855d06"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/EXODUS_SCHEMA.json",
+      "bytes": 96063,
+      "sha256": "b9e7ea5514c78d76bbe20bdb8959b202bbede38bef5371821e94979baf86cbe4"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/MODEL_TRANSLATION.json",
+      "bytes": 229556,
+      "sha256": "affc9f9406cd3e67f313a07121b22730ab34b7538d76739db5220dd0b6242231"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/OBSERVABLES.json",
+      "bytes": 145255,
+      "sha256": "69af653850ea2ef0e2b68b9254c9af2d9a5924c187499a1529caf4905aaf1c71"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/SOURCE_CHECKS.json",
+      "bytes": 4851,
+      "sha256": "c32795830d16bb63d0f00919edd0661df8f663a2e0d514b07cfa55e59440c692"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/SOURCE_GEOMETRY.json",
+      "bytes": 132868,
+      "sha256": "9586524e3ea2bf203cb5dec7446393f75f90fb737bdd0665503a6810da55f0cd"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/analysis_completion.json",
+      "bytes": 271,
+      "sha256": "871642a1a726915dc533d0887c3617cb3e2224a83fd2885aad9dca71da86db17"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/completion.json",
+      "bytes": 14286,
+      "sha256": "df6fe3d299176c964b3ed3f36bb148c399d33d81cfdd9a905dc41fbf6c46c1bf"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/input.i",
+      "bytes": 309665,
+      "sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt4_lo10q/prepared_mask.i",
+      "bytes": 6645,
+      "sha256": "cb37d736429a266b60d5d17e71ad8595731b69ee4d9ecf2a6315326063be3aa8"
+    },
+    {
+      "path": "inputs/as_run/salt_1/BALANCES.json",
+      "bytes": 30450,
+      "sha256": "2c767c5f08a71649408b338258a0690809975c27f3da2eaa62d32e21a99c57c9"
+    },
+    {
+      "path": "inputs/as_run/salt_1/CASE_RECORD.md",
+      "bytes": 4791,
+      "sha256": "b64324a1550f472bfac3272d9e6d0800d8de89704efeb6c7aa8de1f8ae73f4db"
+    },
+    {
+      "path": "inputs/as_run/salt_1/CONFIG_RESOLVED.json",
+      "bytes": 14363,
+      "sha256": "739221db40b2978137e0cd492cd7aaead9a09288c1cc2b23577053b5bd9454ea"
+    },
+    {
+      "path": "inputs/as_run/salt_1/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 198109,
+      "sha256": "28c7a739ccf151f2692271c0d6fbcbc9b91dd51b919ac678a24157eef16d2c79"
+    },
+    {
+      "path": "inputs/as_run/salt_1/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1570,
+      "sha256": "dc2ac0dc386c51f336ee9e7ff54c52ac2b6ccb8a94ab8c777ea2e0f59c2b00f1"
+    },
+    {
+      "path": "inputs/as_run/salt_1/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 580,
+      "sha256": "c48a95f1f439d04068407aa472bb51708890dcee23752deaa0f5f725e72b6c87"
+    },
+    {
+      "path": "inputs/as_run/salt_1/EXODUS_SCHEMA.json",
+      "bytes": 96095,
+      "sha256": "8336694c790f28a632792d5aca7e2752eacba3bda643792e71aa2a66478c9946"
+    },
+    {
+      "path": "inputs/as_run/salt_1/MODEL_TRANSLATION.json",
+      "bytes": 229564,
+      "sha256": "1b05032be49ad48e55b20114267d8c3a1ea89429008c6c6089fb96eaab003b8b"
+    },
+    {
+      "path": "inputs/as_run/salt_1/OBSERVABLES.json",
+      "bytes": 145589,
+      "sha256": "ca378438f30392eeaca38abc2fde74c06c074216c8eb31041d3c86e2a6d2f8f0"
+    },
+    {
+      "path": "inputs/as_run/salt_1/SOURCE_CHECKS.json",
+      "bytes": 4845,
+      "sha256": "c37b69efab38b18d88460bb43f0ad3b55e0022635dcbd4191f9b550198d78d5b"
+    },
+    {
+      "path": "inputs/as_run/salt_1/SOURCE_GEOMETRY.json",
+      "bytes": 132484,
+      "sha256": "eb29d49c6c69c16e0b5463ca341f67ec85ca15342432813843686426e16638a4"
+    },
+    {
+      "path": "inputs/as_run/salt_1/analysis_completion.json",
+      "bytes": 202,
+      "sha256": "29df2ddbf20b8c1b64e939892d22fd5c422a07dc84ccc34688b4e72b872a99b2"
+    },
+    {
+      "path": "inputs/as_run/salt_1/completion.json",
+      "bytes": 13188,
+      "sha256": "51c768dc501938d06dc0ecf814dbef83cabe6055a164b7c1eb72e398ec740f02"
+    },
+    {
+      "path": "inputs/as_run/salt_1/input.i",
+      "bytes": 309660,
+      "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63"
+    },
+    {
+      "path": "inputs/as_run/salt_1/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt_1/prepared_mask.i",
+      "bytes": 6637,
+      "sha256": "a7f469d983acc618a98e668fb3b11fa0158587f2938c626c3aab7a4576147ec7"
+    },
+    {
+      "path": "inputs/as_run/salt_2/BALANCES.json",
+      "bytes": 30420,
+      "sha256": "3e0570288119059c7c81ce04532376121a660c584473c8de29a97ed205323d68"
+    },
+    {
+      "path": "inputs/as_run/salt_2/CASE_RECORD.md",
+      "bytes": 4780,
+      "sha256": "3e61435fabb9b29a25c7951a962ccc4b524f0e75b67b7c9a7a74de2328b37565"
+    },
+    {
+      "path": "inputs/as_run/salt_2/CONFIG_RESOLVED.json",
+      "bytes": 14363,
+      "sha256": "bc87cb6cc7b5da87adb3a9e9f8f866c50b4e801ecd9e31ad8cdb6926b4c92e3f"
+    },
+    {
+      "path": "inputs/as_run/salt_2/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 197134,
+      "sha256": "eb3c43396805107d88421b0afa7fc6e8bc5392839e6edc145e27f4e31a0d7117"
+    },
+    {
+      "path": "inputs/as_run/salt_2/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1570,
+      "sha256": "8ae7db0b822bb3be0b664b27ee7f68bc65f7100e8b4147aa859a61522d20911d"
+    },
+    {
+      "path": "inputs/as_run/salt_2/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 580,
+      "sha256": "2f32cff9d455bc0923e2e63b9e9c7a19faf86d0411d41825429b6677d5d793f5"
+    },
+    {
+      "path": "inputs/as_run/salt_2/EXODUS_SCHEMA.json",
+      "bytes": 96095,
+      "sha256": "85f24d8aafe2cceb418de3a10d3d0218a2ef012c20c9df97eeb48f41cd34726a"
+    },
+    {
+      "path": "inputs/as_run/salt_2/MODEL_TRANSLATION.json",
+      "bytes": 229514,
+      "sha256": "eafb0432e4957ab8cd479dc90708f286477470fc3a08232b225e19aa089cd815"
+    },
+    {
+      "path": "inputs/as_run/salt_2/OBSERVABLES.json",
+      "bytes": 145371,
+      "sha256": "0195bdd85f258beb8f6ab2e047e689979e461b030df61b9efba5ec85ff38ca69"
+    },
+    {
+      "path": "inputs/as_run/salt_2/SOURCE_CHECKS.json",
+      "bytes": 4845,
+      "sha256": "b31306abb5446591b2b98b4a117ed81516771737932f1b7de02b357c6d74e2ff"
+    },
+    {
+      "path": "inputs/as_run/salt_2/SOURCE_GEOMETRY.json",
+      "bytes": 129777,
+      "sha256": "1cbea67e8ad290ba5acb19a90d6d588707dd265bd976f48b05c4754d9a3cef05"
+    },
+    {
+      "path": "inputs/as_run/salt_2/analysis_completion.json",
+      "bytes": 203,
+      "sha256": "cc547719f392bee539588057a16090b395c8aab7df14a8f2f630985f531ddef9"
+    },
+    {
+      "path": "inputs/as_run/salt_2/completion.json",
+      "bytes": 13187,
+      "sha256": "28541e9147489ad5d46e1e129cadbff6d43a00bc78e8750d89a62e2ac7e8ddc5"
+    },
+    {
+      "path": "inputs/as_run/salt_2/input.i",
+      "bytes": 308942,
+      "sha256": "9adfa8600cbe6b840153910c92f99492b2a4674e837a53225ff69e83678e45f9"
+    },
+    {
+      "path": "inputs/as_run/salt_2/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt_2/prepared_mask.i",
+      "bytes": 6625,
+      "sha256": "6101b7dbe2a78cb68ff2a1ca8ca1c9b1c1a39664b9a52efec6b0b905a2ca8493"
+    },
+    {
+      "path": "inputs/as_run/salt_3/BALANCES.json",
+      "bytes": 30390,
+      "sha256": "f91124cb8d094e7db33114c39bd30d08a3e01fd1a88eb6384a653961e0c1f635"
+    },
+    {
+      "path": "inputs/as_run/salt_3/CASE_RECORD.md",
+      "bytes": 4778,
+      "sha256": "436817819fb24d8869261af89cf70ed42f88b7ea8d2d34a1abeb7090965f3b9b"
+    },
+    {
+      "path": "inputs/as_run/salt_3/CONFIG_RESOLVED.json",
+      "bytes": 14363,
+      "sha256": "128155cd24957e3061aef56e7d79bbe2bea20b9110a4caacc74ee08d4523301f"
+    },
+    {
+      "path": "inputs/as_run/salt_3/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 198235,
+      "sha256": "3bab903ec086edbae87b2b5a375ad0c9d196a1ed096f02e9fa232ccd00e485e7"
+    },
+    {
+      "path": "inputs/as_run/salt_3/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1570,
+      "sha256": "f4c8a0f5fc2f6b521409e90a370d209cdf81b9cf08f193bb6c4f30dd3db7dffd"
+    },
+    {
+      "path": "inputs/as_run/salt_3/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 580,
+      "sha256": "9b431b1aa6cdefb2b3820f8a78f0c24ea36605a30f2f3e8364fc3af6112a30ae"
+    },
+    {
+      "path": "inputs/as_run/salt_3/EXODUS_SCHEMA.json",
+      "bytes": 96095,
+      "sha256": "27caeb1dfa511f4e6a4d0b619691fcd447b0fb57b1f4be2526f7a365f1e5a67a"
+    },
+    {
+      "path": "inputs/as_run/salt_3/MODEL_TRANSLATION.json",
+      "bytes": 229560,
+      "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5"
+    },
+    {
+      "path": "inputs/as_run/salt_3/OBSERVABLES.json",
+      "bytes": 145224,
+      "sha256": "a5e24e2da7be266f22c21dfedc4132c8a80bc9ad3c102839c52be1cbbda8b593"
+    },
+    {
+      "path": "inputs/as_run/salt_3/SOURCE_CHECKS.json",
+      "bytes": 4856,
+      "sha256": "6bebf250b465ca58df67b0d8c856dcf47ef32a72ab1c2c598f856c4c76a869e6"
+    },
+    {
+      "path": "inputs/as_run/salt_3/SOURCE_GEOMETRY.json",
+      "bytes": 132536,
+      "sha256": "8ab516eb2b922297f016e0a59b7779cbacd523d3dc81c49fd2a61b752157d2a7"
+    },
+    {
+      "path": "inputs/as_run/salt_3/analysis_completion.json",
+      "bytes": 202,
+      "sha256": "0d63f0ae356fcd141576891077335bac13f9567a09781166c90d450ef6fb753b"
+    },
+    {
+      "path": "inputs/as_run/salt_3/completion.json",
+      "bytes": 13189,
+      "sha256": "ab6aa7fc17b0fbe22213786d0a2fd6a171f34db78b75a8bfbef2f41aba8be205"
+    },
+    {
+      "path": "inputs/as_run/salt_3/input.i",
+      "bytes": 309662,
+      "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee"
+    },
+    {
+      "path": "inputs/as_run/salt_3/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt_3/prepared_mask.i",
+      "bytes": 6637,
+      "sha256": "13aa63c8dc1670002d07890608414cf12622fbf8fe63aae114977a543db4e65e"
+    },
+    {
+      "path": "inputs/as_run/salt_4/BALANCES.json",
+      "bytes": 30443,
+      "sha256": "3b669c28488548a1a51fc2aec31add7426c2071222988b68a485a30797803767"
+    },
+    {
+      "path": "inputs/as_run/salt_4/CASE_RECORD.md",
+      "bytes": 4792,
+      "sha256": "6e0b172588f3aaed263c0920d9c89e125112d41580a679433907269933bb9828"
+    },
+    {
+      "path": "inputs/as_run/salt_4/CONFIG_RESOLVED.json",
+      "bytes": 14363,
+      "sha256": "404b6fbfb5c9c882185cd5e40811f875cc7ec71c790463242ba4673a1ccc4f3e"
+    },
+    {
+      "path": "inputs/as_run/salt_4/DIMENSIONS_AND_RESISTANCE.json",
+      "bytes": 198235,
+      "sha256": "b4986b36a03ba9703e435ce8cedce5c450c24e17d18442617f7594f7f2513419"
+    },
+    {
+      "path": "inputs/as_run/salt_4/EXACT_NATIVE_COMMAND.json",
+      "bytes": 1570,
+      "sha256": "b1b67c19d866bc4d36836a329a31fb87ccd6c12cfb06a4b641c7a7012c74c16d"
+    },
+    {
+      "path": "inputs/as_run/salt_4/EXACT_RECEIVING_COMMAND.json",
+      "bytes": 580,
+      "sha256": "18f136dc77a72e460357fb60a096e14c6212538080e691276f5949b68ce02604"
+    },
+    {
+      "path": "inputs/as_run/salt_4/EXODUS_SCHEMA.json",
+      "bytes": 96095,
+      "sha256": "33dc8a98ee1d8e0e1c500669703c695411d49d4d74cb6596b9c1638775ed2718"
+    },
+    {
+      "path": "inputs/as_run/salt_4/MODEL_TRANSLATION.json",
+      "bytes": 229558,
+      "sha256": "26e1f6b302729c8fd4c384695a4b0b2d9a4813aae071d446cc48a70b5bb56bd2"
+    },
+    {
+      "path": "inputs/as_run/salt_4/OBSERVABLES.json",
+      "bytes": 145394,
+      "sha256": "7eab9b18aab4c20969b1030092ac7f3cf4dd7ce2b17e83edfa1e96342acf1372"
+    },
+    {
+      "path": "inputs/as_run/salt_4/SOURCE_CHECKS.json",
+      "bytes": 4858,
+      "sha256": "29909c8dddc23af45a48616d8bd71ed5f708342c5284d99781ee43954fc8b941"
+    },
+    {
+      "path": "inputs/as_run/salt_4/SOURCE_GEOMETRY.json",
+      "bytes": 132536,
+      "sha256": "42fc9e84821c6a2c9d34892bff302e07bef1ce922312bbf02de49d9473e4fea3"
+    },
+    {
+      "path": "inputs/as_run/salt_4/analysis_completion.json",
+      "bytes": 202,
+      "sha256": "58f08ac50cd49ea475dc4a95aad48ef423a21d89f966c3db1f5a947ac1586ba8"
+    },
+    {
+      "path": "inputs/as_run/salt_4/completion.json",
+      "bytes": 13186,
+      "sha256": "2fe600941b2988c639c1d14b3034333daf801889cd12e267c170abf3e51c898a"
+    },
+    {
+      "path": "inputs/as_run/salt_4/input.i",
+      "bytes": 309666,
+      "sha256": "23bae6f1f6b9af60720f860fc00817401cc5ca12014d501bb70f1de6473b7ca6"
+    },
+    {
+      "path": "inputs/as_run/salt_4/model_parameters.json",
+      "bytes": 219,
+      "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c"
+    },
+    {
+      "path": "inputs/as_run/salt_4/prepared_mask.i",
+      "bytes": 6641,
+      "sha256": "9d37f35c14fd603f7a35c5f37659027f9938d26a1ae51965c8aaa732201fb6ea"
+    },
+    {
+      "path": "inputs/evidence/CANONICAL_FINAL_RECEIVING.json",
+      "bytes": 61975,
+      "sha256": "bed44776d829e233b75ed3e0cb6651f2c1eb403a76d902ef331d534a5b718a2b"
+    },
+    {
+      "path": "inputs/evidence/MODEL_FREEZE.json",
+      "bytes": 122754,
+      "sha256": "5fc4176248a74e080aa8ae853af1356d0b080990a37dbac0caa923dfe0d7922f"
+    },
+    {
+      "path": "inputs/evidence/TEST_ASSESSMENT.json",
+      "bytes": 18863,
+      "sha256": "e4e4e0da18ebbd5ccfd80bebc882589f508252aa239cfbf14d92af23c87c1e7f"
+    },
+    {
+      "path": "inputs/model_coefficients.i",
+      "bytes": 152,
+      "sha256": "8ad4cb59340883a962d9df7e591c2032a7f1dd4fac0fd2b0912a83f8c75393ce"
+    },
+    {
+      "path": "inputs/sam_base.i",
+      "bytes": 317625,
+      "sha256": "f59d1e233b2256ef84fb24d97c93938dfc7d1b65d37190be87ae4456a0164898"
+    },
+    {
+      "path": "inputs/testing/salt2_hi10q.i",
+      "bytes": 6636,
+      "sha256": "99c8eea933fbb786890dc0333c1ac5c735ce1e3eba806ef50a49ce09a1cc0802"
+    },
+    {
+      "path": "inputs/testing/salt2_hi5q.i",
+      "bytes": 6633,
+      "sha256": "c1956b11b67c06dc6dc9d920c1a6da5f899ca28b20850d47fed870b5f6be53a5"
+    },
+    {
+      "path": "inputs/testing/salt2_lo10q.i",
+      "bytes": 6635,
+      "sha256": "f63b50ec62e349b835534bcc220aa123c4b897a471a72ff14cd82def8be9acd0"
+    },
+    {
+      "path": "inputs/testing/salt2_lo5q.i",
+      "bytes": 6635,
+      "sha256": "56f4bbf822d4de5acfb777fd48e59cdd0ecffae97df6b3714d69dac28627a0f8"
+    },
+    {
+      "path": "inputs/testing/salt4_hi10q.i",
+      "bytes": 6652,
+      "sha256": "71b166bb83cf1f86c892732034e1bc10136925e3a61a58289cda36adb88ba324"
+    },
+    {
+      "path": "inputs/testing/salt4_lo10q.i",
+      "bytes": 6651,
+      "sha256": "bdf22b9aa12ff76e6e75ce4056473ed7756be9f268fd741db5865e9eab2a3102"
+    },
+    {
+      "path": "inputs/training/salt_1.i",
+      "bytes": 6643,
+      "sha256": "6d573a1e7558270de7aba294176474e31a47deff81a5cc1fdcd5d51ca18f3c67"
+    },
+    {
+      "path": "inputs/training/salt_2.i",
+      "bytes": 6631,
+      "sha256": "a34a716ccd7686121017afa9839d1409ad6e988925f68089332d62e3ae1f5558"
+    },
+    {
+      "path": "inputs/training/salt_3.i",
+      "bytes": 6643,
+      "sha256": "3eccea21f92b88a1ce3513c404639f21ff856465679d440786fcc349b7ca0853"
+    },
+    {
+      "path": "inputs/training/salt_4.i",
+      "bytes": 6647,
+      "sha256": "6167ce35b7a98a798ad8818d9c514ed73921bcf77ac70c6e4cecd1ab366f5161"
+    },
+    {
+      "path": "main.tex",
+      "bytes": 146778,
+      "sha256": "427b57ff2aa819fd12a79d50cd373c191b03c128c07c949fcccdd319c4a1b956"
+    },
+    {
+      "path": "paper.pdf",
+      "bytes": 381268,
+      "sha256": "f9cbfcead4d5fd753264ae88b8878036049326f1a7cde9e3f3b3c17f467d77df"
+    },
+    {
+      "path": "reproduce.sh",
+      "bytes": 201,
+      "sha256": "6e9c371f6dcc6ca3939531366ab75a05626e475373020fd9eb5d275c9725ead3"
+    },
+    {
+      "path": "sources/axial_interface/AXIAL_PROPERTY_COMPATIBILITY.md",
+      "bytes": 2319,
+      "sha256": "49026341b334e021809c51a7a67a9b0f68e036dc84bc0c5670a3a48a34ad6861"
+    },
+    {
+      "path": "sources/axial_interface/README.md",
+      "bytes": 4830,
+      "sha256": "27edb52a4e1c70ec415da1fa17a599cb23656cc56466c0887dc5362e3f1f1367"
+    },
+    {
+      "path": "sources/axial_interface/SOURCE_CHECK.json",
+      "bytes": 7359,
+      "sha256": "7b28cb85d1684f66e8e62a7011f5556c9474dabb32bb1feeb31fe068e1d8d25f"
+    },
+    {
+      "path": "sources/axial_interface/sam_METHOD_DECISION.json",
+      "bytes": 1017,
+      "sha256": "f9dcb5a9c80d133cfe696e43b66a73d0f232f1d611f19ca5b18bd97ef455bb98"
+    },
+    {
+      "path": "sources/axis_case_table.md",
+      "bytes": 60202,
+      "sha256": "dcf7f6709f306080c6e0b8470d30264a5d1568f2587eef09af8bb61c582bc616"
+    },
+    {
+      "path": "sources/axis_study.md",
+      "bytes": 29366,
+      "sha256": "c080096eb715d74f14bd2da025d793d3c2899ab82605759ca8b20ae1d7bb9b24"
+    },
+    {
+      "path": "sources/case_table_before_results.md",
+      "bytes": 30585,
+      "sha256": "c0d89abe50bbebf8f9bb5da2ca3e6b019c6cc234be9ee5abf2d078f3d30a9505"
+    },
+    {
+      "path": "sources/current_inventory_structured.json",
+      "bytes": 56535,
+      "sha256": "6fca296d742a508a19c30abc677240e6476ba6227db7e9f70ecaa51ccbc57c1b"
+    },
+    {
+      "path": "sources/current_scientific_status.md",
+      "bytes": 6814,
+      "sha256": "2338ddfa177fb498698a123baa7c44bf3151e8f133f8e835431e91311f65f3a5"
+    },
+    {
+      "path": "sources/current_source_inventory.md",
+      "bytes": 9871,
+      "sha256": "6fd3bf74451243b43fc0fceea8674c935ad8c973c2e5b4bc60cd2d9497a6ef2a"
+    },
+    {
+      "path": "sources/export_guide.md",
+      "bytes": 6734,
+      "sha256": "5518c0b1f9a9678432392d37f0b28f2a9a826a0e0c16cbd9dfe68ff9432e9617"
+    },
+    {
+      "path": "sources/failures/CASE_RECORD.md",
+      "bytes": 4792,
+      "sha256": "720edaaff505e71969a2005fc2565f532385fe23abb2607218304aca762e9f8e"
+    },
+    {
+      "path": "sources/failures/CONFIG_RESOLVED.json",
+      "bytes": 69760,
+      "sha256": "2d6ef1559b9ccae2dc3b7205fdf8e401f98196b5f00c147e6dd57da786deca87"
+    },
+    {
+      "path": "sources/failures/DIAGNOSIS.json",
+      "bytes": 10564,
+      "sha256": "61c0609ef79bf75126ab9c871f827f45530cb55d051c3025bf17aea0da2c0265"
+    },
+    {
+      "path": "sources/failures/NEUTRAL_AUTHORITY.json",
+      "bytes": 5598,
+      "sha256": "837c503121cce5e675e9dd5714f4a9e2e509755ad6436906f7f67160be03e6a6"
+    },
+    {
+      "path": "sources/failures/RECEIPT.json",
+      "bytes": 47274,
+      "sha256": "911a6b00831ff599406d2078d70ab4855e54c72099c0d8e45ae24f4842a30910"
+    },
+    {
+      "path": "sources/failures/STATE.json",
+      "bytes": 983958,
+      "sha256": "9d912d1f8d5aa61d18a80a267f8ac222c0061e7ee0fddebdd6daa9dc9accaf2e"
+    },
+    {
+      "path": "sources/failures/WRAPPER_TERMINAL.json",
+      "bytes": 976,
+      "sha256": "42199f743535cf41cf48873702473f7512b6b30390a0bc720a01d795912f7acc"
+    },
+    {
+      "path": "sources/failures/command.json",
+      "bytes": 6786,
+      "sha256": "c46481829e9905f3f6268d454473ee08746557daac5fdf5642383594f10303d6"
+    },
+    {
+      "path": "sources/failures/completion.json",
+      "bytes": 8089,
+      "sha256": "cda9255805fa353af51f76ce860c174582a87ad125ce8b12fda2dc30c69cacea"
+    },
+    {
+      "path": "sources/failures/failure_trace.json",
+      "bytes": 12776,
+      "sha256": "06a8675b16c2318cdfdfc070e7677389a1bd48aa358461cfa497d2fe5c0f23ca"
+    },
+    {
+      "path": "sources/failures/input.i",
+      "bytes": 309661,
+      "sha256": "86e7c42128c00aa2ab59ca4e5963511ebb634d4a8b4bbb03c5b34b36a8529bb3"
+    },
+    {
+      "path": "sources/heat/DESCRIPTIVE_STATISTICS.json",
+      "bytes": 7763,
+      "sha256": "4b7c23992796f9ec7c4b711c32501864d4310ac459c2f556b4267c73e988a3a5"
+    },
+    {
+      "path": "sources/heat/DIRECT_CAP_INTERPRETATION.md",
+      "bytes": 17849,
+      "sha256": "3e61bab38cfa7fd0943c0fd6256c41274b4a9d715320d2407f12dfcfa0f39637"
+    },
+    {
+      "path": "sources/heat/EXPORT_RECEIPT.json",
+      "bytes": 3416,
+      "sha256": "5cedc14542939b0e5d2e035d5677e63d3991f80cf9ed4e7c4134afa775a6d117"
+    },
+    {
+      "path": "sources/heat/SIGNED_HEAT_COMPARISON.csv",
+      "bytes": 41447,
+      "sha256": "14b6eab96cc5293dc3cb57b77f4983e49910c23375c6468d812ba227fb409b3f"
+    },
+    {
+      "path": "sources/heat_result_report.md",
+      "bytes": 15017,
+      "sha256": "99e06f79d7381dfbe38ada135c4250991bb9b64ab7312dcbe2dac067f1e4818e"
+    },
+    {
+      "path": "sources/manuscript_skill.md",
+      "bytes": 2434,
+      "sha256": "21a4899ccd91a0ec3c459c54ffe1867c78dc69cd2ce98a5c070d586ef083593e"
+    },
+    {
+      "path": "sources/master_case_table.md",
+      "bytes": 31343,
+      "sha256": "48ada0354ff5b89afccac2534e991c2b937cf709f650a5306a824455cfb1314a"
+    },
+    {
+      "path": "sources/master_input_sources.json",
+      "bytes": 270748,
+      "sha256": "3caf9d5444f6741df1543fb1f6f8552d921be8d79d790324e17cabb7c77902c2"
+    },
+    {
+      "path": "sources/master_model_equations.md",
+      "bytes": 23757,
+      "sha256": "96f1ccf19ab816b133941239ccda306ca6084de8e103d80184bcc7144f09405b"
+    },
+    {
+      "path": "sources/metrics/README.md",
+      "bytes": 15293,
+      "sha256": "9e5013da208c6be2734d31b66e981711543a36fd8a6948b9cb057531663ab497"
+    },
+    {
+      "path": "sources/metrics/assessed_residual_rows.csv",
+      "bytes": 10663,
+      "sha256": "70d4d3f99d1da2d4b7669d5423294586644521d7f2f7d399e658d53e90f09ffa"
+    },
+    {
+      "path": "sources/metrics/case_family_metrics.csv",
+      "bytes": 1387,
+      "sha256": "81837e31b6553965d14bae12a2d26ecb13dea9160cc62d4d0b370d656d7ef0d5"
+    },
+    {
+      "path": "sources/metrics/training_replay_01/PROVENANCE_ADDENDUM.md",
+      "bytes": 3101,
+      "sha256": "aab89818f6796c188b834c42898e08c2338420d13e3119b4989dcfaee4895b4a"
+    },
+    {
+      "path": "sources/metrics/training_replay_01/README.md",
+      "bytes": 9956,
+      "sha256": "7c6aecfe155b9df897d88e76a9a4ad7e678851d857c4f4bc1ab568453911a4ca"
+    },
+    {
+      "path": "sources/metrics/training_replay_01/case_family_metrics.csv",
+      "bytes": 891,
+      "sha256": "a7d0b788801b5a6f9a3cc9b624eab085138dae32cda0cd56637d35d7db81483a"
+    },
+    {
+      "path": "sources/metrics/training_replay_01/training_residual_rows.csv",
+      "bytes": 2895,
+      "sha256": "dbadaa564f2378232b434005c0fbb64b257ad7117f2b2e5a30a7f33d83072f54"
+    },
+    {
+      "path": "sources/presentation_synthesis.md",
+      "bytes": 20588,
+      "sha256": "7729cb73fcbd360d817a3f0c1d51b29f7613a0feb7115b01a4db63704b09b1dd"
+    },
+    {
+      "path": "sources/pressure/NATIVE_PRESSURE_BUDGETS.csv",
+      "bytes": 38469,
+      "sha256": "b8288e1210a80e28f3972be4214e8da2593d10eec83c9906e463510c3c3a6316"
+    },
+    {
+      "path": "sources/pressure/PRESSURE_LOSS_DISTRIBUTIONS.md",
+      "bytes": 21387,
+      "sha256": "4aa2ce2dde01fb6e479255232f2e36a055caabc4954628dab535d5dec797c6e1"
+    },
+    {
+      "path": "sources/pressure_current.md",
+      "bytes": 9208,
+      "sha256": "baa079224aaa6346aba1b5f5ed2bb448c47f16400214a6f7e3ebdf38b72e8ddf"
+    },
+    {
+      "path": "sources/report_current_results.md",
+      "bytes": 135968,
+      "sha256": "cb5e86b181d5dac8f0e66e6b3a24664e45ea87eebc05026a0bfb2ce304d36be4"
+    },
+    {
+      "path": "sources/report_model_equations.md",
+      "bytes": 258953,
+      "sha256": "625b9f8ed1ee4668a83c3c3a6e04b3998dcd4f3552fec70da2b7a298a0338dc3"
+    },
+    {
+      "path": "sources/salt3_CASE_RECORD.md.md",
+      "bytes": 4778,
+      "sha256": "436817819fb24d8869261af89cf70ed42f88b7ea8d2d34a1abeb7090965f3b9b"
+    },
+    {
+      "path": "sources/salt3_CONFIG_RESOLVED.json.json",
+      "bytes": 14363,
+      "sha256": "128155cd24957e3061aef56e7d79bbe2bea20b9110a4caacc74ee08d4523301f"
+    },
+    {
+      "path": "sources/salt3_DIMENSIONS_AND_RESISTANCE.json.json",
+      "bytes": 198235,
+      "sha256": "3bab903ec086edbae87b2b5a375ad0c9d196a1ed096f02e9fa232ccd00e485e7"
+    },
+    {
+      "path": "sources/salt3_EXACT_NATIVE_COMMAND.json.json",
+      "bytes": 1570,
+      "sha256": "f4c8a0f5fc2f6b521409e90a370d209cdf81b9cf08f193bb6c4f30dd3db7dffd"
+    },
+    {
+      "path": "sources/salt3_MODEL_TRANSLATION.json.json",
+      "bytes": 229560,
+      "sha256": "ea0b85e4f47a47e5c1ad02e3c0fc67b313aad2f22c0df23f95f61b92049d62c5"
+    },
+    {
+      "path": "sources/salt3_SOURCE_CHECKS.json.json",
+      "bytes": 4856,
+      "sha256": "6bebf250b465ca58df67b0d8c856dcf47ef32a72ab1c2c598f856c4c76a869e6"
+    },
+    {
+      "path": "sources/salt3_SOURCE_GEOMETRY.json.json",
+      "bytes": 132536,
+      "sha256": "8ab516eb2b922297f016e0a59b7779cbacd523d3dc81c49fd2a61b752157d2a7"
+    },
+    {
+      "path": "sources/salt3_completion.json.json",
+      "bytes": 13189,
+      "sha256": "ab6aa7fc17b0fbe22213786d0a2fd6a171f34db78b75a8bfbef2f41aba8be205"
+    },
+    {
+      "path": "sources/simulation_template.md",
+      "bytes": 1965,
+      "sha256": "c9a51ca0c52a04f831b22fff017a76891d0feb4839348dd68c6c1e509a358f0a"
+    },
+    {
+      "path": "sources/study_map.md",
+      "bytes": 49283,
+      "sha256": "b18f476ea8489cd8748b0d3fc9cb4b9caef74500b45fb7e07a65024e52b00b2b"
+    },
+    {
+      "path": "sources/writing_rules.md",
+      "bytes": 11089,
+      "sha256": "0e0915c8a0c2af92bba8984e8b0718f3e87724709715463487c381bb0c03dac0"
+    },
+    {
+      "path": "tools/assemble_paper.py",
+      "bytes": 22901,
+      "sha256": "828fab790f8b2c6f6bfc072ff097e6ee1af6c3790367db3943d7fbafff844068"
+    },
+    {
+      "path": "tools/plot_heat_difference.py",
+      "bytes": 3751,
+      "sha256": "b60f371be8eb836cd9a0ef74eaca248c74874726b5b45ccb41ea961134458351"
+    },
+    {
+      "path": "tools/render_latex.py",
+      "bytes": 5857,
+      "sha256": "265549744268a05c2bf71218a4707de834d30687f8d136c0111418223e8f9b3c"
+    },
+    {
+      "path": "tools/verify_paper.py",
+      "bytes": 4624,
+      "sha256": "9a618d780976ad8f811a4c53a939468ad77cf57bbb56c39a4d1cde43ca1f8853"
+    }
+  ]
+}

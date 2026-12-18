@@ -1,0 +1,8 @@
+{
+  "status": "DECLARED_REDUCED_MODEL_GATES_PASS",
+  "declared_reduced_model_acceptance": true,
+  "CFD_reproduction_accepted": false,
+  "physical_validation": false,
+  "elapsed_s": 0.502842296846211,
+  "receiving_exception_witness": "RECEIVING_EXCEPTION_WITNESS.json"
+}

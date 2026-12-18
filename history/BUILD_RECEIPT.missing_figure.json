@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-18T05:08:44.010771+00:00",
+  "exit_code": 12,
+  "elapsed_wall_s": 2.01020638999762,
+  "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+  "warnings": [
+    "Overfull \\hbox (15.18921pt too wide) in paragraph at lines 749--749",
+    "LaTeX Warning: File `figures/heat_difference.pdf' not found on input line 837."
+  ],
+  "pdf": "build/main.pdf",
+  "visual_inspection": false,
+  "valid_for_current_report": true,
+  "REPORT_md_sha256": "3ce285f0d6e0e21d3051bb9572bce48714f89e43d7984184cd87b2535147f3e8",
+  "main_tex_sha256": "24d2ef19928d8f2a3981701611f6209f340c030e054ef1ebbef23bc6fb4678aa",
+  "scope": "Working paper compile only; no scientific validation"
+}

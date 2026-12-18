@@ -1,0 +1,47 @@
+{
+  "scope": "source-definition freeze and source-only heat schemas; no new numerical evaluation/admission",
+  "imports": [
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CONTRACT_FREEZE_RECEIPT.json",
+      "copy": "contracts/CONTRACT_FREEZE_RECEIPT.json",
+      "sha256": "3e2342c4f954cbac0ec7d96dd49764f48d93d90c92f59c883b51685ca31e7898",
+      "bytes": 3600
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_MATRIX.json",
+      "copy": "contracts/CASE_MATRIX.json",
+      "sha256": "2f5954db513ac18ec6d1eb6a25b5765bcd7f929408439767781bd0e3598d0b32",
+      "bytes": 1677239
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+      "copy": "contracts/CASE_AND_OBSERVATIONS.md",
+      "sha256": "ea5df5432c4d15823a11dbe19852b2bdbe2577d16362b0137bb010d3b7f86161",
+      "bytes": 71980
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/RECEIPT.json",
+      "copy": "contracts/HEAT_PATH_SOURCE_RECEIPT.json",
+      "sha256": "a90a1808c9a2a4334b1f53ef0d7bc78cf326e511620eff0efdf13788febf322c",
+      "bytes": 1614
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/SOURCE_PATH_MATRIX.json",
+      "copy": "contracts/SOURCE_PATH_MATRIX.json",
+      "sha256": "0b2c67cb6a8b7aa4364b295a3978697cab3ed29724d50b5ec80af6776cd7e5e8",
+      "bytes": 449011
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/SECTION_CROSSWALK.json",
+      "copy": "contracts/SECTION_CROSSWALK.json",
+      "sha256": "5d2f2f8692633493d841ed12d4979fd2acd3f01ec5c7c8db65c477669fe4d17b",
+      "bytes": 784659
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/heat_path_sources/PATH_LEDGER_SCHEMA.json",
+      "copy": "contracts/PATH_LEDGER_SCHEMA.json",
+      "sha256": "f120052828b925e859d82354b57ab8d3ea07b85b8bcd2745b65b0800c83f38b9",
+      "bytes": 3035
+    }
+  ]
+}

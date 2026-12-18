@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-18T05:13:48.126289+00:00",
+  "status": "PASS",
+  "cases": [
+    "salt_1",
+    "salt_2",
+    "salt_3",
+    "salt_4",
+    "salt2_lo5q",
+    "salt2_hi5q",
+    "salt2_lo10q",
+    "salt2_hi10q",
+    "salt4_lo10q",
+    "salt4_hi10q"
+  ],
+  "all_six_tests_in_main_paper": true,
+  "source_input_records": 232,
+  "initial_main_preserved": true,
+  "checks": [
+    "immutable compact source hashes",
+    "actual deck/completion identities",
+    "case-before-result order",
+    "exact published heat/pressure rows",
+    "generated document local links",
+    "figure scope/bounds/hashes",
+    "current render and compile identity",
+    "no build warnings",
+    "initial author content preserved",
+    "bounded payload/credential-pattern check"
+  ],
+  "problems": [],
+  "new_scoring": false,
+  "native_calls": 0,
+  "visual_inspection": false,
+  "analysis_status": "Working paper; named matched/path/metrics tasks remain incomplete"
+}

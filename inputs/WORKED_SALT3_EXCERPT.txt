@@ -1,0 +1,40 @@
+[GlobalParams]
+  SC_WF = 1.7748101693393585
+  global_init_P = 101000
+  global_init_T = 459
+  global_init_V = 0.02
+  gravity = '0 0 -9.81'
+  p_order = 1
+[]
+
+# Selected ordinary wall parameter lines; remaining source deck is linked.
+  [wall_stack_01]
+    type = PBPipeParameters
+    eos = eos
+    hs_type = cylinder
+    dim_wall = 1
+    A = 0.00038352689092889601
+    Dh = 0.022098
+    radius_i = 0.011049
+    wall_thickness = '0.001651 0.035559999999999994'
+    material_wall = 'cfd_material_00 cfd_material_01'
+    n_wall_elems = '2 8'
+    heat_source_solid = '0 0'
+  []
+
+# Selected pipe_00 lines; placement and remaining components omitted here.
+  [pipe_00]
+    type = PBPipe
+    input_parameters = wall_stack_01
+    length = 0.30595005555499999
+    n_elems = 7
+    WF_user_option = User
+    User_defined_WF_parameters = '0 64 -1'
+    fluid_conduction = false
+    heat_source = 0
+    HS_BC_type = Convective
+    T_amb = 299.78999999999996
+    h_amb = 3.6696393903456288
+    heat_source_solid = '0 0'
+    material_wall = 'pipe_00_equivalent_layer_0 pipe_00_equivalent_layer_1'
+  []

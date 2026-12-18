@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-18T05:10:34.611792+00:00",
+  "task": "SAM-CFD-PAPER-001",
+  "status": "SOURCE_DEFINITIONS_FROZEN_REVIEW_PENDING",
+  "coordinator": "/root/paper_ops",
+  "verified_candidate_outputs": [
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/contract_sources/CASE_MATRIX.json",
+      "sha256": "fefffdbb754e7ef03672e28b6aa164f38d97c663f185a8062bf4c14e35815082"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/contract_sources/CASE_AND_OBSERVATIONS.md",
+      "sha256": "2268cdacdf4c905cc146f88b1677e99d1a2551231e26432dadfcb9c0b314b03c"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/contract_sources/WRITING_REVIEW.md",
+      "sha256": "91bc9481c597f1b19028c38aaabc6c02fd95d22200c776c0e9365a43a2289b84"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/contract_sources/assemble_contract.py",
+      "sha256": "f2fe65d3104e227064b335900008a776875e789d069ac99ce0683bc0b0046e14"
+    }
+  ],
+  "producer_checks_accepted": {
+    "roster_exact": true,
+    "training_observation_count": 18,
+    "test_observation_count": 18,
+    "all_command_input_hashes_match": true,
+    "archive_checks": 140,
+    "archive_mismatch_count": 0,
+    "missing_named_sources": []
+  },
+  "frozen_outputs": {
+    "CASE_MATRIX.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_MATRIX.json",
+      "sha256": "2f5954db513ac18ec6d1eb6a25b5765bcd7f929408439767781bd0e3598d0b32"
+    },
+    "CASE_AND_OBSERVATIONS.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+      "sha256": "ea5df5432c4d15823a11dbe19852b2bdbe2577d16362b0137bb010d3b7f86161"
+    }
+  },
+  "scope": {
+    "utc": "2026-12-18T05:10:34.611792+00:00",
+    "owner": "/root/paper_ops",
+    "scope": "case roster, provenance and existing observation definitions only",
+    "source_receipt": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/contract_sources/COMPLETION.json",
+    "scientific_lane_selection": "NONE; legacy and three terminal-winner lanes retain their own identity",
+    "new_observation_eligibility": "NONE; MainSAM owns any new observation admission",
+    "new_scoring_authorized": false,
+    "missing_source_fields": "retain typed NULLs/reasons; no global paper HOLD",
+    "known_original_contract": "flow and fluid temperature; local wall/heat/pressure diagnostic pending separate eligibility"
+  },
+  "no_numeric_evaluation": true
+}

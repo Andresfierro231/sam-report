@@ -1,0 +1,176 @@
+{
+  "status": "DOCUMENTED_INTERFACE_AND_PACKAGED_EXAMPLES_JOINED_CPP_ASSEMBLY_SOURCE_NOT_PACKAGED",
+  "utc": "2026-12-18T04:51:31.733343+00:00",
+  "owner": "mainSAM/source",
+  "actual_context": {
+    "host": "c318-018",
+    "job": "3691105",
+    "step": "0"
+  },
+  "sources": {
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/coordination/2026/12/14/thermal_model_next_step_01/model_resolution_01/MODEL_RESOLUTION_INVENTORY.json": {
+      "sha256": "6fca296d742a508a19c30abc677240e6476ba6227db7e9f70ecaa51ccbc57c1b",
+      "identity": [
+        50,
+        13644152711608444881,
+        56535,
+        1797300874000000000
+      ],
+      "expected_sha_matched": true,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/input.i": {
+      "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee",
+      "identity": [
+        50,
+        7355289266257565500,
+        309662,
+        1796982170000000000
+      ],
+      "expected_sha_matched": true,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/model_exports/2026/12/11/legacy_frozen_ten_case_inputs_01/as_run/salt_3/SOURCE_GEOMETRY.json": {
+      "sha256": "8ab516eb2b922297f016e0a59b7779cbacd523d3dc81c49fd2a61b752157d2a7",
+      "identity": [
+        50,
+        16837485107283655993,
+        132536,
+        1796982170000000000
+      ],
+      "expected_sha_matched": true,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-PAR-010_native_pbpipe_baseline/solve_12/runtime_identity.json": {
+      "sha256": "35377f7261525f34358916f72f12734e23a42dab5272092ef4de75d589e48fd7",
+      "identity": [
+        50,
+        8554516211087900755,
+        47783,
+        1796762878000000000
+      ],
+      "expected_sha_matched": false,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/conda-meta/sam-2025_01_29_lite-build_0.json": {
+      "sha256": "c8bb011922d0beac95ef29b3438834d564df56f3d94895de64890afb88a2c118",
+      "identity": [
+        2903758926,
+        144132966321249410,
+        1006053,
+        1764114214000000000
+      ],
+      "expected_sha_matched": true,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/sam/share/sam/tests/ex02-heatconduction/ex02.i": {
+      "sha256": "656185ea064e144c4ede669c637af7ac1bc4c47b02b04d8e2267e3c0537a7489",
+      "identity": [
+        2903758926,
+        144132966321246418,
+        2202,
+        1738186386000000000
+      ],
+      "expected_sha_matched": true,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/sam/share/sam/tests/demos/zero_inflow/stagnant_pipe.i": {
+      "sha256": "5530561d24b7f705ddff66c0013164bf69679b5a80973d64c678b3adf7aca3b7",
+      "identity": [
+        2903758926,
+        144132966321247416,
+        2042,
+        1738186386000000000
+      ],
+      "expected_sha_matched": true,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    },
+    "/work/09748/andresfierro231/ls6/miniforge/envs/SAM/sam/share/sam/tests/demos/PBCoupledHeatStructure/one_pipe_two_hs.i": {
+      "sha256": "faed7bdc8f8f6d060ac0a1ae6dd9f8df2589d73701bad7d49c91aa678a5a0583",
+      "identity": [
+        2903758926,
+        144132966321246949,
+        2579,
+        1738175254000000000
+      ],
+      "expected_sha_matched": false,
+      "role": "SOURCE_METADATA_OR_INPUT_NOT_NATIVE_RUNTIME"
+    }
+  },
+  "first_late_all_equal": true,
+  "selected_model_switches": {
+    "all32_fluid_conduction_explicitly_false": true,
+    "selected_four_stacks_hs_type": "cylinder",
+    "selected_four_stacks_dim_wall": "1",
+    "radial_wall_elems_literal": [
+      2,
+      8
+    ],
+    "explicit_axial_wall_conduction_switch": null,
+    "dim_wall_native_semantics_not_requalified": true,
+    "executioner": {
+      "first_line": 3196,
+      "values": {
+        "type": "Steady",
+        "nl_rel_tol": "1e-8",
+        "nl_abs_tol": "1e-8",
+        "nl_max_its": "30",
+        "l_tol": "1e-6",
+        "l_max_its": "200"
+      }
+    },
+    "no_transient_or_branch_storage_contract_selected": true
+  },
+  "package": {
+    "name": "sam",
+    "version": "2025_01_29_lite",
+    "build": "build_0",
+    "sha256": "5eb8ea8033b3f71ef45f9bc8c2955a28de70d30911a907aaa58628b02fc6f292"
+  },
+  "package_executable_metadata_matches_historical_runtime_record": true,
+  "historical_recorded_binary_sha256": "70bb9b11fa776ed81ae134a85e0b7b097360229ddbcab879c7536c66482717ee",
+  "fresh_native_binary_hash_or_execution_performed": false,
+  "packaged_headers": [
+    "sam/include/moose/ADRealMonolithic.h",
+    "sam/include/moose/MooseConfig.h"
+  ],
+  "sam_component_cpp_in_package": false,
+  "package_vs_build_scope": "File-list and recorded in-prefix executable hash join; no unrecorded global source absence or exact assembled kernel/DSO-source equivalence claim. Public guide April2025 is newer than installed Jan2025 package.",
+  "installed_examples": {
+    "ex02_heatconduction": {
+      "geometry": "cylinder",
+      "dim_hs": 2,
+      "axial_elements": 20,
+      "radial_elements": 20,
+      "ambient_function_depends_on": "x",
+      "example_executed": false
+    },
+    "one_pipe_two_hs": {
+      "dim_hs": 1,
+      "geometry": "plate example only; NOT selected model",
+      "example_executed": false
+    },
+    "zero_inflow_stagnant_pipe": {
+      "fluid_conduction_declaration_absent": true,
+      "storage_and_zero_flow_example_not_a_proof_of_axial_conduction": true,
+      "example_executed": false
+    }
+  },
+  "manual": {
+    "title": "SAM User\u2019s Guide",
+    "report": "ANL/NSE-19/18 Rev.2",
+    "date": "April2025",
+    "authors": "Rui Hu et al.",
+    "url": "https://publications.anl.gov/anlpubs/2025/05/196122.pdf",
+    "sections": [
+      "4.4.1 printedp36",
+      "4.4.2 printedpp48-49",
+      "4.4.3 printedpp52-54"
+    ],
+    "reading_depth": "Text of exact parameter descriptions only; no figure/image inspection",
+    "claim": "Documented fluid axial-conduction switch and one-/two-dimensional wall interface; not exact compiled source proof"
+  },
+  "source_geometry_scope": "Native source 0/T BCs joined to named common core mesh-group geometry; nominal thermal fragment areas retained from prebuilt physical source config; no measured targets. Salt1 geometry common-mesh source contract, not independent full 3D re-extraction.",
+  "new_model_or_scientific_runtime_selected": false,
+  "next_source_feasibility": "One finite synthetic cylindrical HeatStructure dimension diagnostic may be prepared as a separate reviewed case if source-only evidence cannot qualify assembled paths. It is not a branch geometry/model or CFD validation."
+}

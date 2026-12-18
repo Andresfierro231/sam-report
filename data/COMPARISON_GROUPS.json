@@ -1,0 +1,146 @@
+{
+  "source": "sources/heat/SIGNED_HEAT_COMPARISON.csv",
+  "limits": "Issued comparison groups; not a newly qualified physical-section crosswalk. Per-case source rows control membership.",
+  "groups": [
+    {
+      "display_id": "I01",
+      "path_kind": "inner",
+      "group_id": "pipe_00",
+      "SAM_sections": "pipe_00",
+      "CFD_patches": "pipeleg_left_06_connector|pipeleg_left_07_lower"
+    },
+    {
+      "display_id": "I02",
+      "path_kind": "inner",
+      "group_id": "pipe_02_fit_in",
+      "SAM_sections": "pipe_02_fit_in",
+      "CFD_patches": "pipeleg_left_05_fitting"
+    },
+    {
+      "display_id": "I03",
+      "path_kind": "inner",
+      "group_id": "pipe_02_fit_out",
+      "SAM_sections": "pipe_02_fit_out",
+      "CFD_patches": "pipeleg_left_03_fitting"
+    },
+    {
+      "display_id": "I04",
+      "path_kind": "inner",
+      "group_id": "pipe_02_quartz",
+      "SAM_sections": "pipe_02_quartz",
+      "CFD_patches": "pipeleg_left_04_test_section"
+    },
+    {
+      "display_id": "I05",
+      "path_kind": "inner",
+      "group_id": "pipe_04",
+      "SAM_sections": "pipe_04",
+      "CFD_patches": "pipeleg_left_01_upper|pipeleg_left_02_connector"
+    },
+    {
+      "display_id": "I06",
+      "path_kind": "inner",
+      "group_id": "pipe_05",
+      "SAM_sections": "pipe_05",
+      "CFD_patches": "junction_upper_left|junction_upper_left_upper_extension"
+    },
+    {
+      "display_id": "I07",
+      "path_kind": "inner",
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "SAM_sections": "pipe_06|pipe_07|pipe_08|pipe_09",
+      "CFD_patches": "pipeleg_upper_07_straight|pipeleg_upper_08_bend|pipeleg_upper_09_straight"
+    },
+    {
+      "display_id": "I08",
+      "path_kind": "inner",
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "SAM_sections": "pipe_12|pipe_13|pipe_14",
+      "CFD_patches": "pipeleg_upper_01_straight|pipeleg_upper_02_bend|pipeleg_upper_03_straight"
+    },
+    {
+      "display_id": "I09",
+      "path_kind": "inner",
+      "group_id": "pipe_15",
+      "SAM_sections": "pipe_15",
+      "CFD_patches": "junction_upper_right|junction_upper_right_right_extension|junction_upper_right_upper_extension"
+    },
+    {
+      "display_id": "I10",
+      "path_kind": "inner",
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "SAM_sections": "pipe_16|pipe_17|pipe_18",
+      "CFD_patches": "pipeleg_right_01_lower|pipeleg_right_02_middle|pipeleg_right_03_upper"
+    },
+    {
+      "display_id": "I11",
+      "path_kind": "inner",
+      "group_id": "pipe_19",
+      "SAM_sections": "pipe_19",
+      "CFD_patches": "junction_lower_right|junction_lower_right_lower_extension|junction_lower_right_right_extension"
+    },
+    {
+      "display_id": "I12",
+      "path_kind": "inner",
+      "group_id": "pipe_20",
+      "SAM_sections": "pipe_20",
+      "CFD_patches": "pipeleg_lower_09_fitting"
+    },
+    {
+      "display_id": "I13",
+      "path_kind": "inner",
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "SAM_sections": "pipe_21|pipe_22|pipe_23",
+      "CFD_patches": "pipeleg_lower_06_straight|pipeleg_lower_07_bend|pipeleg_lower_08_straight"
+    },
+    {
+      "display_id": "I14",
+      "path_kind": "inner",
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "SAM_sections": "pipe_24|pipe_25|pipe_26|pipe_27",
+      "CFD_patches": "pipeleg_lower_02_straight|pipeleg_lower_03_bend|pipeleg_lower_04_straight|pipeleg_lower_05_straight"
+    },
+    {
+      "display_id": "I15",
+      "path_kind": "inner",
+      "group_id": "pipe_28",
+      "SAM_sections": "pipe_28",
+      "CFD_patches": "pipeleg_lower_01_fitting"
+    },
+    {
+      "display_id": "I16",
+      "path_kind": "inner",
+      "group_id": "pipe_29",
+      "SAM_sections": "pipe_29",
+      "CFD_patches": "junction_lower_left|junction_lower_left_left_extension|junction_lower_left_lower_extension"
+    },
+    {
+      "display_id": "C01",
+      "path_kind": "direct_cap",
+      "group_id": "pipe_05",
+      "SAM_sections": "pipe_05",
+      "CFD_patches": "junction_upper_left_upper_stub"
+    },
+    {
+      "display_id": "C02",
+      "path_kind": "direct_cap",
+      "group_id": "pipe_15",
+      "SAM_sections": "pipe_15",
+      "CFD_patches": "junction_upper_right_right_stub|junction_upper_right_upper_stub"
+    },
+    {
+      "display_id": "C03",
+      "path_kind": "direct_cap",
+      "group_id": "pipe_19",
+      "SAM_sections": "pipe_19",
+      "CFD_patches": "junction_lower_right_lower_stub|junction_lower_right_right_stub"
+    },
+    {
+      "display_id": "C04",
+      "path_kind": "direct_cap",
+      "group_id": "pipe_29",
+      "SAM_sections": "pipe_29",
+      "CFD_patches": "junction_lower_left_left_stub|junction_lower_left_lower_stub"
+    }
+  ]
+}

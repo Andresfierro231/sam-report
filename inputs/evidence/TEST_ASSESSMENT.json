@@ -1,0 +1,465 @@
+{
+  "freeze_sha256": "5fc4176248a74e080aa8ae853af1356d0b080990a37dbac0caa923dfe0d7922f",
+  "test_source": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/reference/testing/targets.operator_corrected_v2.json",
+  "test_source_sha256": "8f743379665efe7ea0866cc4e29792b9cac038dcd1fe27afb414dd7813cc766d",
+  "assessment": {
+    "status": "SCORED_EXPLICIT_SUPPORT_ONLY",
+    "objective": 0.6708365449934318,
+    "families": {
+      "flow": {
+        "normalized_mse": 0.00301488480907101,
+        "cases": [
+          "salt2_hi10q",
+          "salt2_hi5q",
+          "salt2_lo10q",
+          "salt2_lo5q",
+          "salt4_hi10q",
+          "salt4_lo10q"
+        ],
+        "observations": 6,
+        "raw_RMSE": 0.0008737077393676969,
+        "maximum_absolute_error": 0.0014794859340225286,
+        "per_case_normalized_mse": {
+          "salt2_hi5q": 0.0047417664891938665,
+          "salt2_lo10q": 0.0005371239867631026,
+          "salt4_lo10q": 0.0020876487332068803,
+          "salt2_hi10q": 0.00380403152779526,
+          "salt2_lo5q": 0.0007544282510710256,
+          "salt4_hi10q": 0.006164309866395923
+        }
+      },
+      "fluid_temperature": {
+        "normalized_mse": 1.3386582051777927,
+        "cases": [
+          "salt2_hi10q",
+          "salt2_hi5q",
+          "salt2_lo10q",
+          "salt2_lo5q",
+          "salt4_hi10q",
+          "salt4_lo10q"
+        ],
+        "observations": 12,
+        "raw_RMSE": 9.219150495473956,
+        "maximum_absolute_error": 12.811859057234471,
+        "per_case_normalized_mse": {
+          "salt2_hi5q": 1.8107618123664473,
+          "salt2_lo10q": 0.4710413628579677,
+          "salt4_lo10q": 0.9223619345572298,
+          "salt2_hi10q": 1.468723609465156,
+          "salt2_lo5q": 0.5495362583626396,
+          "salt4_hi10q": 2.8095242534573153
+        }
+      }
+    },
+    "unavailable_families": [
+      "wall_temperature",
+      "pressure_loss",
+      "local_heat"
+    ],
+    "records": [
+      {
+        "id": "salt2_lo5q:mdot",
+        "case_id": "salt2_lo5q",
+        "family": "flow",
+        "units": "kg/s",
+        "target": 0.01269025272,
+        "predicted": 0.013038814080822787,
+        "error": 0.0003485613608227873,
+        "scale": 0.01269025272,
+        "normalized_error": 0.02746685732061507,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_17",
+          "local_s_m": 0.1756290598269234,
+          "field": "mass_magnitude"
+        },
+        "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero."
+      },
+      {
+        "id": "salt2_hi5q:mdot",
+        "case_id": "salt2_hi5q",
+        "family": "flow",
+        "units": "kg/s",
+        "target": 0.01367903252,
+        "predicted": 0.014620977343069804,
+        "error": 0.0009419448230698034,
+        "scale": 0.01367903252,
+        "normalized_error": 0.06886048568804802,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_17",
+          "local_s_m": 0.1756290598269234,
+          "field": "mass_magnitude"
+        },
+        "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero."
+      },
+      {
+        "id": "salt2_lo10q:mdot",
+        "case_id": "salt2_lo10q",
+        "family": "flow",
+        "units": "kg/s",
+        "target": 0.011976513833970099,
+        "predicted": 0.012254080746220664,
+        "error": 0.00027756691225056494,
+        "scale": 0.011976513833970099,
+        "normalized_error": 0.023175935509987564,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_17",
+          "local_s_m": 0.1756290598269234,
+          "field": "mass_magnitude"
+        },
+        "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero."
+      },
+      {
+        "id": "salt2_hi10q:mdot",
+        "case_id": "salt2_hi10q",
+        "family": "flow",
+        "units": "kg/s",
+        "target": 0.014521329606843852,
+        "predicted": 0.01541695920426768,
+        "error": 0.0008956295974238276,
+        "scale": 0.014521329606843852,
+        "normalized_error": 0.06167683136960961,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_17",
+          "local_s_m": 0.1756290598269234,
+          "field": "mass_magnitude"
+        },
+        "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero."
+      },
+      {
+        "id": "salt4_lo10q:mdot",
+        "case_id": "salt4_lo10q",
+        "family": "flow",
+        "units": "kg/s",
+        "target": 0.015527853340514949,
+        "predicted": 0.016237333301818323,
+        "error": 0.0007094799613033744,
+        "scale": 0.015527853340514949,
+        "normalized_error": 0.04569079484104955,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_17",
+          "local_s_m": 0.1756290598269234,
+          "field": "mass_magnitude"
+        },
+        "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero."
+      },
+      {
+        "id": "salt4_hi10q:mdot",
+        "case_id": "salt4_hi10q",
+        "family": "flow",
+        "units": "kg/s",
+        "target": 0.01884380536032392,
+        "predicted": 0.02032329129434645,
+        "error": 0.0014794859340225286,
+        "scale": 0.01884380536032392,
+        "normalized_error": 0.07851311907188456,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_17",
+          "local_s_m": 0.1756290598269234,
+          "field": "mass_magnitude"
+        },
+        "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero."
+      },
+      {
+        "id": "salt2_lo5q:TP4",
+        "case_id": "salt2_lo5q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 447.1704880384615,
+        "predicted": 454.51096840723807,
+        "error": 7.340480368776582,
+        "scale": 8.97046438461524,
+        "normalized_error": 0.8182943551245623,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_00",
+          "local_s_m": 0.30537880555499997,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.323501,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry."
+      },
+      {
+        "id": "salt2_lo5q:TP5",
+        "case_id": "salt2_lo5q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 448.2015951153846,
+        "predicted": 454.0802742606249,
+        "error": 5.878679145240312,
+        "scale": 8.97046438461524,
+        "normalized_error": 0.6553372147959828,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_04",
+          "local_s_m": 0.000571750000000093,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.574779,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry."
+      },
+      {
+        "id": "salt2_hi5q:TP4",
+        "case_id": "salt2_hi5q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 451.9500884615385,
+        "predicted": 464.76194751877296,
+        "error": 12.811859057234471,
+        "scale": 8.97046438461524,
+        "normalized_error": 1.4282269577043747,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_00",
+          "local_s_m": 0.30537880555499997,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.323501,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry."
+      },
+      {
+        "id": "salt2_hi5q:TP5",
+        "case_id": "salt2_hi5q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 452.9146480384615,
+        "predicted": 464.19638060161077,
+        "error": 11.281732563149262,
+        "scale": 8.97046438461524,
+        "normalized_error": 1.2576531246808083,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_04",
+          "local_s_m": 0.000571750000000093,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.574779,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry."
+      },
+      {
+        "id": "salt2_lo10q:TP4",
+        "case_id": "salt2_lo10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 442.48582699999986,
+        "predicted": 449.2616834338169,
+        "error": 6.775856433817069,
+        "scale": 8.97046438461524,
+        "normalized_error": 0.7553518015675948,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_00",
+          "local_s_m": 0.30537880555499997,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.323501,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt2_lo10q:TP5",
+        "case_id": "salt2_lo10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 443.4419889999999,
+        "predicted": 448.90975292364647,
+        "error": 5.467763923646544,
+        "scale": 8.97046438461524,
+        "normalized_error": 0.6095296396275772,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_04",
+          "local_s_m": 0.000571750000000093,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.574779,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt2_hi10q:TP4",
+        "case_id": "salt2_hi10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 458.3084353488372,
+        "predicted": 469.7734343162296,
+        "error": 11.464998967392432,
+        "scale": 8.97046438461524,
+        "normalized_error": 1.278083104265531,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_00",
+          "local_s_m": 0.30537880555499997,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.323501,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt2_hi10q:TP5",
+        "case_id": "salt2_hi10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 458.9062639501661,
+        "predicted": 469.14969688535973,
+        "error": 10.243432935193653,
+        "scale": 8.97046438461524,
+        "normalized_error": 1.14190665009067,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_04",
+          "local_s_m": 0.000571750000000093,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.574779,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt4_lo10q:TP4",
+        "case_id": "salt4_lo10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 469.3325430963455,
+        "predicted": 476.23817830617713,
+        "error": 6.905635209831644,
+        "scale": 6.627807038461583,
+        "normalized_error": 1.041918566692996,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_00",
+          "local_s_m": 0.30537880555499997,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.323501,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt4_lo10q:TP5",
+        "case_id": "salt4_lo10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 469.74695821594685,
+        "predicted": 475.521636713128,
+        "error": 5.774678497181128,
+        "scale": 6.627807038461583,
+        "normalized_error": 0.8712804195520938,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_04",
+          "local_s_m": 0.000571750000000093,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.574779,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt4_hi10q:TP4",
+        "case_id": "salt4_hi10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 489.0178658704318,
+        "predicted": 500.6597321283746,
+        "error": 11.641866257942809,
+        "scale": 6.627807038461583,
+        "normalized_error": 1.7565185875787155,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_00",
+          "local_s_m": 0.30537880555499997,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.323501,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      },
+      {
+        "id": "salt4_hi10q:TP5",
+        "case_id": "salt4_hi10q",
+        "family": "fluid_temperature",
+        "units": "K",
+        "target": 489.1798751063123,
+        "predicted": 499.72973462722445,
+        "error": 10.54985952091215,
+        "scale": 6.627807038461583,
+        "normalized_error": 1.591757192038128,
+        "support": {
+          "kind": "component_point",
+          "component": "pipe_04",
+          "local_s_m": 0.000571750000000093,
+          "field": "temperature",
+          "source_coordinate_CFD_m": [
+            -0.0,
+            0.574779,
+            0.0
+          ],
+          "source_coordinate_precision_m": 5e-07
+        },
+        "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target."
+      }
+    ],
+    "complete_five_family_assessment": false,
+    "limitations": [
+      "Case-balanced within each available family; identical row identities required to rank competing model runs.",
+      "A metric comparison does not certify operator/surface equivalence. Missing families are not zero errors."
+    ]
+  },
+  "retrospective_not_blind": true,
+  "no_test_refit": true
+}

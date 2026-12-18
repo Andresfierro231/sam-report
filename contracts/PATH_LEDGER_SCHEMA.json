@@ -1,0 +1,66 @@
+{
+  "status": "SOURCE_READINESS_DEFINITIONS_ONLY_NOT_RESULT_ACCEPTANCE",
+  "dependencies": "001/002 pending; no PAPER003 result work started",
+  "cases": [
+    "salt_1",
+    "salt_2",
+    "salt_3",
+    "salt_4",
+    "salt2_lo5q",
+    "salt2_hi5q",
+    "salt2_lo10q",
+    "salt2_hi10q",
+    "salt4_lo10q",
+    "salt4_hi10q"
+  ],
+  "no_numeric_evaluation": true,
+  "no_new_calls": true,
+  "no_physical_crosswalk_inference": true,
+  "required_ledger_fields": [
+    "case_id",
+    "lane",
+    "path_id",
+    "source_id/hash/locator",
+    "support_id",
+    "from_control_volume",
+    "to_control_volume",
+    "operator",
+    "orientation/sign",
+    "units_W",
+    "instant/window",
+    "storage_status",
+    "availability",
+    "NULL_reason",
+    "duplicate_owner_id",
+    "reconciliation_source_gate_id"
+  ],
+  "nonoverlap_rules": [
+    "Internal fluid-wall and radial-interface transfers appear equal/opposite in connected control volumes; excluded from combined external-loss sum.",
+    "Exterior convection/radiation counted once on qualified owning wall boundary.",
+    "Four grouped cap sinks correspond to seven CFD surfaces only under issued grouping; never expand to seven SAM predictions.",
+    "Eleven sidewall paths already folded into wall reductions; no extra independent losses.",
+    "Cooler prescribed removal is separate from exterior loss and predictive metrics.",
+    "Storage/axial unavailable entries remain NULL; source-model omissions do not prove CFD absence."
+  ],
+  "reconciliation_tests_definitions_only": [
+    "Require unique path ownership and complete declared membership; record overlap/unallocated entries, do not silently normalize.",
+    "Compare grouped section membership against issued CSV and original translation, without renaming or nearest/area inference.",
+    "Check internal cancellation only on qualified complete unions and signs.",
+    "Reconcile global energy only with source/advective/storage/boundary operators and original gates; do not derive independent observations from correlated balances.",
+    "Preserve model lane, case split, snapshot/window and all missing supports before aggregation."
+  ],
+  "missing_mapping_ids": [
+    "001/002 accepted actual case/observation/model IDs",
+    "003 exterior-boundary CFD receiving IDs",
+    "003 eleven-folded-sidewall exact ownership IDs",
+    "003 per-layer radial W receiving IDs",
+    "003 common-window/storage operator IDs",
+    "003 qualified physical32 assignments/material roles",
+    "MainSAM source-to-library axial implementation ID"
+  ],
+  "next_documented_producer": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/final_ten_case_heat_comparison_01/SAVED_COMMAND.json",
+    "sha256": "737b4f3b4b28e823819e45eb6f79fb513dc086f45a8cdf29f26e96ca39de3a8d",
+    "locator": "/argv: historical exporter invocation only; not authorized or dispatched here"
+  }
+}
