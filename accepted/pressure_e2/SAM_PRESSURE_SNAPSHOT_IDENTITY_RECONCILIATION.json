@@ -1,0 +1,161 @@
+{
+  "utc": "2026-12-18T10:28:53.496821+00:00",
+  "owner": "MainSAM",
+  "status": "ALL_TEN_EXPLICIT_CASE_ID_CONTEXT_RESULT_JOINS_MATCH_NO_SOURCE_CHANGE",
+  "question": "Writer flagged potential Salt2/Salt3 snapshot label mismatch between frozen context and result table.",
+  "context": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/CASE_AND_SNAPSHOT_CONTEXT.json",
+    "sha256": "b2ddba33934ec660c576888d04bd30a8b896acba959567398cb5b3de627793d8",
+    "bytes": 660586
+  },
+  "result": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01/RESULT.json",
+    "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+    "bytes": 930088
+  },
+  "join_rule": "Explicit unique case_id, never array position. Context historical assembly order is Salt1,Salt3,Salt2,...; result order is Salt1,Salt2,Salt3,...",
+  "rows": [
+    {
+      "case_id": "salt_1",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/0",
+      "result_pointer": "/cases/0/archived_snapshot_context_before_values",
+      "snapshot_label": "7884",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt_2",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/2",
+      "result_pointer": "/cases/1/archived_snapshot_context_before_values",
+      "snapshot_label": "7915",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt_3",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/1",
+      "result_pointer": "/cases/2/archived_snapshot_context_before_values",
+      "snapshot_label": "7618",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt_4",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/3",
+      "result_pointer": "/cases/3/archived_snapshot_context_before_values",
+      "snapshot_label": "10000",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt2_lo5q",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/4",
+      "result_pointer": "/cases/4/archived_snapshot_context_before_values",
+      "snapshot_label": "10275",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt2_hi5q",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/5",
+      "result_pointer": "/cases/5/archived_snapshot_context_before_values",
+      "snapshot_label": "9780",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt2_lo10q",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/6",
+      "result_pointer": "/cases/6/archived_snapshot_context_before_values",
+      "snapshot_label": "14805",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt2_hi10q",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/7",
+      "result_pointer": "/cases/7/archived_snapshot_context_before_values",
+      "snapshot_label": "13765",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt4_lo10q",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/8",
+      "result_pointer": "/cases/8/archived_snapshot_context_before_values",
+      "snapshot_label": "15390",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    },
+    {
+      "case_id": "salt4_hi10q",
+      "context_pointer": "/archived_CFD_snapshot_context_before_future_values/9",
+      "result_pointer": "/cases/9/archived_snapshot_context_before_values",
+      "snapshot_label": "15650",
+      "checks": {
+        "snapshot_label": true,
+        "context_dictionary": true,
+        "worker_reference": true,
+        "source_proof_reference": true,
+        "response_reference": true
+      }
+    }
+  ],
+  "finding": "Salt2 is7915 and Salt3 is7618 in both exact sources when joined bycase_id. All10 label/context/worker/proof/response checks match. Different array positions do not assign a different case. No label or data correction selected.",
+  "prior_scoped_acceptance_unchanged": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_ACTUAL_ACCEPTANCE.json",
+    "sha256": "e55ba97a165093fe148c8bb2c068feb205840adb59be258a9b66a0cb457e0f0d",
+    "bytes": 5490
+  },
+  "publication_mapping_question": "RESOLVED_WITH_EXACT_IDENTITY_JOIN",
+  "frozen_files_changed": false,
+  "pressure_arithmetic_or_scientific_payload_replay": false,
+  "native_CFD_property_calls": 0,
+  "physical_validation": false,
+  "writer_action": "Use case_id join and original result labels. May add a brief provenance explanation if useful; do not rewrite original frozen source order or infer common physical support."
+}

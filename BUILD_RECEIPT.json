@@ -1,13 +1,13 @@
 {
-  "utc": "2026-12-18T10:37:33.095490+00:00",
+  "utc": "2026-12-18T10:43:56.224323+00:00",
   "exit_code": 0,
-  "elapsed_wall_s": 13.642568436000147,
+  "elapsed_wall_s": 1.8137272730018594,
   "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
   "warnings": [],
   "pdf": "build/main.pdf",
   "visual_inspection": false,
   "valid_for_current_report": true,
-  "REPORT_md_sha256": "845d45ad2ce83b0f8e9eee74e0dd1311e00f422c394066570e854c1e0a0c82bf",
-  "main_tex_sha256": "5c763a21cb11572b79f42c875400e6d173ceca30089a0ea8119aa76f53956945",
+  "REPORT_md_sha256": "28c2263d02481808f402f4f53dc3519eb7b40b310eb1567da3b9314403124599",
+  "main_tex_sha256": "96b78cde7c12bd0dde4b929788b1dd1fe388317c56f39660de19a1dba1ff44b6",
   "scope": "Working paper compile only; no scientific validation"
 }

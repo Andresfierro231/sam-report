@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-18T10:43:23.976933+00:00",
+  "scope": "Three-sentence provenance addendum and matching portable-context/README/source routes only",
+  "central_purpose": "Distinguish unchanged underlying source/result identity from corrected derived reader descriptions",
+  "sentence_roles": [
+    "Cite exact MainSAM receipt and all-ten unique-ID reconciliation scope",
+    "Preserve labels/source records/acceptance and explain locator order",
+    "Limit existing additive reader correction to derived descriptions with originals retained"
+  ],
+  "coherence": "Receipt follows case-context provenance before the model/input table and pressure values; each sentence develops this single distinction. Terminology and source chronology retained; no new scientific conclusion, numeric audit or computation.",
+  "parent_commit": "bef2cb5473879cc7b13025a05a38c767c96b252f",
+  "original_results_equations_table_or_acceptance_changed": false
+}

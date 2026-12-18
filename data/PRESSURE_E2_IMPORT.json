@@ -162,6 +162,12 @@
       "copy": "accepted/pressure_e2/SAM_PRESSURE_INTERPRETATION_RECEIVING.json",
       "sha256": "618aa8ec55468ff56a18854e5d04a25bd0a760ba00c23750f47212c92cea8f3d",
       "bytes": 3985
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+      "copy": "accepted/pressure_e2/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+      "bytes": 6782,
+      "sha256": "6b2d513cd63fe7d110724ec5f6e499c23f99208681e1fdf37c298c789ad33481"
     }
   ],
   "case_context_label_qualification": "Resolved by same-author additive correction; prefer accepted/pressure_e2/CASE_CONTEXT_CORRECTED.md and MAPPING_DISPOSITION.json; original frozen records retained byte-identically",
@@ -171,5 +177,11 @@
     "copy": "accepted/pressure_e2/SAM_PRESSURE_INTERPRETATION_RECEIVING.json",
     "sha256": "618aa8ec55468ff56a18854e5d04a25bd0a760ba00c23750f47212c92cea8f3d",
     "bytes": 3985
+  },
+  "source_context_result_identity_reconciliation": {
+    "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+    "copy": "accepted/pressure_e2/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+    "bytes": 6782,
+    "sha256": "6b2d513cd63fe7d110724ec5f6e499c23f99208681e1fdf37c298c789ad33481"
   }
 }

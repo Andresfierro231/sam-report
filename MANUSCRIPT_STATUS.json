@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-18T10:30:09.000193+00:00",
+  "as_of_utc": "2026-12-18T10:43:23.952730+00:00",
   "status": "WORKING_PAPER_ACCEPTED_SCALAR_RESULTS_INTEGRATED",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
@@ -84,6 +84,16 @@
     "PAPER004": "OPEN",
     "source_index": "data/PRESSURE_E2_IMPORT.json",
     "new_run_or_backup_dispatch": false,
-    "case_context": "Same-author additive corrected context and explicit case-ID mapping preferred; original frozen source/result tokens retained"
+    "case_context": "Same-author additive corrected context and explicit case-ID mapping preferred; original frozen source/result tokens retained",
+    "identity_reconciliation": {
+      "source": {
+        "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+        "copy": "accepted/pressure_e2/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+        "bytes": 6782,
+        "sha256": "6b2d513cd63fe7d110724ec5f6e499c23f99208681e1fdf37c298c789ad33481"
+      },
+      "finding": "All ten original source-context/result joins match by unique case_id; original result labels and scoped acceptance unchanged",
+      "source_vs_reader_context": "Same-author additive correction is to derived reader-context associations, not frozen source JSON or result"
+    }
   }
 }

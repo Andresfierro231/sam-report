@@ -39,6 +39,13 @@ and [coordinator verification](accepted/pressure_e2/PRESSURE_E2_CONTEXT_CORRECTI
 are preserved. The [original context](accepted/pressure_e2/CASE_CONTEXT.md),
 original interpretation, copied table and accepted result remain unchanged.
 
+The [MainSAM identity reconciliation](accepted/pressure_e2/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json)
+confirms all ten underlying frozen source-context/result joins by unique case ID,
+including labels, nested contexts, worker/proof and response references. The original
+result labels and scoped acceptance are unchanged. The additive corrected reader
+context concerns derived descriptions, not a correction to the frozen source JSON
+or accepted result.
+
 Native source-list indexes and result-row indexes are locators, not case
 identities. The table below copies the author's explicit case-ID mapping;
 Salt3 is source index1/result row2 and Salt2 is source index2/result row1.
