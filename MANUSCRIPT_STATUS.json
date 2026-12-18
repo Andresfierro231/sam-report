@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-18T10:43:23.952730+00:00",
+  "as_of_utc": "2026-12-18T10:47:22.793136+00:00",
   "status": "WORKING_PAPER_ACCEPTED_SCALAR_RESULTS_INTEGRATED",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
@@ -94,6 +94,17 @@
       },
       "finding": "All ten original source-context/result joins match by unique case_id; original result labels and scoped acceptance unchanged",
       "source_vs_reader_context": "Same-author additive correction is to derived reader-context associations, not frozen source JSON or result"
+    },
+    "human_reader_context_receiving": {
+      "source": {
+        "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_READER_CONTEXT_CORRECTION_RECEIVING.json",
+        "copy": "accepted/pressure_e2/SAM_PRESSURE_READER_CONTEXT_CORRECTION_RECEIVING.json",
+        "bytes": 6138,
+        "sha256": "59eff113483690e10263f7ecdf2496eee89af3d8a378a654900fda45fabe216c"
+      },
+      "finding": "All ten corrected human headings/source/input/result associations accepted; prior6b2 receipt covered JSON equality only and did not resolve original Markdown mismatch",
+      "preferred_context_sha256": "63c24f4350cdc12d0414f97a6cd1f119f53d161a8e5965753bba0701fba25b50",
+      "originals_values_and_acceptance_changed": false
     }
   }
 }

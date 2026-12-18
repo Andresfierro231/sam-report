@@ -1,5 +1,5 @@
 {
-  "scope": "Working paper; provenance-only exact case-ID snapshot reconciliation added; original result labels, values, equations, source order, acceptance and scientific limits unchanged",
+  "scope": "Working paper; human reader-context receiving preserved, distinct from earlier JSON-only identity reconciliation; corrected context preferred; original sources/values/equations/acceptance unchanged",
   "files": [
     {
       "path": ".gitignore",
@@ -9,12 +9,12 @@
     {
       "path": "BUILD_RECEIPT.json",
       "bytes": 534,
-      "sha256": "929e1e0b708cc3338a2e885adb276034d444e50a6c6cbc40356c8a2f15372a3a"
+      "sha256": "b3f9525716a773ab28064b0a38ad2f76466a93664cc195d805180bd4d99eafc9"
     },
     {
       "path": "MANUSCRIPT_STATUS.json",
-      "bytes": 5848,
-      "sha256": "43cd665885c15537119ff00254a42857f4b7ffdde0f69c05b142f4135af4dd55"
+      "bytes": 6758,
+      "sha256": "38c315dd1cb94411cf39d2ac86befe81b6acee68ebb94eaf6fc9c0e57992e9ec"
     },
     {
       "path": "MODEL_AND_INPUTS.md",
@@ -33,13 +33,13 @@
     },
     {
       "path": "PRESSURE_CASE_AND_SNAPSHOTS.md",
-      "bytes": 177063,
-      "sha256": "18650847e3d8f8fdfd6ee7db5a9d7429e75e5d8f1dcd62b1987cd18cb7031423"
+      "bytes": 177519,
+      "sha256": "d8bdbdf3cd42ec36ada12714f1a665a2e6577eaa3bbf2f37bc146a7438b4c94f"
     },
     {
       "path": "PRESSURE_E2_DIAGNOSTIC.md",
-      "bytes": 11864,
-      "sha256": "5996481672745b74d481a8fd2955f878a22983ac4cb276380f5919608f7ba2f5"
+      "bytes": 12317,
+      "sha256": "d621b91757b2ee8021ecf03291c39a9f1bfdfb4a48b7e885992360ef6226263e"
     },
     {
       "path": "PRIMARY_CASE_AND_INPUTS.md",
@@ -53,28 +53,28 @@
     },
     {
       "path": "README.md",
-      "bytes": 10510,
-      "sha256": "c518eb3578250d0b02bf7d3ece53461344bb6f4328aeabb5f7eb799c1a088e2e"
+      "bytes": 10892,
+      "sha256": "cce07f25e0e433a0bb69c279fe555c8cc251c4f88e2b0d2109ec33c6d8d1c92e"
     },
     {
       "path": "RENDER_RECEIPT.json",
       "bytes": 316,
-      "sha256": "1f1c645002d383c1d423f6bb81191b8dca4534ed20f38a6acd1c0807122284a9"
+      "sha256": "2353e8183967b477658e5caa03da2dca2ddb6a8a0fa97a5f9121aeb24c4e5eb5"
     },
     {
       "path": "REPORT.md",
-      "bytes": 147524,
-      "sha256": "28c2263d02481808f402f4f53dc3519eb7b40b310eb1567da3b9314403124599"
+      "bytes": 147977,
+      "sha256": "31387dbe33090cccbe1a9db709af6650f33e0094991f8bb9ec5fca25f335c547"
     },
     {
       "path": "SOURCE_INDEX.json",
-      "bytes": 123178,
-      "sha256": "5101d90df38c4ad15282eff707abe0eb4565f0ceca8e90c6112d6faa5d826fbd"
+      "bytes": 123709,
+      "sha256": "334258431bb0ae64e97dafd502421a24f8ec0d30a12e9cc3287611a21b80c501"
     },
     {
       "path": "SOURCE_INDEX.md",
-      "bytes": 106492,
-      "sha256": "d72c7e33b999e47f11423cf52ec0b1be09a6f640d945e98088c1658d23acd364"
+      "bytes": 107010,
+      "sha256": "b7b0ce15f8f044f25e9afaca0946a07271d5f0e36bcb1a70158b81c283bbab3f"
     },
     {
       "path": "TECHNICAL_REPORT.md",
@@ -402,6 +402,11 @@
       "sha256": "618aa8ec55468ff56a18854e5d04a25bd0a760ba00c23750f47212c92cea8f3d"
     },
     {
+      "path": "accepted/pressure_e2/SAM_PRESSURE_READER_CONTEXT_CORRECTION_RECEIVING.json",
+      "bytes": 6138,
+      "sha256": "59eff113483690e10263f7ecdf2496eee89af3d8a378a654900fda45fabe216c"
+    },
+    {
       "path": "accepted/pressure_e2/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
       "bytes": 6782,
       "sha256": "6b2d513cd63fe7d110724ec5f6e499c23f99208681e1fdf37c298c789ad33481"
@@ -638,8 +643,8 @@
     },
     {
       "path": "data/PRESSURE_E2_IMPORT.json",
-      "bytes": 14818,
-      "sha256": "ba1811db4976931a7a42bd2360174defa68ddfe3d7ec393d39ffa1472e39de03"
+      "bytes": 15844,
+      "sha256": "7170fe1f0b6499aa248786ba9ba567bf2ddb04a142455fb14d654606643720ab"
     },
     {
       "path": "data/PRESSURE_E2_REPORT_CHECKS.json",
@@ -655,6 +660,11 @@
       "path": "data/PRIMARY_TEMPERATURE_TABLE.json",
       "bytes": 552242,
       "sha256": "52f5f5c0515dd6dc50ac472e873e2e64f8457649bfb0270c53075d62373e9819"
+    },
+    {
+      "path": "data/READER_CONTEXT_RECEIVING_REPORT_CHECKS.json",
+      "bytes": 870,
+      "sha256": "aabafbc5ffd9c711127928b8e06b64b79296b57151876ba18bba9aab51405f16"
     },
     {
       "path": "data/SNAPSHOT_RECONCILIATION_REPORT_CHECKS.json",
@@ -695,6 +705,11 @@
       "path": "editorial/PRESSURE_E2_REVIEW.json",
       "bytes": 9047,
       "sha256": "adb22ef370b0242d0f668e5d6d05a9d39c6a6aa0c5c0789abf292c3bc9791e2c"
+    },
+    {
+      "path": "editorial/READER_CONTEXT_RECEIVING_REVIEW.json",
+      "bytes": 886,
+      "sha256": "fb24399bbc3494fcdc42850188c2dac3fa133b18aa7c47cd355484c2cbd1465a"
     },
     {
       "path": "editorial/SENTENCE_REVIEW.json",
@@ -2388,13 +2403,13 @@
     },
     {
       "path": "main.tex",
-      "bytes": 210616,
-      "sha256": "96b78cde7c12bd0dde4b929788b1dd1fe388317c56f39660de19a1dba1ff44b6"
+      "bytes": 211130,
+      "sha256": "1271ebc99470b86c81c747cf34b98845c4d30bf388f179aa818f574f810a940f"
     },
     {
       "path": "paper.pdf",
-      "bytes": 435019,
-      "sha256": "76fee5b043522df0967fb5b63c9914f02fec432cefc8cf36a69e6a2968980ed1"
+      "bytes": 435002,
+      "sha256": "64ca7b445ddac82221de9042010e1caa6cebe28a7ccaefe0b6b503d05336e98a"
     },
     {
       "path": "reproduce.sh",
@@ -2703,8 +2718,8 @@
     },
     {
       "path": "tools/present_pressure_context.py",
-      "bytes": 4958,
-      "sha256": "5bfb9cb4c5373e80536c5869e713ddc0f5bcac2052740c11a57de79bdbed0095"
+      "bytes": 5414,
+      "sha256": "7cad188832d9624c4f24764cabc1b6605d0466a2eb9474ad7b86d54f452303cb"
     },
     {
       "path": "tools/render_latex.py",

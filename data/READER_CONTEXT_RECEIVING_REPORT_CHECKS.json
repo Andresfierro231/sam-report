@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-18T10:47:47.381947+00:00",
+  "status": "PASS_READER_CONTEXT_RECEIVING_PROVENANCE_ONLY",
+  "new_receipt_sha256": "59eff113483690e10263f7ecdf2496eee89af3d8a378a654900fda45fabe216c",
+  "preferred_context_and_mapping_pins": "Match accepted63c and3c exact copies; unchanged",
+  "prior28_import_records": "Unchanged; one receipt appended",
+  "report_and_pressure_section": "Only two-sentence provenance clarification; values/table/equations unchanged",
+  "prior_accepted_scientific_inputs_and_failures": "Unchanged",
+  "coherence": "editorial/READER_CONTEXT_RECEIVING_REVIEW.json",
+  "new_data_calculation_replay_science_review_pipeline_runtime_visual_inspection": false,
+  "compile": {
+    "exit_code": 0,
+    "warnings": [],
+    "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+    "scope": "Compile only, no visual inspection"
+  }
+}

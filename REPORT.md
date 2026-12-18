@@ -798,6 +798,8 @@ Read the [full pressure-case and archived-snapshot context](PRESSURE_CASE_AND_SN
 
 The [MainSAM snapshot identity reconciliation](accepted/pressure_e2/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json) confirms all ten original source-context/result joins by unique case ID, including snapshot label, nested context, worker, source-proof and response references. Original result labels, frozen source records and scoped acceptance remain unchanged; array positions are locators. The additive reader-context correction above concerns the derived Salt2/Salt3 descriptions, whose original text remains preserved.
 
+The [subsequent MainSAM reader-context receiving](accepted/pressure_e2/SAM_PRESSURE_READER_CONTEXT_CORRECTION_RECEIVING.json) separately checks all ten corrected human-readable case headings and their source/input/result associations. It confirms that the earlier reconciliation was limited to JSON equality and did not resolve the original Markdown heading mismatch; the corrected reader context remains preferred before the unchanged pressure table.
+
 | Model or observation category | Actual definition and interpretation limit |
 |---|---|
 | Status and unknowns | Conditional computational steady reduced native SAM model with 32 fluid sections and 28 coupled cylindrical walls; pressure in Pa, axial velocity in m/s, fluid and layered-wall temperatures in K. No experimental assessment. |

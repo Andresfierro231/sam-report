@@ -1,0 +1,108 @@
+{
+  "utc": "2026-12-18T10:33:56.584955+00:00",
+  "owner": "MainSAM",
+  "status": "ACCEPTED_ADDITIVE_READER_CONTEXT_CORRECTION_ALL10_HEADINGS_IDENTITY_CHECKED",
+  "preferred_reader_context": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/CASE_CONTEXT_CORRECTED.md",
+    "sha256": "63c24f4350cdc12d0414f97a6cd1f119f53d161a8e5965753bba0701fba25b50",
+    "bytes": 173476
+  },
+  "author_mapping_disposition": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/MAPPING_DISPOSITION.json",
+    "sha256": "3c3ddf2d286755e34186de7b4781d0f428ac7a472d73583f0083ca1c82d9755b",
+    "bytes": 67250
+  },
+  "author_completion": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/COMPLETION.json",
+    "sha256": "3551708191f9caded8558660e2a37adb6fc1a5bb41bc8f0e6968d6dd2672cb13",
+    "bytes": 1930
+  },
+  "writer_correction_ACK": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/WRITER_PRESSURE_CONTEXT_CORRECTION_ACK.json",
+    "sha256": "6225be043150b95989dc6a77a091b21bf58b965c85f702baeeb047cf140cf457",
+    "bytes": 3443
+  },
+  "case_heading_checks": [
+    {
+      "case_id": "salt_1",
+      "snapshot_label": "7884",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt_3",
+      "snapshot_label": "7618",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt_2",
+      "snapshot_label": "7915",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt_4",
+      "snapshot_label": "10000",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt2_lo5q",
+      "snapshot_label": "10275",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt2_hi5q",
+      "snapshot_label": "9780",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt2_lo10q",
+      "snapshot_label": "14805",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt2_hi10q",
+      "snapshot_label": "13765",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt4_lo10q",
+      "snapshot_label": "15390",
+      "reader_heading_and_source_refs_match": true
+    },
+    {
+      "case_id": "salt4_hi10q",
+      "snapshot_label": "15650",
+      "reader_heading_and_source_refs_match": true
+    }
+  ],
+  "supersedes_reader_context_preference_only": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/CASE_CONTEXT.md",
+    "sha256": "6c687093b614e5e3cff709dfb890927b7ae0c8df3a7e5ee6ac031e711d4a2cf4",
+    "bytes": 162660
+  },
+  "earlier_root_JSON_reconciliation": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_SNAPSHOT_IDENTITY_RECONCILIATION.json",
+    "sha256": "6b2d513cd63fe7d110724ec5f6e499c23f99208681e1fdf37c298c789ad33481",
+    "bytes": 6782
+  },
+  "scope_correction": "Earlier Root6b2 correctly proved by-case-ID JSON context/result equality but did not check human Markdown heading summaries. It did not resolve the separate writer finding in CASE_CONTEXT.md, which paired Salt3/Salt2 with the other archival summaries/result pointers. This additive preferred reader context corrects those associations without changing frozen originals or numerical results.",
+  "unchanged_numerical_artifact": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/ACCEPTED_RESULT_BYTES.json",
+    "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+    "bytes": 930088
+  },
+  "original_interpretation_preserved": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/PAPER_INTERPRETATION.md",
+    "sha256": "ee63de0938a3ba001a0fb7921868cd54ed1972bed5b9ea3c1edbf936b4bddaa8",
+    "bytes": 7125
+  },
+  "numerical_acceptance_scope_unchanged": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_ACTUAL_ACCEPTANCE.json",
+    "sha256": "e55ba97a165093fe148c8bb2c068feb205840adb59be258a9b66a0cb457e0f0d",
+    "bytes": 5490
+  },
+  "pressure_math_replay": false,
+  "underlying_profile_CFD_payload_access": false,
+  "new_runtime": false,
+  "PAPER004": "OPEN",
+  "writer_action": "Publish preferred corrected context before the unchanged table and preserve/link original context as history. No changed numerical value or independent physical/irreversible-loss claim."
+}

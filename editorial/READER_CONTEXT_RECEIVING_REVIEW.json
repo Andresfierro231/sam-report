@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-18T10:47:22.823952+00:00",
+  "scope": "Two-sentence receiving/provenance addition plus matching portable-context/README/source routes only",
+  "central_purpose": "Distinguish human-context checking from prior JSON-only reconciliation and retain preferred corrected context",
+  "sentence_roles": [
+    "Identify later all-ten human case/source/input/result check",
+    "Limit prior JSON reconciliation and retain corrected reader preference before unchanged values"
+  ],
+  "coherence": "Receipt follows existing source-identity explanation before model/input table and pressure values. Both sentences develop the distinction; no new scientific method, values or acceptance. Original writer finding is preserved as a valid distinct Markdown defect.",
+  "parent_commit": "27c05b14d152d5531f04c28b15410540358b8e8f",
+  "new_science_or_numerical_review_pipeline": false
+}

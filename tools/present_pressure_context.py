@@ -46,6 +46,12 @@ result labels and scoped acceptance are unchanged. The additive corrected reader
 context concerns derived descriptions, not a correction to the frozen source JSON
 or accepted result.
 
+The subsequent [human reader-context receiving](accepted/pressure_e2/SAM_PRESSURE_READER_CONTEXT_CORRECTION_RECEIVING.json)
+checks all ten corrected headings and source/input/result associations. It confirms
+that the earlier JSON-only reconciliation did not resolve the separate original
+Markdown heading mismatch. This preferred corrected reader context is used before
+the unchanged value table; original Markdown and numerical artifacts stay preserved.
+
 Native source-list indexes and result-row indexes are locators, not case
 identities. The table below copies the author's explicit case-ID mapping;
 Salt3 is source index1/result row2 and Salt2 is source index2/result row1.
