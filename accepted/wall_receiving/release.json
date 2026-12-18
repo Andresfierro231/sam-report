@@ -1,0 +1,53 @@
+{
+  "owner": "MainSAM",
+  "mode": "MAINSAM_SAVED_DATA_WALL_RUNTIME",
+  "runtime_authorized": true,
+  "plan": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/RUNTIME_PLAN.json",
+    "sha256": "bfd3bcf4ed2e0cd380739a020d0fe3497891e30697072142669308d4897f2639"
+  },
+  "source_freeze": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/SOURCE_FREEZE.json",
+    "sha256": "4c72f487d412a40d523f21592063b37ea4d62219fe046c655fb34c214612ccf8"
+  },
+  "source_review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/REVIEW.json",
+    "sha256": "2a9a76b6782b4f698f485fd9abc4ab59f5d415701bfb210b855bfcce5e6d44ee",
+    "status": "ACCEPTED_SOURCE_AND_RUNTIME_PLAN",
+    "plan": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/RUNTIME_PLAN.json",
+      "sha256": "bfd3bcf4ed2e0cd380739a020d0fe3497891e30697072142669308d4897f2639"
+    }
+  },
+  "once_nonce": "paper005-primary-wall-v3-20261218-01",
+  "expected_output": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_outputs/paper005-primary-wall-v3-20261218-01",
+  "not_before_epoch": 1797580466.0228903,
+  "not_after_epoch": 1797581366.0228903,
+  "issued_utc": "2026-12-18T07:54:26.023502+00:00",
+  "max_invocations": 1,
+  "native_calls": 0,
+  "CFD_extraction_calls": 0,
+  "parameter_changes": false,
+  "scope": "One descriptive saved-wall temperature evaluation using exact original source operators and all-ten gates;20outer holds remain NULL. No new calibration target, pooled grade or physical validation.",
+  "case_model_input_context_before_claims": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+  "resource_admission": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/PREFLIGHT.json",
+    "sha256": "9e8d864434d16445179dcea63e8d18c73d08cbe9104a009690c47382bb51b642"
+  },
+  "resource_limits": {
+    "CPU": 255,
+    "CPUs": 1,
+    "memory_MiB": 512,
+    "timeout_seconds": 600,
+    "termination_grace_seconds": 15,
+    "lease_path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/resource_leases/cpu255.lock"
+  },
+  "review_qualifications_preserved": [
+    "This joint acceptance binds only the exact frozen source and exact metadata plan. Separate dated MainSAM release/context/resources/timeout remains mandatory before execution; this review supplies no release.",
+    "Independent19-control suite timed out at300s. The partial terminal artifacts and16 direct actual-helper controls support the limited delta findings; author-reported25+19 PASS is identified separately. No full independent19 PASS claim.",
+    "First-observed control/command metadata is not producer-time provenance. Future real consumption must enforce the existing exact committed hashes/roles, all-ten admission barrier, late checks, shared caps, single-use output and atomic failure/success.",
+    "Review did not access real profile/CFD endpoint/Exodus/field/command payload bodies and did not run real receiver/exporter/comparison/native/property routines. No actual outcome, full physical equivalence or whole PAPER005 completion is established."
+  ],
+  "canonical_budget_effect": "No native solve or optimization case/group launched, and no scientific counter/budget reset. Bounded reporting within existing durable allocation.",
+  "automatic_retry": false
+}

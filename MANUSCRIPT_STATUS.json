@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-18T06:41:02.045440+00:00",
+  "as_of_utc": "2026-12-18T08:34:06.600964+00:00",
   "status": "WORKING_PAPER_ACCEPTED_SCALAR_RESULTS_INTEGRATED",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
@@ -23,7 +23,7 @@
   "writer_exclusive_checkout": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/manuscripts/sam-report",
   "Overleaf": "Superseded active target; previous source/auth evidence retained",
   "shared_test_count": "One shared six-case execution through accepted dedup receipt; not three independent tests",
-  "thermal_readiness": "Received source-only catalog; actual endpoint/profile values not received",
+  "thermal_readiness": "One strict saved-wall receiving rejected before CFD endpoint stage; no accepted wall values; method/cause unestablished",
   "primary_scalar_results": {
     "status": "accepted and transcribed from immutable saved-data output",
     "cases": 10,
@@ -53,5 +53,19 @@
     "current_publication_reviewed_by_MainSAM": false,
     "CFD_pairing_admitted": false
   },
-  "optimizer_policy_scope": "A/B/C differ in optimization policy; same declared SAM model and coefficient definitions, not three thermal/friction forms; P6/localized comparison remains separate"
+  "optimizer_policy_scope": "A/B/C differ in optimization policy; same declared SAM model and coefficient definitions, not three thermal/friction forms; P6/localized comparison remains separate",
+  "wall_receiving": {
+    "status": "ONE_WALL_RECEIVING_ATTEMPT_REJECTED_PROFILE_INTERVAL_SUPPORT_NO_COMPARISON",
+    "actual_cause": null,
+    "applicable_revised_endpoint_policy": null,
+    "whole_model_hold": false,
+    "solver_divergence_or_physical_failure_inferred": false,
+    "retry_or_gate_change": false,
+    "index": "data/WALL_RECEIVING_IMPORT.json"
+  },
+  "pressure_source_boundary": {
+    "scope": "ten exact named primary inventory records lack reviewed port producer/operator/payload bridge; not global absence",
+    "complete_API_or_actual_comparison_accepted": false,
+    "canonical_CFD_bridge": "source work pending"
+  }
 }

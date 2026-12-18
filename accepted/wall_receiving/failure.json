@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_PRESERVED_NO_AUTOMATIC_RETRY",
+  "exit_code": 1,
+  "error_type": "ValueError",
+  "predicate": "Exact interval covered without extrapolation",
+  "exact_failure_location": {
+    "source": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/operators_source.py",
+    "line": 4,
+    "predicate_source": null,
+    "source_text_not_reopened": true
+  },
+  "last_consumed_path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/inputs/resolved/salt_1/DIMENSIONS_AND_RESISTANCE.json",
+  "elapsed_wall_s": 13.06933604599908
+}

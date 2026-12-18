@@ -1,0 +1,1861 @@
+{
+  "status": "EXACT_SAVED_COORDINATE_INTERVAL_TRACE_NO_OPERATOR_CHANGE",
+  "utc": "2026-12-18T08:00:16.644083+00:00",
+  "owner": "MainSAM",
+  "case_context_before_coordinates": {
+    "case_id": "salt_1",
+    "case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/CASE_RECORD.md",
+    "executed_input": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/input.i",
+      "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63"
+    },
+    "observation_commitment": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/OBSERVABLES.json",
+      "sha256": "ca378438f30392eeaca38abc2fde74c06c074216c8eb31041d3c86e2a6d2f8f0",
+      "bytes": 145589
+    },
+    "mapping": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/models/cfd_postprocess_source/nominal_wall_path_mapping_01/ten_case_temperature_mapping_03/MAPPING.json",
+      "sha256": "0ecc6aba977154e3c6e1f050d6636200fec49859a43125ab367c6525db7b9228"
+    }
+  },
+  "scope": "Whole committed observation JSON bytes read and hash-checked; only coordinate vectors accessed. No temperature/pressure values evaluated or disclosed, no CFD node payload, interpolation, fitted tolerance or receiver retry.",
+  "fragments_checked": 95,
+  "failed_fragment_count": 4,
+  "failed_fragments": [
+    {
+      "group_id": "pipe_02_fit_in",
+      "section": "pipe_02_fit_in",
+      "requested_interval_m": [
+        0.0,
+        0.0313484423809763
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.03134844238097626
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 4.163336342344337e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_quartz",
+      "section": "pipe_02_quartz",
+      "requested_interval_m": [
+        0.15452066874402368,
+        0.18512859673804738
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.18512859673804735
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 2.7755575615628914e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.28100649572307723,
+        0.35125811965384657
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 5.551115123125783e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.28100649572307723,
+        0.35125811965384657
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 5.551115123125783e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    }
+  ],
+  "all_fragment_checks": [
+    {
+      "group_id": "pipe_00",
+      "section": "pipe_00",
+      "requested_interval_m": [
+        0.24476004444399999,
+        0.305950055555
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.305950055555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_00",
+      "section": "pipe_00",
+      "requested_interval_m": [
+        0.0,
+        0.061190011111
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.305950055555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_00",
+      "section": "pipe_00",
+      "requested_interval_m": [
+        0.061190011111,
+        0.12238002222199998
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.305950055555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_00",
+      "section": "pipe_00",
+      "requested_interval_m": [
+        0.12238002222199998,
+        0.18357003333299998
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.305950055555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_00",
+      "section": "pipe_00",
+      "requested_interval_m": [
+        0.18357003333299998,
+        0.24476004444399999
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.305950055555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_00",
+      "section": "pipe_00",
+      "requested_interval_m": [
+        0.24476004444399999,
+        0.305950055555
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.305950055555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_fit_in",
+      "section": "pipe_02_fit_in",
+      "requested_interval_m": [
+        0.0,
+        0.0313484423809763
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.03134844238097626
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 4.163336342344337e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_fit_out",
+      "section": "pipe_02_fit_out",
+      "requested_interval_m": [
+        0.0,
+        0.03134844238097622
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.03134844238097622
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_quartz",
+      "section": "pipe_02_quartz",
+      "requested_interval_m": [
+        0.0,
+        0.03060792799402374
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.18512859673804735
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_quartz",
+      "section": "pipe_02_quartz",
+      "requested_interval_m": [
+        0.03060792799402374,
+        0.0925642983690237
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.18512859673804735
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_quartz",
+      "section": "pipe_02_quartz",
+      "requested_interval_m": [
+        0.0925642983690237,
+        0.15452066874402368
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.18512859673804735
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_02_quartz",
+      "section": "pipe_02_quartz",
+      "requested_interval_m": [
+        0.15452066874402368,
+        0.18512859673804738
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.18512859673804735
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 2.7755575615628914e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_04",
+      "section": "pipe_04",
+      "requested_interval_m": [
+        0.0,
+        0.07143743038000006
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.35718715190000005
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_04",
+      "section": "pipe_04",
+      "requested_interval_m": [
+        0.07143743038000006,
+        0.14287486076
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.35718715190000005
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_04",
+      "section": "pipe_04",
+      "requested_interval_m": [
+        0.14287486076,
+        0.21431229114000006
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.35718715190000005
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_04",
+      "section": "pipe_04",
+      "requested_interval_m": [
+        0.21431229114000006,
+        0.28574972152
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.35718715190000005
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_04",
+      "section": "pipe_04",
+      "requested_interval_m": [
+        0.28574972152,
+        0.35718715190000005
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.35718715190000005
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_04",
+      "section": "pipe_04",
+      "requested_interval_m": [
+        0.0,
+        0.07143743038000006
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.35718715190000005
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_05",
+      "section": "pipe_05",
+      "requested_interval_m": [
+        0.0,
+        0.025629163845226552
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025629163845226555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_05",
+      "section": "pipe_05",
+      "requested_interval_m": [
+        0.0,
+        0.025629163845226552
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025629163845226555
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_06",
+      "requested_interval_m": [
+        0.07479071583952547,
+        0.10872247421499999
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.10872247421499999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_06",
+      "requested_interval_m": [
+        0.0,
+        0.07479071583952547
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.10872247421499999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_06",
+      "requested_interval_m": [
+        0.07479071583952547,
+        0.10872247421499999
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.10872247421499999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_07",
+      "requested_interval_m": [
+        0.0,
+        0.010587384522061514
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587384522061514
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_07",
+      "requested_interval_m": [
+        0.0,
+        0.010587384522061514
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587384522061514
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_07",
+      "requested_interval_m": [
+        0.0,
+        0.010587384522061514
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587384522061514
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_08",
+      "requested_interval_m": [
+        0.0,
+        0.030271572941989434
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11424387260063111
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_08",
+      "requested_interval_m": [
+        0.030271572941989434,
+        0.10506228878151488
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11424387260063111
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_08",
+      "requested_interval_m": [
+        0.10506228878151488,
+        0.11424387260063108
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11424387260063111
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_06__pipe_07__pipe_08__pipe_09",
+      "section": "pipe_09",
+      "requested_interval_m": [
+        0.0,
+        0.0011289082701954297
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.08337721914085804
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_12",
+      "requested_interval_m": [
+        0.08510120791596942,
+        0.11537278085729175
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11537278085729175
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_12",
+      "requested_interval_m": [
+        0.0,
+        0.0011289082664983582
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11537278085729175
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_12",
+      "requested_interval_m": [
+        0.0011289082664983582,
+        0.01031049207644385
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11537278085729175
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_12",
+      "requested_interval_m": [
+        0.01031049207644385,
+        0.08510120791596942
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11537278085729175
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_12",
+      "requested_interval_m": [
+        0.08510120791596942,
+        0.11537278085729175
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.11537278085729175
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_13",
+      "requested_interval_m": [
+        0.0,
+        0.010587384537728672
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587384537728731
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_13",
+      "requested_interval_m": [
+        0.0,
+        0.010587384537728672
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587384537728731
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_13",
+      "requested_interval_m": [
+        0.0,
+        0.010587384537728672
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587384537728731
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_14",
+      "requested_interval_m": [
+        0.0,
+        0.03393175836047435
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.10872247419999992
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_12__pipe_13__pipe_14",
+      "section": "pipe_14",
+      "requested_interval_m": [
+        0.03393175836047435,
+        0.10872247419999992
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.10872247419999992
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_15",
+      "section": "pipe_15",
+      "requested_interval_m": [
+        0.0,
+        0.025629939041367886
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025629939041367886
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_15",
+      "section": "pipe_15",
+      "requested_interval_m": [
+        0.0,
+        0.025629939041367886
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025629939041367886
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_15",
+      "section": "pipe_15",
+      "requested_interval_m": [
+        0.0,
+        0.025629939041367886
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025629939041367886
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_16",
+      "requested_interval_m": [
+        0.0,
+        0.0702516239307691
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307707
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_16",
+      "requested_interval_m": [
+        0.0702516239307691,
+        0.14050324786153842
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307707
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_16",
+      "requested_interval_m": [
+        0.14050324786153842,
+        0.21075487179230767
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307707
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_16",
+      "requested_interval_m": [
+        0.21075487179230767,
+        0.281006495723077
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307707
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.28100649572307723,
+        0.35125811965384657
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 5.551115123125783e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.0,
+        0.07025162393076934
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.07025162393076934,
+        0.14050324786153867
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.14050324786153867,
+        0.21075487179230795
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.21075487179230795,
+        0.28100649572307723
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.28100649572307723,
+        0.35125811965384657
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 5.551115123125783e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.0,
+        0.07025162393076934
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_18",
+      "requested_interval_m": [
+        0.0,
+        0.07025162393076931
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307723
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_18",
+      "requested_interval_m": [
+        0.07025162393076931,
+        0.14050324786153862
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307723
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_18",
+      "requested_interval_m": [
+        0.14050324786153862,
+        0.21075487179230792
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307723
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_18",
+      "requested_interval_m": [
+        0.21075487179230792,
+        0.28100649572307723
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.28100649572307723
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_19",
+      "section": "pipe_19",
+      "requested_interval_m": [
+        0.0,
+        0.025641960664990714
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025641960664990714
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_19",
+      "section": "pipe_19",
+      "requested_interval_m": [
+        0.0,
+        0.025641960664990714
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025641960664990714
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_19",
+      "section": "pipe_19",
+      "requested_interval_m": [
+        0.0,
+        0.025641960664990714
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.025641960664990714
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_20",
+      "section": "pipe_20",
+      "requested_interval_m": [
+        0.0,
+        0.030329481500000033
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.03148055960000007
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_20",
+      "section": "pipe_20",
+      "requested_interval_m": [
+        0.030329481500000033,
+        0.03148055960000007
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.03148055960000007
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_21",
+      "requested_interval_m": [
+        0.0,
+        0.043307323238865214
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.07722336229999993
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_21",
+      "requested_interval_m": [
+        0.043307323238865214,
+        0.07722336229999993
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.07722336229999993
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_22",
+      "requested_interval_m": [
+        0.0,
+        0.010587477686769977
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587477686769977
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_22",
+      "requested_interval_m": [
+        0.0,
+        0.010587477686769977
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587477686769977
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_22",
+      "requested_interval_m": [
+        0.0,
+        0.010587477686769977
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587477686769977
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_23",
+      "requested_interval_m": [
+        0.0,
+        0.030284366090960663
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.22000000001180642
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_23",
+      "requested_interval_m": [
+        0.030284366090960663,
+        0.10507224892982596
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.22000000001180642
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_23",
+      "requested_interval_m": [
+        0.10507224892982596,
+        0.17986013176869123
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.22000000001180642
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_23",
+      "requested_interval_m": [
+        0.17986013176869123,
+        0.21887179491236833
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.22000000001180642
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_23",
+      "requested_interval_m": [
+        0.21887179491236833,
+        0.22000000001180633
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.22000000001180642
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_21__pipe_22__pipe_23",
+      "section": "pipe_23",
+      "requested_interval_m": [
+        0.0,
+        0.030284366090960663
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.22000000001180642
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_24",
+      "requested_interval_m": [
+        0.21887179490574357,
+        0.21999999998449166
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.2199999999844917
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_24",
+      "requested_interval_m": [
+        0.0,
+        0.03464801459575022
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.2199999999844917
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_24",
+      "requested_interval_m": [
+        0.03464801459575022,
+        0.10943589743461565
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.2199999999844917
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_24",
+      "requested_interval_m": [
+        0.10943589743461565,
+        0.18422378027348102
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.2199999999844917
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_24",
+      "requested_interval_m": [
+        0.18422378027348102,
+        0.21887179490574357
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.2199999999844917
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_24",
+      "requested_interval_m": [
+        0.21887179490574357,
+        0.21999999998449166
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.2199999999844917
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_25",
+      "requested_interval_m": [
+        0.0,
+        0.03901166312785458
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.21887179491950273
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_25",
+      "requested_interval_m": [
+        0.03901166312785458,
+        0.11379954596671991
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.21887179491950273
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_25",
+      "requested_interval_m": [
+        0.11379954596671991,
+        0.18858742880558527
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.21887179491950273
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_25",
+      "requested_interval_m": [
+        0.18858742880558527,
+        0.2188717949195027
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.21887179491950273
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_26",
+      "requested_interval_m": [
+        0.0,
+        0.010587477673813322
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587477673813326
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_26",
+      "requested_interval_m": [
+        0.0,
+        0.010587477673813322
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587477673813326
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_26",
+      "requested_interval_m": [
+        0.0,
+        0.010587477673813322
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.010587477673813326
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_27",
+      "requested_interval_m": [
+        0.0,
+        0.03391603905113454
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.0783744404099999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_27",
+      "requested_interval_m": [
+        0.03391603905113454,
+        0.07722336230999989
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.0783744404099999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_27",
+      "requested_interval_m": [
+        0.07722336230999989,
+        0.07837444040999988
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.0783744404099999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_24__pipe_25__pipe_26__pipe_27",
+      "section": "pipe_27",
+      "requested_interval_m": [
+        0.0,
+        0.03391603905113454
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.0783744404099999
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_28",
+      "section": "pipe_28",
+      "requested_interval_m": [
+        0.0,
+        0.030329481479999996
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.030329481479999996
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_29",
+      "section": "pipe_29",
+      "requested_interval_m": [
+        0.0,
+        0.025641960698702317
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.02564196069870232
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_29",
+      "section": "pipe_29",
+      "requested_interval_m": [
+        0.0,
+        0.025641960698702317
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.02564196069870232
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    },
+    {
+      "group_id": "pipe_29",
+      "section": "pipe_29",
+      "requested_interval_m": [
+        0.0,
+        0.025641960698702317
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.02564196069870232
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": true,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 0.0,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null
+    }
+  ],
+  "consumed_first_late": {
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_TERMINAL_OBSERVATION_CUSTODY.json": {
+      "sha256": "f33e41f1d2b07830bdfb159c119fc4240b71f92052bcd8249c586b1cff114b60",
+      "identity": [
+        50,
+        11532689149810232530,
+        94384,
+        1797571361000000000
+      ],
+      "commitment": "FIRST_OBSERVED_METADATA",
+      "identity_role": "FIRST_OBSERVED_METADATA"
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/OBSERVABLES.json": {
+      "sha256": "ca378438f30392eeaca38abc2fde74c06c074216c8eb31041d3c86e2a6d2f8f0",
+      "identity": [
+        50,
+        5601985203003330506,
+        145589,
+        1796840551000000000
+      ],
+      "commitment": "PRODUCER_COMMITTED",
+      "identity_role": "PRODUCER_COMMITTED"
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/models/cfd_postprocess_source/nominal_wall_path_mapping_01/ten_case_temperature_mapping_03/MAPPING.json": {
+      "sha256": "0ecc6aba977154e3c6e1f050d6636200fec49859a43125ab367c6525db7b9228",
+      "identity": [
+        50,
+        17881295038173561787,
+        1916777,
+        1796886359000000000
+      ],
+      "commitment": "FIRST_OBSERVED_METADATA",
+      "identity_role": "FIRST_OBSERVED_METADATA"
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/MODEL_TRANSLATION.json": {
+      "sha256": "1b05032be49ad48e55b20114267d8c3a1ea89429008c6c6089fb96eaab003b8b",
+      "identity": [
+        50,
+        7734390158380433608,
+        229564,
+        1796840229000000000
+      ],
+      "commitment": "FIRST_OBSERVED_METADATA",
+      "identity_role": "FIRST_OBSERVED_METADATA"
+    }
+  },
+  "charged_read_bytes": 4772636,
+  "interpretation": "Literal existing predicate only. Size or origin of discrepancies does not authorize snapping, extrapolation or tolerance changes; source method review required.",
+  "new_native_calls": 0,
+  "receiver_reinvoked": false
+}

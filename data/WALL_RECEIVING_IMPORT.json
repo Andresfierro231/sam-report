@@ -1,0 +1,83 @@
+{
+  "scope": "Named existing metadata evidence only; no fields or source-profile payloads reopened, no calculation/retry",
+  "imports": [
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/inbox/mainSAM_wall_actual_writer_handoff_01.json",
+      "copy": "accepted/wall_receiving/handoff.json",
+      "bytes": 3772,
+      "sha256": "e148a0d7f14a03e062c5a23cd49a701852b158a661de9c581fb168808d99d16b"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/ACTUAL_RECEIVING.json",
+      "copy": "accepted/wall_receiving/actual.json",
+      "bytes": 5098,
+      "sha256": "fbc94d4041431c2697a20cad0077e7938161486c57cc28d5654bd40e5937601e"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/wall_execution_02/INDEPENDENT_RECEIVING.json",
+      "copy": "accepted/wall_receiving/independent_actual.json",
+      "bytes": 9423,
+      "sha256": "5d7290bd0897d9464c3786bbc98ddeefdffbd6cdf52d2df8f810e45aa5131bb6"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/wall_endpoint_method_01/METHOD_DISPOSITION.json",
+      "copy": "accepted/wall_receiving/endpoint_method.json",
+      "bytes": 16150,
+      "sha256": "224886c071d36f18eab4c6565d6f557c70ec7e5d4f03a8c941a320c819c843d2"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/COORDINATE_TRACE.json",
+      "copy": "accepted/wall_receiving/coordinate_trace.json",
+      "bytes": 52549,
+      "sha256": "e938e9d2990301d2d793af5e987fc23af617bcf0a414a1a5de61e9da12abe110"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_adapter_v1/REVIEW.json",
+      "copy": "accepted/wall_receiving/pressure_review.json",
+      "bytes": 22389,
+      "sha256": "b4c73e2b2f1d805144a5794945f93882c61231ee149f21bc82791855c6a30c55"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/SOURCE_FREEZE.json",
+      "copy": "accepted/wall_receiving/source_freeze.json",
+      "bytes": 1303,
+      "sha256": "4c72f487d412a40d523f21592063b37ea4d62219fe046c655fb34c214612ccf8"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/RUNTIME_PLAN.json",
+      "copy": "accepted/wall_receiving/plan.json",
+      "bytes": 246829,
+      "sha256": "bfd3bcf4ed2e0cd380739a020d0fe3497891e30697072142669308d4897f2639"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/REVIEW.json",
+      "copy": "accepted/wall_receiving/review.json",
+      "bytes": 12552,
+      "sha256": "2a9a76b6782b4f698f485fd9abc4ab59f5d415701bfb210b855bfcce5e6d44ee"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_authorizations/RELEASE.json",
+      "copy": "accepted/wall_receiving/release.json",
+      "bytes": 4704,
+      "sha256": "b22492a2ff7963179113af76164c4670b29ef3c4fa0af84befd7421dbff4fa08"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/DISPATCH.json",
+      "copy": "accepted/wall_receiving/dispatch.json",
+      "bytes": 4940,
+      "sha256": "dfd75096dfdf9ec58b2f35a3ac165a5be5c7c749a2076f15ab5ce72257afc5ad"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/TERMINAL.json",
+      "copy": "accepted/wall_receiving/terminal.json",
+      "bytes": 1868,
+      "sha256": "163118e780fb92f0ed1d1e448d6d20216c535360b7bc4bcb351c9fca62bc1506"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_outputs/paper005-primary-wall-v3-20261218-01.failed/FAILURE.json",
+      "copy": "accepted/wall_receiving/failure.json",
+      "bytes": 831,
+      "sha256": "8ed9628a9f5b094b82d778c7c015a6fd31cc7680e0492378680dc27d04d21afb"
+    }
+  ]
+}

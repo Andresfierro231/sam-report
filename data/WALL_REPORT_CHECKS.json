@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-18T08:35:00.122165+00:00",
+  "status": "PASS_SCOPED_EXISTING_EVIDENCE_INTEGRATION",
+  "new_metadata_copies": 13,
+  "copy_hash_checks": "PASS",
+  "new_section_local_links": 19,
+  "local_link_checks": "PASS",
+  "outside_added_section": "Only three reviewed wall/pressure/task status rows changed",
+  "existing_scalar_native_inputs_and_figure_artifacts": "No tracked changes",
+  "scientific_calculation_or_field_read_or_rerun": false,
+  "visual_inspection": false,
+  "coherence_review": "editorial/WALL_RECEIVING_REVIEW.json",
+  "prior_broad_checks": "PAPER_CHECKS.json retained from prior issued verification; not rerun",
+  "original_coherence_review": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/WRITER_WALL_COHERENCE_REVIEW.json",
+  "compile": {
+    "exit_code": 0,
+    "warnings": [],
+    "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+    "scope": "compile only; no visual inspection"
+  }
+}

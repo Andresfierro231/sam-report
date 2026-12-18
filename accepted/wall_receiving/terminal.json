@@ -1,0 +1,22 @@
+{
+  "status": "OUTER_TERMINAL",
+  "utc": "2026-12-18T07:56:29.010538+00:00",
+  "dispatch": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/DISPATCH.json",
+    "sha256": "dfd75096dfdf9ec58b2f35a3ac165a5be5c7c749a2076f15ab5ce72257afc5ad"
+  },
+  "release": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_authorizations/RELEASE.json",
+    "sha256": "b22492a2ff7963179113af76164c4670b29ef3c4fa0af84befd7421dbff4fa08"
+  },
+  "exit_code": 2,
+  "elapsed_wall_seconds": 13.871474971005227,
+  "guard_actions": [],
+  "owned_child_reaped": true,
+  "automatic_retry": false,
+  "expected_output": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_outputs/paper005-primary-wall-v3-20261218-01",
+  "stdout": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/worker.stdout",
+  "stderr": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/worker.stderr",
+  "source_result_accepted": false,
+  "new_native_calls": 0
+}

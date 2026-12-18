@@ -1,0 +1,119 @@
+{
+  "utc": "2026-12-18T08:35:00.122165+00:00",
+  "reviewer": "writer",
+  "scope": "Changed paragraphs/table/status rows only; sentence-by-sentence coherence review, not independent scientific or numerical review",
+  "parent_revision": "801f2ceb42c8ab705cd8da6c5839ad4e9224946c",
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "opening": "The attempted assessment asks whether saved SAM wall profiles have sufficient spatial support for a matched CFD endpoint compariso",
+      "why_here": "Set the spatial-support question",
+      "sentence_roles": [
+        "Set the spatial-support question",
+        "Identify existing steady conditional cases and assessment type",
+        "Give comprehensive model/BC and observation routes before outcomes",
+        "Separate the primary scalar source lanes"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 2,
+      "opening": "The [actual receiving record](accepted/wall_receiving/actual.json) and [independent receiving review](accepted/wall_receiving/inde",
+      "why_here": "Identify preserved attempt and strict predicate",
+      "sentence_roles": [
+        "Identify preserved attempt and strict predicate",
+        "Explain code ordering and unentered comparison stage",
+        "Limit stage inference to reviewed control flow",
+        "State no accepted wall values"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 3,
+      "opening": "The [outer terminal record](accepted/wall_receiving/terminal.json) reports exit code 2, reaping of the owned child, no guard actio",
+      "why_here": "Report outer terminal custody",
+      "sentence_roles": [
+        "Report outer terminal custody",
+        "Distinguish preserved inner failure status",
+        "State no native calls",
+        "Separate receiving rejection from model failure"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 4,
+      "opening": "The [endpoint-method disposition](accepted/wall_receiving/endpoint_method.json) considers only Salt1 and the supplied [coordinate ",
+      "why_here": "Limit method review to Salt1 and supplied trace",
+      "sentence_roles": [
+        "Limit method review to Salt1 and supplied trace",
+        "State declared/mapped versus saved-coordinate relation without displacement",
+        "Identify missing endpoint evidence",
+        "Leave roundoff/gap/frame/node explanations unresolved"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 5,
+      "opening": "The actual cause and an applicable revised endpoint policy therefore remain NULL. The original mesh-admission allowance is not a d",
+      "why_here": "State cause and policy NULL",
+      "sentence_roles": [
+        "State cause and policy NULL",
+        "Explain why mesh admission is not an error bound",
+        "Retain strict gate without changing coordinates/support",
+        "Retain MainSAM authority and no retry"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 6,
+      "opening": "For the same ten case definitions, the [pressure source review](accepted/wall_receiving/pressure_review.json) accepts a specific s",
+      "why_here": "Identify named ten-record pressure gap",
+      "sentence_roles": [
+        "Identify named ten-record pressure gap",
+        "Limit absence finding to those fields",
+        "Explain Salt3 contract limits"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 7,
+      "opening": "Reusing an earlier combined-port output requires a reviewed bridge binding its current case, time/support, payload hash, producer ",
+      "why_here": "Specify reuse bridge",
+      "sentence_roles": [
+        "Specify reuse bridge",
+        "Define pressure and required port custody",
+        "Exclude name/coefficient/alias shortcuts",
+        "Explain common datum cancellation",
+        "Distinguish pressure definitions and mechanical terms"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    },
+    {
+      "paragraph": 8,
+      "opening": "No complete pressure API, actual matched pressure comparison, pressure score or runtime release was accepted by that source review",
+      "why_here": "Limit accepted pressure-review output",
+      "sentence_roles": [
+        "Limit accepted pressure-review output",
+        "Keep canonical source work pending",
+        "Preserve scalar/native scope",
+        "Avoid whole-model invalidation and physical-validation promotion"
+      ],
+      "connection_review": "All sentences develop the stated paragraph purpose and use preceding case/source context; reviewed individually."
+    }
+  ],
+  "table_review": "Seven rows supply question/model/BC/solver/time/source/observation context before outcome; complete common/case tables and exact Salt1 input linked first. Original source headers unchanged.",
+  "nine_questions": {
+    "ordering": "Case context precedes attempt, then method limit, then separate pressure gap",
+    "plain_actions": "Receive/reject/reuse defined directly",
+    "terminology": "Pressure and process levels distinguished",
+    "headings": "Name specific evidence",
+    "repetition": "Short evidence/task rows route to detailed section; no repeated numerical table",
+    "unresolved_choices": "Actual cause/revised policy remain NULL; no invented tolerance",
+    "meaning": "No receiving failure promoted to solver/physical failure",
+    "internal_detail": "Detailed hashes/process lineage retained in linked metadata",
+    "attribution": "MainSAM authority retained, no new collaborator claim"
+  },
+  "comments_addressed": "Finite MainSAM handoff integrated; no calculations, field reads, plot, retry or gate changes",
+  "remaining_questions": "Endpoint identity/representation evidence and exact pressure source bridge remain owner source work; not writing defects",
+  "author_approval_claimed": false
+}

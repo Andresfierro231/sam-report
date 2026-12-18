@@ -1,0 +1,54 @@
+{
+  "utc": "2026-12-18T07:58:34.252899+00:00",
+  "owner": "MainSAM",
+  "status": "ONE_WALL_RECEIVING_ATTEMPT_REJECTED_PROFILE_INTERVAL_SUPPORT_NO_COMPARISON",
+  "case_model_input_context_before_interpretation": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+  "actual_primary_case_inputs": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md",
+  "source_freeze": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/SOURCE_FREEZE.json",
+    "sha256": "4c72f487d412a40d523f21592063b37ea4d62219fe046c655fb34c214612ccf8"
+  },
+  "plan": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/RUNTIME_PLAN.json",
+    "sha256": "bfd3bcf4ed2e0cd380739a020d0fe3497891e30697072142669308d4897f2639"
+  },
+  "review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/REVIEW.json",
+    "sha256": "2a9a76b6782b4f698f485fd9abc4ab59f5d415701bfb210b855bfcce5e6d44ee"
+  },
+  "release": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_authorizations/RELEASE.json",
+    "sha256": "b22492a2ff7963179113af76164c4670b29ef3c4fa0af84befd7421dbff4fa08"
+  },
+  "dispatch": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/DISPATCH.json",
+    "sha256": "dfd75096dfdf9ec58b2f35a3ac165a5be5c7c749a2076f15ab5ce72257afc5ad"
+  },
+  "terminal": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/TERMINAL.json",
+    "sha256": "163118e780fb92f0ed1d1e448d6d20216c535360b7bc4bcb351c9fca62bc1506"
+  },
+  "failure": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_outputs/paper005-primary-wall-v3-20261218-01.failed/FAILURE.json",
+    "sha256": "8ed9628a9f5b094b82d778c7c015a6fd31cc7680e0492378680dc27d04d21afb"
+  },
+  "process_exit_code": 2,
+  "elapsed_wall_seconds": 13.871474971005227,
+  "owned_child_reaped": true,
+  "timeout_or_guard_action": [],
+  "predicate": "Exact interval covered without extrapolation",
+  "last_consumed_path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/inputs/resolved/salt_1/DIMENSIONS_AND_RESISTANCE.json",
+  "exact_failure_location": {
+    "source": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/operators_source.py",
+    "line": 4,
+    "predicate_source": null,
+    "source_text_not_reopened": true
+  },
+  "success_output_published": false,
+  "wall_values_accepted": false,
+  "CFD_endpoint_stage": "Not reached under reviewed receiver ordering: this unique interval-support predicate precedes all-ten barrier and CFD endpoint reads. This is code-flow interpretation, not a new IO trace.",
+  "scientific_meaning": "Receiving support rejection, not a new SAM solve, numerical divergence, physical model failure or evidence that temperature predictions are wrong. Failing case/fragment and cause need a bounded coordinate trace; no tolerance change inferred.",
+  "native_calls": 0,
+  "automatic_retry": false,
+  "next_action": "MainSAM selects one bounded already-committed SAM coordinate/mapping-only diagnostic for the last case context, before any method change or new receiver invocation. Coordinator may independently join compact terminal/source/plan/failure metadata only; no duplicated payload replay."
+}

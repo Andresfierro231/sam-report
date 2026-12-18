@@ -1,0 +1,25 @@
+{
+  "schema": "trident.primary.wall.source.freeze.v4",
+  "status": "FINAL_CONTROL_IO_TYPED_REFERENCE_SUCCESSOR_REVIEW_PENDING",
+  "utc": "2026-12-18T07:39:27.396806+00:00",
+  "owner": "/root/paper_ops/thermal_profiles",
+  "source_closure_sha256": "9858cc41d163addcdaf6d81e5e72acbf84714cfdeb4362e80302898f44bd42f2",
+  "parent_freeze": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v3/SOURCE_FREEZE.json",
+    "sha256": "a18cbeb415a5cc614be1bdc67860565d65019a0459d6ad8cbe791e7dffec66bc"
+  },
+  "formal_parent_review": "NEEDS_REVISION; preserved unchanged",
+  "scope": "DELTA.json",
+  "API": "API.json",
+  "plan_contract": "PLAN_CONTRACT.json",
+  "synthetic_controls": {
+    "baseline": 25,
+    "focused_control_IO": 19,
+    "no_acceptance_support_cleanup_or_command_stubs": true
+  },
+  "actual_profiles_CFD_payloads_fields_or_logs_read": 0,
+  "actual_receiver_exporter_native_or_comparison_calls": 0,
+  "new_science_or_parameters": false,
+  "runtime_release": false,
+  "next": "Independent exact-delta plus exact v2 metadata-plan review, then separate MainSAM dated context/resource/timeout release"
+}

@@ -1,0 +1,145 @@
+{
+  "status": "NAMED_METADATA_JOIN_CONFIRMED_RECEIVING_SUPPORT_REJECTION",
+  "utc": "2026-12-18T08:01:02.783128+00:00",
+  "owner": "/root/paper_ops/contract_sources",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "receiving_record": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/ACTUAL_RECEIVING.json",
+    "sha256": "fbc94d4041431c2697a20cad0077e7938161486c57cc28d5654bd40e5937601e"
+  },
+  "case_input_context_read_first": {
+    "case_model_input_context_before_interpretation": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+      "sha256": "ea5df5432c4d15823a11dbe19852b2bdbe2577d16362b0137bb010d3b7f86161",
+      "identity_role": "REVIEW_FIRST_OBSERVED_EXPLANATORY_METADATA_NOT_PRODUCER_COMMIT",
+      "linked_inputs_not_followed": true
+    },
+    "actual_primary_case_inputs": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md",
+      "sha256": "ac06ae78ba4c93018bbdc3edbfbde697af2c2985e59d4c70a1732f977256cdcd",
+      "identity_role": "REVIEW_FIRST_OBSERVED_EXPLANATORY_METADATA_NOT_PRODUCER_COMMIT",
+      "linked_inputs_not_followed": true
+    }
+  },
+  "context": "Computational steady native SAM reduced model with supplied cooler duty, original native/reduced gates and separately qualified wall support; four training and six previously exposed retrospective cases. Explanatory preparation headers are historical; issued execution records control outcomes. No claim of experimental or full physical validation.",
+  "named_metadata_pins": {
+    "source_freeze": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/SOURCE_FREEZE.json",
+      "sha256": "4c72f487d412a40d523f21592063b37ea4d62219fe046c655fb34c214612ccf8"
+    },
+    "plan": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/RUNTIME_PLAN.json",
+      "sha256": "bfd3bcf4ed2e0cd380739a020d0fe3497891e30697072142669308d4897f2639"
+    },
+    "review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/REVIEW.json",
+      "sha256": "2a9a76b6782b4f698f485fd9abc4ab59f5d415701bfb210b855bfcce5e6d44ee"
+    },
+    "release": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_authorizations/RELEASE.json",
+      "sha256": "b22492a2ff7963179113af76164c4670b29ef3c4fa0af84befd7421dbff4fa08"
+    },
+    "dispatch": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/DISPATCH.json",
+      "sha256": "dfd75096dfdf9ec58b2f35a3ac165a5be5c7c749a2076f15ab5ce72257afc5ad"
+    },
+    "terminal": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/TERMINAL.json",
+      "sha256": "163118e780fb92f0ed1d1e448d6d20216c535360b7bc4bcb351c9fca62bc1506"
+    },
+    "failure": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_outputs/paper005-primary-wall-v3-20261218-01.failed/FAILURE.json",
+      "sha256": "8ed9628a9f5b094b82d778c7c015a6fd31cc7680e0492378680dc27d04d21afb"
+    }
+  },
+  "cross_record_checks": {
+    "source_freeze_exact_hash": true,
+    "plan_exact_hash": true,
+    "review_exact_hash": true,
+    "release_exact_hash": true,
+    "dispatch_exact_hash": true,
+    "terminal_exact_hash": true,
+    "failure_exact_hash": true,
+    "plan_review_release_dispatch_source_equal": true,
+    "review_release_dispatch_plan_equal": true,
+    "release_dispatch_review_equal": true,
+    "source_closure_identity_equal": true,
+    "terminal_dispatch_and_release_equal": true,
+    "dispatch_terminal_pointer_equal": true,
+    "output_and_once_equal": true,
+    "authority_mode_owner_and_status": true,
+    "single_invocation_scope": true,
+    "resource_admission_reference_equal": true,
+    "resource_limits_declared": true,
+    "terminal_is_final": true,
+    "failure_identity_and_predicate_equal": true,
+    "no_result_accepted": true,
+    "argv_release_and_plan_pins": true,
+    "argv_timeout_resource_binding": true,
+    "terminal_utc_within_release_window": true
+  },
+  "mismatches": [],
+  "observed_finality": {
+    "evidence": "Pinned terminal record; no new process observer or runtime invocation",
+    "status": "OUTER_TERMINAL",
+    "utc": "2026-12-18T07:56:29.010538+00:00",
+    "outer_exit_code": 2,
+    "inner_failure_exit_code": 1,
+    "exit_code_levels": "Outer process terminal and preserved inner receiving failure report distinct exit-code levels. This is not a mismatch.",
+    "owned_child_reaped": true,
+    "elapsed_wall_seconds": 13.871474971005227,
+    "guard_actions": [],
+    "automatic_retry": false
+  },
+  "rejection": {
+    "error_type": "ValueError",
+    "exact_predicate": "Exact interval covered without extrapolation",
+    "reported_failure_location": {
+      "source": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/operators_source.py",
+      "line": 4,
+      "predicate_source": null,
+      "source_text_not_reopened": true
+    },
+    "location_source_not_reopened": true,
+    "classification": "RECEIVER_INTERVAL_SUPPORT_REJECTION",
+    "numerical_divergence_established": false,
+    "wall_values_accepted": false,
+    "success_output_published": false,
+    "failing_case": null,
+    "failing_fragment": null,
+    "cause": null,
+    "NULL_reason": "Named compact records do not identify the failing coordinate/mapping fragment or establish its cause. No inference made from last_consumed_path. MainSAM owns separate bounded coordinate/mapping trace.",
+    "CFD_endpoint_access": "ACTUAL_RECEIVING reports not reached by reviewed ordering; this join adds no payload IO trace or fresh code-flow audit."
+  },
+  "authorized_scope": {
+    "owner": "MainSAM",
+    "mode": "MAINSAM_SAVED_DATA_WALL_RUNTIME",
+    "scope": "One descriptive saved-wall temperature evaluation using exact original source operators and all-ten gates;20outer holds remain NULL. No new calibration target, pooled grade or physical validation.",
+    "max_invocations": 1,
+    "native_calls": 0,
+    "resource_limits": {
+      "CPU": 255,
+      "CPUs": 1,
+      "memory_MiB": 512,
+      "timeout_seconds": 600,
+      "termination_grace_seconds": 15,
+      "lease_path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/resource_leases/cpu255.lock"
+    },
+    "release_window": {
+      "not_before_epoch": 1797580466.0228903,
+      "not_after_epoch": 1797581366.0228903
+    },
+    "preflight": "Resource admission reference agrees in release/dispatch; referenced PREFLIGHT body not reopened in this seven-record join.",
+    "timestamps": "Frozen source review-pending marker and prelaunch dispatch status remain historical metadata; later review and terminal records establish subsequent stages."
+  },
+  "disposition": "Receive the immutable failed attempt as a terminal support rejection with no wall values accepted. Preserve issued release/dispatch/failure and once state; no retry, threshold/method change or additional dispatch follows. MainSAM alone selects the separate bounded diagnostic.",
+  "limits": {
+    "seven_named_records_only": true,
+    "additional_reads": "ACTUAL_RECEIVING and its two named explanatory case/input context documents only; no linked input/payload/source bodies followed.",
+    "no_source_payload_tests_or_scientific_calculations": true,
+    "no_replay_receiver_exporter_native_or_comparison": true,
+    "issued_records_or_once_markers_modified": false,
+    "new_observer_or_dispatch": false
+  }
+}

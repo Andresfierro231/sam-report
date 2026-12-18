@@ -1398,3 +1398,7 @@ Each original path is printed so the source can be located directly. Copies pres
   SHA256: `f9dcb5a9c80d133cfe696e43b66a73d0f232f1d611f19ca5b18bd97ef455bb98`; 1017 bytes.
 
 S229 is an immutable earlier source-note snapshot. Its living original has since advanced (four junction pipes share one wall stack; added parameter/operator trace). The original snapshot hash remains the identity cited here; current source hash/status is recorded separately in SOURCE_INDEX.json. Reviewed SOURCE_CHECK bytes are unchanged.
+
+## Failed wall receiving and pressure source boundary
+
+[data/WALL_RECEIVING_IMPORT.json](data/WALL_RECEIVING_IMPORT.json) registers 13 exact named metadata records with original absolute paths, local copies, bytes and SHA-256. [WALL_RECEIVING_STATUS.md](WALL_RECEIVING_STATUS.md) supplies case/input routes before the receiving outcome. Copies retain original headers/statuses and failed evidence. The source freeze, plan, review, release, dispatch, terminal, failure, independent receiving, coordinate trace, endpoint disposition and pressure source review authorize no new calculation or retry. Scalar results and literal native accounting remain separate.

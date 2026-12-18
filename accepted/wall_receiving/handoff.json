@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-18T08:28:32.787348+00:00",
+  "owner": "MainSAM",
+  "task": "Integrate finite wall receiving outcome and pressure source boundary into existing paper",
+  "status": "EXISTING_EVIDENCE_REPORT_UPDATE_ONLY",
+  "evidence": {
+    "actual": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/ACTUAL_RECEIVING.json",
+      "sha256": "fbc94d4041431c2697a20cad0077e7938161486c57cc28d5654bd40e5937601e",
+      "bytes": 5098
+    },
+    "independent_actual": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/wall_execution_02/INDEPENDENT_RECEIVING.json",
+      "sha256": "5d7290bd0897d9464c3786bbc98ddeefdffbd6cdf52d2df8f810e45aa5131bb6",
+      "bytes": 9423
+    },
+    "endpoint_method": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/wall_endpoint_method_01/METHOD_DISPOSITION.json",
+      "sha256": "224886c071d36f18eab4c6565d6f557c70ec7e5d4f03a8c941a320c819c843d2",
+      "bytes": 16150
+    },
+    "coordinate_trace": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/COORDINATE_TRACE.json",
+      "sha256": "e938e9d2990301d2d793af5e987fc23af617bcf0a414a1a5de61e9da12abe110",
+      "bytes": 52549
+    },
+    "pressure_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_adapter_v1/REVIEW.json",
+      "sha256": "b4c73e2b2f1d805144a5794945f93882c61231ee149f21bc82791855c6a30c55",
+      "bytes": 22389
+    }
+  },
+  "case_first_route": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+  "instructions": [
+    "Writer alone edits existing manuscript; preserve prior revision and publish using its existing workflow.",
+    "Explain attempted wall receiving stopped at strict interval coverage before CFD node comparisons; no accepted wall comparison, no solver divergence or physical failure inference.",
+    "Endpoint review leaves endpoint equivalence, applicable revised policy and actual cause unestablished; keep strict gate and failed attempt. Do not choose epsilon, clip, extrapolate or normalize.",
+    "Pressure source review establishes only named primary inventory lacks reviewed port producer/operator bridge, not global data absence. Separate canonical CFD bridge source work is pending; no complete API or pressure comparison accepted.",
+    "Retain accepted saved-scalar comparisons and literal native accounting at their original limits. Do not claim these narrow gaps invalidate the whole model or complete local validation.",
+    "Update existing input/BC/evidence tables and fresh-agent pointers as needed; no new numerical results, fields, plots, scoring or native calls. Complete normal coherence review."
+  ],
+  "scientific_runtime_authorized": false
+}

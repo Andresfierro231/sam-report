@@ -1,0 +1,175 @@
+{
+  "status": "ACCEPTED_SOURCE_AND_RUNTIME_PLAN",
+  "verdict": "ACCEPTED_WITH_QUALIFICATIONS",
+  "utc": "2026-12-18T07:51:17.722815+00:00",
+  "reviewer": {
+    "canonical_identity": "/root/paper_ops/contract_sources",
+    "thread_id": "01a28789-7ab7-7ba3-b2f0-bc5f73475b71",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independence": "Not v4 or metadata-plan author; same independent reviewer of preserved v3 findings"
+  },
+  "source_freeze": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/SOURCE_FREEZE.json",
+    "sha256": "4c72f487d412a40d523f21592063b37ea4d62219fe046c655fb34c214612ccf8"
+  },
+  "source_closure_sha256": "9858cc41d163addcdaf6d81e5e72acbf84714cfdeb4362e80302898f44bd42f2",
+  "plan": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/RUNTIME_PLAN.json",
+    "sha256": "bfd3bcf4ed2e0cd380739a020d0fe3497891e30697072142669308d4897f2639"
+  },
+  "scope": "Limited v3-to-v4 IO/schema corrections and exact metadata plan-v2 binding. Source preparation acceptance only; no runtime release, actual-data comparison or physical-validation claim.",
+  "code": {
+    "bounded_io.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/bounded_io.py",
+      "sha256": "7f3cd3d33856f0d465ca1b525cf66ab8110a7161ff772cc464aac2212310ac33"
+    },
+    "receiver.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/receiver.py",
+      "sha256": "2cc60693166cf36c27cadbefa53494034cae10fe2024cc6c204d6bdf466ad422"
+    }
+  },
+  "source_files": 25,
+  "data_allowlist_entries": 396,
+  "findings": [
+    {
+      "id": "WALL3-IO-001",
+      "disposition": "RESOLVED",
+      "evidence": "execute constructs one Reader before release/plan, charges bootstrap, review/freeze/closure/admission/source/data and final verification under one narrowing transaction cap. Every consumed control uses expected hashes and no-follow bounded same-fd identity checks. Direct bootstrap and cap-expansion counterexamples reject; full synthetic valid-output artifact preserved."
+    },
+    {
+      "id": "WALL3-IO-002",
+      "disposition": "RESOLVED",
+      "evidence": "All consumed controls share Reader.seen and final late(); no raw read_bytes or traceback-source reopen remains in execute. Result digest comes from owned serialized bytes. Eight actual-helper late replacement/growth/symlink failures preserved. Direct no-follow/expected-hash/late-charge/owned-output tests pass."
+    },
+    {
+      "id": "WALL3-SCHEMA-003",
+      "disposition": "RESOLVED",
+      "evidence": "CFD case-record reference requires exact path/sha256/identity_role schema; role remains FIRST_MERGE_OBSERVED_NOT_PRODUCER_COMMIT, plan commitment FIRST_OBSERVED_METADATA. Exact path/hash compared without coercion or producer-history upgrade; own valid synthetic context preserves typed role."
+    }
+  ],
+  "unchanged_scientific_scope": {
+    "nine_science_and_helper_dependencies_byte_equal_v3": true,
+    "compare_index_AST_equal_v3": true,
+    "receiver_diff_exactly_declared": true,
+    "gates_operators_support_ancestry_all_ten_before_CFD_barrier_preserved": true,
+    "native_diagnostic_CFD_match_and_physical_validation_flags": "Unchanged false flags are not promoted into new native/reduced acceptance predicates.",
+    "descriptive_values": 300,
+    "held_outer_slots": 20,
+    "prior_v1_v2_v3_and_reviews": "Preserved unchanged; v3 NEEDS_REVISION remains historical evidence."
+  },
+  "plan_binding": {
+    "all396_refs_match_named_committed_or_explicit_first_observed_metadata": true,
+    "unmatched_refs": [],
+    "original_data_hashes_caps_roles_preserved": true,
+    "dynamic_helper_dependencies_in_allowlist": true,
+    "duplicate_keys_and_catalog_conflicts": "Builder rejects duplicate JSON keys and unequal catalog overlap;20 catalog overlaps agree; Reader rejects conflicting registered hash/commitment and specified identity roles.",
+    "command_sha256": "0c38c36f3fa43324e545bd2992e94fd7197e953457c8035fd8e366757e521f63",
+    "command_authority": {
+      "accepted_receipt_sha256": "1db906f14633342acc64edeed836f3222f82b75c2bec03f5c7fd7d631b6f0354",
+      "accepted_manifest_sha256": "150b2e4da532ca70772831cdbd8e9ca9662eb7231166d81896243c1d81509ffe",
+      "field": "source_first_late",
+      "identity_role": "CURRENT_FIRST_LATE_SOURCE_METADATA",
+      "commitment": "FIRST_OBSERVED_METADATA",
+      "producer_time_identity": false
+    },
+    "output_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/runtime_outputs",
+    "once_nonce": "paper005-primary-wall-v3-20261218-01",
+    "output_root_absent_nonce_unclaimed": true,
+    "argv": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/PLANNED_ARGV.json",
+      "sha256": "489f0ea358f781b47e8f8a1767f02d0d24040f65527809b7c4cf26be552399ee"
+    },
+    "expected_IO": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_runtime_plan_v2/EXPECTED_IO.json",
+      "sha256": "51965dd20501ba5048ffb5f32ad3170f96c916d4348b984eea9412eb4ce3a436"
+    }
+  },
+  "verification": {
+    "independent_direct_controls": {
+      "passed": 16,
+      "evidence": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/SELECTED_CONTROLS.json",
+        "sha256": "b62d168bf9aca14ba3f37d6508f5c88275dd95222109c4f9e04290ae454b15c2"
+      }
+    },
+    "independent_full_focused_suite": {
+      "status": "TIMEOUT_300_SECONDS_NOT_TERMINAL_PASS",
+      "terminal_tool_exit": 1,
+      "evidence": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/FOCUSED_TIMEOUT.json",
+        "sha256": "d6b96f4037b140c3ac703bada25bdf3824d37603e866cd2c2e055b481ec2eb49"
+      },
+      "partial_successes": 1,
+      "partial_preserved_late_rejections": 8,
+      "success": {
+        "fixture_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/wall_v3_synthetic_3mzzasqj",
+        "outputs_exists": true,
+        "terminal": "SUCCESS",
+        "completion_sha256": "1904cc3b0e8d4b284ce256cd6cb601c7861a486be131edbdf198ed29999826d6",
+        "result_sha256": "1707cbce32666ce85ef4f04ddfcfca4e0f9c893f16f4cb5ca361f21496c461dc",
+        "digest_matches": true,
+        "value_rows": 300,
+        "held_outer_rows": 20,
+        "case_count": 10,
+        "context_typed_role_all": true
+      },
+      "all_nineteen_pass_claimed": false
+    },
+    "author_reported_suites": {
+      "baseline_controls": 25,
+      "focused_actual_helper_controls": 19,
+      "focused_report": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/CONTROL_IO_CONTROLS.json",
+        "sha256": "128522ac2bd8bec9a49d593c27ee2241e2207149ffff22fb2b08ea241db681c2"
+      },
+      "baseline_independently_rerun": false
+    },
+    "test_only_relocations": "Copied synthetic_fixture tempdir and copied bounded_io synthetic ownership-prefix moved from /tmp to this reviewer folder. Production branch/helper/acceptance/support/operator code unchanged; no helper or guard stubs.",
+    "source_and_plan_checks": [
+      {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/PLAN_CHECKS.json",
+        "sha256": "9b1aefb154d6e98b915631176d45969cffe8e7f42129d46a1d625b45bb127ebd"
+      },
+      {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/DELTA_CHECKS.json",
+        "sha256": "8ef1703c582cd179c3af75a03ebca90638942acb52602a6729021c5d13972406"
+      },
+      {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_wall_adapter_v4/FINAL_PINS.json",
+        "sha256": "393df10b7c5f8d684b38aab9795f943799df60afed85b515bd6475f2874c406e"
+      }
+    ]
+  },
+  "required_code_fixes": [],
+  "qualifications": [
+    "This joint acceptance binds only the exact frozen source and exact metadata plan. Separate dated MainSAM release/context/resources/timeout remains mandatory before execution; this review supplies no release.",
+    "Independent19-control suite timed out at300s. The partial terminal artifacts and16 direct actual-helper controls support the limited delta findings; author-reported25+19 PASS is identified separately. No full independent19 PASS claim.",
+    "First-observed control/command metadata is not producer-time provenance. Future real consumption must enforce the existing exact committed hashes/roles, all-ten admission barrier, late checks, shared caps, single-use output and atomic failure/success.",
+    "Review did not access real profile/CFD endpoint/Exodus/field/command payload bodies and did not run real receiver/exporter/comparison/native/property routines. No actual outcome, full physical equivalence or whole PAPER005 completion is established."
+  ],
+  "runtime_contract": {
+    "CPUs": 1,
+    "memory_MiB": 512,
+    "native_ranks": 0,
+    "timeout_s": null,
+    "timeout_NULL_reason": "Must be supplied in separate dated MainSAM runtime disposition",
+    "max_transaction_read_bytes": 268435456,
+    "max_cache_bytes": 134217728,
+    "max_file_bytes": 33554432,
+    "max_control_JSON_bytes": 8388608,
+    "max_code_bytes": 1048576,
+    "max_owned_output_bytes": 33554432
+  },
+  "runtime_release": false,
+  "guidance": {
+    "SAM_WALL_V3_IO_HOLD_DISPOSITION.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_WALL_V3_IO_HOLD_DISPOSITION.json",
+      "sha256": "7c1a9e84b3c34533b61cc440da60c12a13347da18d93e779e78030eb48455547"
+    },
+    "SAM_WALL_PLAN_COMMAND_METADATA_GUIDANCE.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_WALL_PLAN_COMMAND_METADATA_GUIDANCE.json",
+      "sha256": "6bcedb5669d7c0fd898944da106b0b06779bd5ffb340f5f4e14a263730518aae"
+    }
+  }
+}

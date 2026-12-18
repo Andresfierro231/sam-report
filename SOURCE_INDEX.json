@@ -1868,5 +1868,6 @@
   "primary_case_input_tables": "PRIMARY_CASE_AND_INPUTS.md",
   "scope_note": "Original entries preserve legacy/reference identities; accepted primary input/result copies are separately pinned, not substituted by coefficient equality",
   "additional_native_accounting_source_index": "data/NATIVE_ACCOUNTING_IMPORT.json",
-  "bounded_framing_and_optimizer_scope_sources": "data/FRAMING_SCOPE_IMPORT.json"
+  "bounded_framing_and_optimizer_scope_sources": "data/FRAMING_SCOPE_IMPORT.json",
+  "failed_wall_receiving_and_pressure_source_boundary": "data/WALL_RECEIVING_IMPORT.json"
 }

@@ -1,0 +1,247 @@
+{
+  "status": "FIRST_UNSUPPORTED_LINK_ENDPOINT_EQUIVALENCE_NOT_ESTABLISHED",
+  "utc": "2026-12-18T08:08:30.931593+00:00",
+  "reviewer": {
+    "identity": "/root/paper_ops/contract_sources",
+    "thread_id": "01a28789-7ab7-7ba3-b2f0-bc5f73475b71",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "engineering_question": "Are the strict upper-bound failures equivalent representations of the same declared mesh endpoint, with a justified non-extrapolating treatment that preserves wall-mean intervals and weights?",
+  "scope": "Salt1 source-method review only; supplied95-fragment coordinate trace,4 failed checks over3 distinct sections; last failure repeats the same mapped fragment. No wider case inference.",
+  "case_context_before_interpretation": {
+    "case_record": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/CASE_RECORD.md",
+      "sha256": "b64324a1550f472bfac3272d9e6d0800d8de89704efeb6c7aa8de1f8ae73f4db"
+    },
+    "executed_input_pointer_only": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/input.i",
+      "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63"
+    },
+    "observation_commitment_pointer_only_not_reopened": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/OBSERVABLES.json",
+      "sha256": "ca378438f30392eeaca38abc2fde74c06c074216c8eb31041d3c86e2a6d2f8f0",
+      "bytes": 145589
+    },
+    "case_record_historical_header": "Prepared/not-yet-executed wording preserved; actual process acceptance belongs to issued receipts, not this header.",
+    "physical_status": "Computational steady reduced native SAM, supplied cooler duty; not experimental/full physical validation."
+  },
+  "source_pins": {
+    "scope": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_WALL_ENDPOINT_METHOD_REVIEW_SCOPE.json",
+      "sha256": "33adf6fb797792e8b7cc662a77f3f23c92461c0b15ddcf33de598fbb30dde223"
+    },
+    "coordinate_trace": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/wall_execution_02/COORDINATE_TRACE.json",
+      "sha256": "e938e9d2990301d2d793af5e987fc23af617bcf0a414a1a5de61e9da12abe110"
+    },
+    "actual_case_context": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/CASE_RECORD.md",
+      "sha256": "b64324a1550f472bfac3272d9e6d0800d8de89704efeb6c7aa8de1f8ae73f4db"
+    },
+    "declared_translation": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/MODEL_TRANSLATION.json",
+      "sha256": "1b05032be49ad48e55b20114267d8c3a1ea89429008c6c6089fb96eaab003b8b"
+    },
+    "original_observer": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/receiver/check_native_balances.py",
+      "sha256": "ca3156f5b759528dc2c0582f43199a77fac18376c39ebee72bfb99b607b133e8"
+    },
+    "original_mapping_derivation": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/models/cfd_postprocess_source/nominal_wall_path_mapping_01/prepare_mapping.py",
+      "sha256": "f8b5baadbafc778efe3ca41707d409286dfb8db2156a1bc7a1ba54db7facf838"
+    },
+    "temperature_mapping_builder": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/models/cfd_postprocess_source/nominal_wall_path_mapping_01/ten_case_temperature_mapping_03/prepare_temperature_mapping.py",
+      "sha256": "8d315f1453e638a3c2a4316c2bc77c26ae7242ace7cbdd01e78e3d83fb893158"
+    },
+    "reviewed_profile_and_mean_operators": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/operators_source.py",
+      "sha256": "a403d30cc7157db0a10d50e7b56a803195914c82f89f3dea2c3a27be1ece13ae"
+    },
+    "reviewed_support_gates": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_wall_adapter_v4/support_source.py",
+      "sha256": "ebf20492d9b69e2509509ee1107ae1b2ae67f036c91a3e1a3beb8b6564f842da"
+    },
+    "compact_prior_actual_join": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/wall_execution_02/INDEPENDENT_RECEIVING.json",
+      "sha256": "5d7290bd0897d9464c3786bbc98ddeefdffbd6cdf52d2df8f810e45aa5131bb6"
+    },
+    "named_source_route_binding": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_export/SOURCE_BINDING.json",
+      "sha256": "9a17533abcd8ccf1028324b729c13c01010bc784993db97b032341117a844ef7"
+    },
+    "named_source_route_frozen_packet": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/method/FROZEN_PACKET.json",
+      "sha256": "28c4023e120c0f6e32e848cf396b681596a7a09e8e65436efcc6788dbe9d6ee2"
+    },
+    "named_observer_source_identity_derivation": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/execution/BACKEND_IDENTITY_DERIVATION.json",
+      "sha256": "b229184cf25ec37209294d24b1e8dec0410fb9ebbe24e5a192dd7fe1f56ddde9"
+    }
+  },
+  "source_locator_evidence": [
+    {
+      "source": "declared_translation",
+      "locator": "sections[name].length_m, n_elems, position_m, orientation; frame",
+      "claim": "Declared length exists and exactly equals each failed requested upper bound."
+    },
+    {
+      "source": "original_observer",
+      "locator": "lines123-129,168-174,214,259",
+      "claim": "Unique component-connectivity nodes are projected as (xyz-position)@orientation, sorted, counted n_elems+1, compared to linspace(0,L,count) with rtol0/atol1e-9m, and projected stations serialized unchanged as s_m/local_axial_m. No endpoint-node identity is serialized in the profile."
+    },
+    {
+      "source": "original_mapping_derivation",
+      "locator": "lines36-50",
+      "claim": "Source endpoints are permuted into SAM frame, projected onto section orientation; mapped interval is clipped to[0,L]; declared source areas fix group/fragment weights."
+    },
+    {
+      "source": "reviewed_profile_and_mean_operators",
+      "locator": "profile_support, interval_mean, compare_case",
+      "claim": "Strict interval coverage and piecewise-linear interval integration, normalized by unchanged b-a; source fragment weights then combine means. No current snapping or extrapolation."
+    }
+  ],
+  "failed_checks_from_supplied_trace": [
+    {
+      "group_id": "pipe_02_fit_in",
+      "section": "pipe_02_fit_in",
+      "requested_interval_m": [
+        0.0,
+        0.0313484423809763
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.03134844238097626
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 4.163336342344337e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null,
+      "declared_length_m": 0.0313484423809763,
+      "declared_n_elems": 2,
+      "requested_upper_equals_declared_L": true,
+      "source_field": "sections[name].length_m",
+      "source_bounds_NULL_explanation": "Exploratory lookup of absent section s_m field; declared length_m exists."
+    },
+    {
+      "group_id": "pipe_02_quartz",
+      "section": "pipe_02_quartz",
+      "requested_interval_m": [
+        0.15452066874402368,
+        0.18512859673804738
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.18512859673804735
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 2.7755575615628914e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null,
+      "declared_length_m": 0.18512859673804738,
+      "declared_n_elems": 8,
+      "requested_upper_equals_declared_L": true,
+      "source_field": "sections[name].length_m",
+      "source_bounds_NULL_explanation": "Exploratory lookup of absent section s_m field; declared length_m exists."
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.28100649572307723,
+        0.35125811965384657
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 5.551115123125783e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null,
+      "declared_length_m": 0.35125811965384657,
+      "declared_n_elems": 8,
+      "requested_upper_equals_declared_L": true,
+      "source_field": "sections[name].length_m",
+      "source_bounds_NULL_explanation": "Exploratory lookup of absent section s_m field; declared length_m exists."
+    },
+    {
+      "group_id": "pipe_16__pipe_17__pipe_18",
+      "section": "pipe_17",
+      "requested_interval_m": [
+        0.28100649572307723,
+        0.35125811965384657
+      ],
+      "profile_bounds_m": [
+        0.0,
+        0.3512581196538465
+      ],
+      "declared_source_bounds_m": null,
+      "predicate_x0_le_a_lt_b_le_xlast": false,
+      "lower_shortfall_m": 0.0,
+      "upper_shortfall_m": 5.551115123125783e-17,
+      "a_minus_declared_start_m": null,
+      "b_minus_declared_end_m": null,
+      "declared_length_m": 0.35125811965384657,
+      "declared_n_elems": 8,
+      "requested_upper_equals_declared_L": true,
+      "source_field": "sections[name].length_m",
+      "source_bounds_NULL_explanation": "Exploratory lookup of absent section s_m field; declared length_m exists."
+    }
+  ],
+  "finding": {
+    "id": "ENDPOINT-LINK-001",
+    "first_unsupported_link": "No supplied committed endpoint-node/topology identity plus producer/native coordinate-construction and justified representation-error certificate links the saved projected terminal coordinate to the exact declared endpoint.",
+    "existing_1e_minus9_allowance": "Original observer mesh-admission allowance; not a derived floating-point bound, endpoint identity proof, or authorization to snap a genuine smaller gap.",
+    "established": "Declared L and mapped upper endpoint agree; saved projected terminal coordinate differs. Projection/subtraction/dot-product arithmetic can produce representation differences.",
+    "not_established": [
+      "That these differences are only floating-point roundoff.",
+      "That no genuine mesh-support gap, changed coordinate construction/frame or ambiguous node identity exists.",
+      "A defensible applicable endpoint canonicalization tolerance."
+    ],
+    "actual_cause": null,
+    "NULL_reason": "Stop rule reached at missing endpoint equivalence certificate; no additional source/payload discovery authorized."
+  },
+  "applicable_revised_endpoint_policy": null,
+  "policy_NULL_reason": "A non-extrapolating changed policy cannot be admitted from numerical proximity and declared length alone. Existing strict support rejection remains applicable. No fitted epsilon, clipping of requested interval, endpoint extension or response-informed adjustment proposed.",
+  "displacement_reporting": {
+    "trace_displacements_preserved_in_m": true,
+    "canonicalized_coordinates": null,
+    "actual_coordinate_change_performed": false,
+    "future_requirements_only": [
+      "If a separately supported endpoint-identity construction is later proposed, report raw projected coordinate, exact declared endpoint, signed displacement in metres, node/component identity and certificate source.",
+      "Preserve each requested a,b, b-a normalization, original fragment area weight and all interior nodes; do not shrink intervals or renormalize weights to pass.",
+      "Repeated mapped fragments refer to one source endpoint decision, while retaining both mapping records; no extra independent evidence."
+    ]
+  },
+  "future_evidence_requirements_not_current_policy": [
+    "A named committed producer/native mesh source and endpoint topology identity that distinguish a true endpoint from a truncated or substituted node.",
+    "The exact frame/orientation/length/mesh/material/radius/area identities already required by source receiving, plus arithmetic construction evidence sufficient to distinguish representation error from genuine gaps.",
+    "A source-derived error certificate independent of the observed shortfall or response values; original1e-9 admission tolerance alone is insufficient."
+  ],
+  "proposed_controls_NOT_EXECUTED": [
+    "Current strict rejection when endpoint certificate is absent, including a one-representable-step shortfall.",
+    "A genuine gap must reject even if smaller than the old1e-9 mesh allowance.",
+    "Changed geometry/frame/orientation/material/radius/mesh/source identity rejects.",
+    "Ambiguous, duplicate or missing endpoint-node identity rejects.",
+    "For any separately justified future canonicalization, interior nodes, declared intervals and source weights remain byte-identical; signed endpoint displacement and repeated-fragment identity are reported.",
+    "No response values enter the support decision; unchanged all-ten qualification barrier precedes CFD access, and300descriptive/20held declaration retains its meaning."
+  ],
+  "disposition": "Finite unsupported-equivalence finding only. No policy admission, implementation, test execution, receiver retry, threshold/gate change or whole-paper hold. Prior source reviews, failed attempt, once markers and issued records remain unchanged. MainSAM owns any next separately bounded source decision.",
+  "evidence_limits": {
+    "underlying_observation_JSON_decodes": 0,
+    "profile_or_coordinate_payload_field_CFD_or_log_reads": 0,
+    "response_evaluations": 0,
+    "actual_constructed_test_executions": 0,
+    "solver_property_evaluator_calls": 0,
+    "implementation_edits": 0,
+    "new_runtime_or_dispatch": false
+  }
+}
