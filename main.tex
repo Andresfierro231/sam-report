@@ -476,6 +476,8 @@ Let P be total solid generation, Qw outward solid exterior transfer, Qwf wall-to
 P-Q_w-Q_{wf}=0,\qquad Q_{wf}+Q_c-Q_{cap}=0,\qquad P+Q_c-Q_w-Q_{cap}=0.
 \]
 
+Because heater power $P$ and signed supplied cooler duty $Q_c$ are prescribed, the accepted steady reduced balance constrains total modeled ambient rejection $Q_w+Q_{cap}$ to their net input $P+Q_c$, within the existing 0.01 W global balance gate. Local temperatures, circulation and the division of that rejection among wall and cap paths remain conditional predictions under the fitted closures. Matching total rejection to this prescribed net budget is therefore not an independent prediction or validation of total heat loss or cooler capacity. Local path comparisons remain necessary and retain their support limitations. The original reduced-balance checker (see source/input companions) records the unchanged residual and gate; it was not executed for this clarification.
+
 Cap heat is counted once. The core cooler sections pipe\_\allowbreak 10 and pipe\_\allowbreak 11 have no native wall or film state; a zero wall-to-fluid entry there records an absent exchange path, not zero applied cooler removal. Adjacent ordinary-wall temperatures cannot be reassigned to unsupported cooler surfaces.
 
 Equation/source discussion: report\_\allowbreak model\_\allowbreak equations [S004] (source S004); cap grouping: accepted interpretation [S205]; current source inventory: current\_\allowbreak source\_\allowbreak inventory [S014] (source S014).

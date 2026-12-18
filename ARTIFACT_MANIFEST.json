@@ -1,5 +1,5 @@
 {
-  "scope": "Working paper; MainSAM selected existing primary lanes; legacy quantitative context distinct; source-only readiness, no new scoring/runtime",
+  "scope": "Working paper; latest revision is one bounded heat-budget wording clarification; prior source/numerical checks retained, new scoped check in data/HEAT_FRAMING_CHECKS.json",
   "files": [
     {
       "path": ".gitignore",
@@ -8,8 +8,8 @@
     },
     {
       "path": "BUILD_RECEIPT.json",
-      "bytes": 532,
-      "sha256": "1fa602065261d5f0fb4fc7483b06d0e71ea0d8f2ca38029ae408ba2e068042eb"
+      "bytes": 534,
+      "sha256": "c4110ac0341bba48f4b3da48cf05da98ac845491ab998aeaddcd296ea2e354b5"
     },
     {
       "path": "MANUSCRIPT_STATUS.json",
@@ -34,12 +34,12 @@
     {
       "path": "RENDER_RECEIPT.json",
       "bytes": 316,
-      "sha256": "795ca16f9899249edbc504a42323647c962bc4b1a3b6c89328fd348ef460b75d"
+      "sha256": "91966cda1413d382d0b6fbd393c60728c19985a4725e5b8631adf27e5fe7918a"
     },
     {
       "path": "REPORT.md",
-      "bytes": 103630,
-      "sha256": "1f147dec46e45fe0e010b6d2be1fa782e0a73e6990d75067e013ab488771562e"
+      "bytes": 104431,
+      "sha256": "17acf5bfe95a0c4f310caadf6ce1b1e71b2ced720fd97ae54bd2fb4c20a84ae2"
     },
     {
       "path": "SOURCE_INDEX.json",
@@ -92,6 +92,11 @@
       "sha256": "cd7bc2ab063a5aefc3711b26577aaf156ad9fad2fa5791b3815056fe9d99097e"
     },
     {
+      "path": "contracts/SAM_MANUSCRIPT_HEAT_FRAMING_REVIEW.json",
+      "bytes": 3237,
+      "sha256": "4582f3eba5964ea7aef7f348f66590f0982e2468c4828c638eb56d96a5c4c1d5"
+    },
+    {
       "path": "contracts/SAM_SUPPORT_LOCK_GUIDANCE.json",
       "bytes": 125104,
       "sha256": "4af17fcab5d156361470b6bc7c2bd9ade0c03084ab92cc7b9dacb3345fef1928"
@@ -132,6 +137,16 @@
       "sha256": "2149ef3499477aaac6f787673c4391abfa3efcf9d4ac17216ef3b55a1f063fa3"
     },
     {
+      "path": "data/HEAT_FRAMING_CHECKS.json",
+      "bytes": 623,
+      "sha256": "423ffcfaf13a6a729935386cfa583cdd5462417f5608f007390e87b2201b065d"
+    },
+    {
+      "path": "data/HEAT_FRAMING_IMPORT.json",
+      "bytes": 1028,
+      "sha256": "9ed47aa6cb0ecc5001b15a9d92d6b3e0b5ff5ad708b43952ed7182de2c46356f"
+    },
+    {
       "path": "data/INPUT_MANIFEST.json",
       "bytes": 91694,
       "sha256": "d1e5f7b73efc4f260c995689f86282d8bc9ebbfcd40a0872f27f959578f8763d"
@@ -140,6 +155,11 @@
       "path": "data/PAPER_SCOPE.json",
       "bytes": 486,
       "sha256": "e525853074b59619cbd11063d9ffe896af4cf6d6faee0f3a3b79358aafff7eba"
+    },
+    {
+      "path": "editorial/HEAT_FRAMING_REVIEW.md",
+      "bytes": 938,
+      "sha256": "160cac65bb7005d9ea077485335aebd6b421eef1f298a24724f596299611a587"
     },
     {
       "path": "editorial/SENTENCE_REVIEW.json",
@@ -1073,13 +1093,13 @@
     },
     {
       "path": "main.tex",
-      "bytes": 150470,
-      "sha256": "772be1498c3808f354530d6032db22acf30f4f0185bd30ebce7c6b5d387a4c35"
+      "bytes": 151250,
+      "sha256": "e7d97020b7099642deb583567f849d930051ab0c01ea56afbe91abf56d5b1a13"
     },
     {
       "path": "paper.pdf",
-      "bytes": 383839,
-      "sha256": "f34e8e9ae8e659220fac3f8b7e7df8fd1e713af1be27a3ec36a8be1e1bf559ad"
+      "bytes": 384508,
+      "sha256": "2bb8a500f6706cef118eec406758e4798d7d989f912695a95a4f1651bd100913"
     },
     {
       "path": "reproduce.sh",
@@ -1215,6 +1235,11 @@
       "path": "sources/heat/SIGNED_HEAT_COMPARISON.csv",
       "bytes": 41447,
       "sha256": "14b6eab96cc5293dc3cb57b77f4983e49910c23375c6468d812ba227fb409b3f"
+    },
+    {
+      "path": "sources/heat/check_native_balances.py",
+      "bytes": 17119,
+      "sha256": "ca3156f5b759528dc2c0582f43199a77fac18376c39ebee72bfb99b607b133e8"
     },
     {
       "path": "sources/heat_result_report.md",
@@ -1363,8 +1388,8 @@
     },
     {
       "path": "tools/assemble_paper.py",
-      "bytes": 28423,
-      "sha256": "79e8a0b42f7542e58cbea86fc7249bccf99503fadba1a5e77deb7ea26ac0a61f"
+      "bytes": 29369,
+      "sha256": "f9573067d51f71760ad1b58e4ad8773262d177432ac43561336cd3b6ea896e96"
     },
     {
       "path": "tools/plot_heat_difference.py",

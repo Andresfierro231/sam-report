@@ -1,0 +1,18 @@
+{
+  "scope": "One engineering interpretation clarification; source read only, checker not executed",
+  "source_locator": "check_native_balances.py:225-250",
+  "imports": [
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_MANUSCRIPT_HEAT_FRAMING_REVIEW.json",
+      "copy": "contracts/SAM_MANUSCRIPT_HEAT_FRAMING_REVIEW.json",
+      "sha256": "4582f3eba5964ea7aef7f348f66590f0982e2468c4828c638eb56d96a5c4c1d5",
+      "bytes": 3237
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/receiver/check_native_balances.py",
+      "copy": "sources/heat/check_native_balances.py",
+      "sha256": "ca3156f5b759528dc2c0582f43199a77fac18376c39ebee72bfb99b607b133e8",
+      "bytes": 17119
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-18T05:28:49.626594+00:00",
+  "owner": "MainSAM",
+  "status": "BOUNDED_SCIENTIFIC_FRAMING_REVIEW_ONE_CLARIFICATION",
+  "review_scope": "Working manuscript claims about prescribed versus solved heat paths, explanatory energy ledgers, selected axial-interface limits and reconstructed pressure. Not a complete manuscript review, numeric re-evaluation or physical validation.",
+  "paper_snapshot": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/manuscripts/sam-report/REPORT.md",
+    "sha256": "1f147dec46e45fe0e010b6d2be1fa782e0a73e6990d75067e013ab488771562e"
+  },
+  "original_balance_checker": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/receiver/check_native_balances.py",
+    "sha256": "ca3156f5b759528dc2c0582f43199a77fac18376c39ebee72bfb99b607b133e8"
+  },
+  "finding": {
+    "id": "SAM-PAPER-HEAT-TOTAL-001",
+    "severity": "SCIENTIFIC_INTERPRETATION_CLARIFICATION",
+    "location": "REPORT.md:345-350,418-426; corresponding native LaTeX body",
+    "source_locator": "check_native_balances.py:225-250",
+    "evidence": "The manuscript defines P+Qc-Qw-Qcap=0; original checker computes source+cooler-ambient-cap_total and gates abs(residual)<=0.01W. P and signed Qc are specified source integrals.",
+    "required_clarification": "At accepted steady state, total modeled ambient rejection Qw+Qcap is constrained to prescribed P+Qc within the declared global reduced-balance tolerance. Local temperatures, flow and partition among model paths are solved conditionally under fitted closures. Agreement of the total rejection with this imposed net budget is not independent validation or independent prediction of total heat loss or cooler capacity.",
+    "suggested_text": "Because heater power and signed cooler duty are prescribed, the steady reduced balance constrains the total modeled ambient rejection to their net input, within the declared balance tolerance. The model solves the temperatures and division of that rejection among its wall and cap paths. Agreement of the total heat rejection with this prescribed net budget therefore does not independently validate heat-loss prediction; local path comparisons remain necessary and retain their support limitations.",
+    "not_a_new_result": true,
+    "no_numbers_recalculated": true
+  },
+  "already_adequately_qualified": [
+    "Fluid advection is distinguished from disabled fluid conduction; compiled wall axial assembly is not certified by input switches.",
+    "The pressure remainder is labelled a reconstructed diagnostic, not an assembled residual or irreversible CFD loss.",
+    "Supplied cooler duty is correctly labelled a boundary input and native cooler sections have no inferred wall state.",
+    "Three primary winner lanes and secondary legacy values are distinguished; source-only thermal readiness is not result admission."
+  ],
+  "editing_owner": "Existing writer only; MainSAM made no checkout edit.",
+  "new_scientific_scope": false,
+  "native_calls": 0,
+  "raw_field_reads": 0,
+  "new_scores": false,
+  "visual_inspection": false
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-18T05:30:40.718396+00:00",
+  "scope": "Only MainSAM heat-total wording clarification; no general review",
+  "status": "PASS",
+  "parent_commit": "741a0f3f73c04667227656e6886d7d4b40534e03",
+  "REPORT_md_sha256": "17acf5bfe95a0c4f310caadf6ce1b1e71b2ced720fd97ae54bd2fb4c20a84ae2",
+  "one_paragraph_only": true,
+  "frozen_lane_and_shared_receipt_unchanged": true,
+  "issued_heat_data_and_plot_bytes_unchanged": true,
+  "original_checker_not_executed": true,
+  "current_compile_exit": 0,
+  "compile_warnings": [],
+  "new_targets": false,
+  "new_scores": false,
+  "new_plots": false,
+  "new_solves": false
+}

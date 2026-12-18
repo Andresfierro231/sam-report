@@ -421,6 +421,8 @@ $$
 P-Q_w-Q_{wf}=0,\qquad Q_{wf}+Q_c-Q_{cap}=0,\qquad P+Q_c-Q_w-Q_{cap}=0.
 $$
 
+Because heater power $P$ and signed supplied cooler duty $Q_c$ are prescribed, the accepted steady reduced balance constrains total modeled ambient rejection $Q_w+Q_{cap}$ to their net input $P+Q_c$, within the existing 0.01 W global balance gate. Local temperatures, circulation and the division of that rejection among wall and cap paths remain conditional predictions under the fitted closures. Matching total rejection to this prescribed net budget is therefore not an independent prediction or validation of total heat loss or cooler capacity. Local path comparisons remain necessary and retain their support limitations. The [original reduced-balance checker](sources/heat/check_native_balances.py#L225-L250) records the unchanged residual and gate; it was not executed for this clarification.
+
 Cap heat is counted once. The core cooler sections pipe_10 and pipe_11 have no native wall or film state; a zero wall-to-fluid entry there records an absent exchange path, not zero applied cooler removal. Adjacent ordinary-wall temperatures cannot be reassigned to unsupported cooler surfaces.
 
 Equation/source discussion: [report_model_equations](sources/report_model_equations.md) (source S004); cap grouping: [accepted interpretation](sources/heat/DIRECT_CAP_INTERPRETATION.md); current source inventory: [current_source_inventory](sources/current_source_inventory.md) (source S014).
