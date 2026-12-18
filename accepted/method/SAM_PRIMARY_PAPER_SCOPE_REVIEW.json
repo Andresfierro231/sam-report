@@ -1,0 +1,39 @@
+{
+  "utc": "2026-12-18T06:37:53.843685+00:00",
+  "owner": "MainSAM",
+  "status": "BOUNDED_PUBLISHED_PRIMARY_SCOPE_REVIEW_ONE_READER_CLARIFICATION",
+  "scope": "Source/framing review only of the published primary scalar section; not independent numerical verification, physical validation or full manuscript review.",
+  "paper_snapshot": {
+    "repository": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/manuscripts/sam-report",
+    "commit": "1ed254f127db7469d5155509d4311ca3c43dda35",
+    "file": "REPORT.md",
+    "sha256": "cd6a09c7b641ab4ae490490d2eb849f9b7bebb22c4f98d4bd0b550eb2919fc59"
+  },
+  "method_source": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/method/PROTOCOL.md",
+    "sha256": "2ccb0382091c617f445f51683cbdb0ca192b9af80b3e15508d840b46ffa4ed8c",
+    "locators": "PROTOCOL.md:1-3,10-17,61-67,85-87"
+  },
+  "existing_master_comparison_entry": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/master_form_equation_comparison_01/ALL_TEN_SHARED_OBSERVABLE_COMPARISON.md",
+    "scope": "Separate master/native observation/model-form source; its own exposure, support and unresolved-form limits control. Not proof of new SAM form variants."
+  },
+  "already_supported_in_paper": [
+    "Full primary model/case/input tables linked before discrepancy tables.",
+    "Exact10case/30archive/36unique-scalar/108label counts distinguished; shared-six counted once.",
+    "Temperature singleton comparisons kept apart from historical pooled objectives.",
+    "Calibrated training and previously exposed retrospective tests are distinguished.",
+    "Supplied cooler and physical/local heat/pressure/uncertainty limits retained; no arbitrary new grades."
+  ],
+  "clarification": {
+    "id": "SAM-PAPER-SEARCH-VS-MODEL-FORMS-001",
+    "severity": "READER_SCOPE_CLARIFICATION_NOT_RESULT_CORRECTION",
+    "location": "REPORT.md selected primary and legacy source lanes, following exact-lane provenance paragraph",
+    "reason": "Three labelled searches and three columns can be mistaken for three physical-model variants. The controlling method protocol explicitly changes search strategy without changing declared model, target data or acceptance criteria.",
+    "suggested_text": "The three primary labels identify different optimization policies applied to the same declared SAM model and coefficient definitions. They are not three alternative heat-transfer or friction-factor model forms. Comparisons with the master\u2019s alternative forms retain their own source records and limitations.",
+    "important_limit": "This clarification does not certify compiled native equation bodies or claim that an optimizer comparison completes the separately requested P6/localized/other friction-form comparison.",
+    "integration_request": "Fold into the next ongoing manuscript revision; no separate urgent build, general rewrite, new study or new figure is requested."
+  },
+  "no_new_solver_observer_field_property_metric_or_score_calls": true,
+  "writer_checkout_edited_by_MainSAM": false
+}

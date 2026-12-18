@@ -1,0 +1,29 @@
+{
+  "scope": "Bounded source-framing review and queued optimizer-versus-model-form clarification; no numerical review or local CFD admission",
+  "imports": [
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_NATIVE_DIAGNOSTIC_FRAMING_REVIEW.json",
+      "copy": "accepted/native_accounting/SAM_NATIVE_DIAGNOSTIC_FRAMING_REVIEW.json",
+      "sha256": "9d7d7909d6c48de0a280fba0b3b50a897c32fd67db94db1b50323445fba9f559",
+      "bytes": 4325
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRIMARY_PAPER_SCOPE_REVIEW.json",
+      "copy": "accepted/method/SAM_PRIMARY_PAPER_SCOPE_REVIEW.json",
+      "sha256": "e3f61d1ba810e4dcacc5e41ed1842b024e5de6919563898118754063665c717d",
+      "bytes": 3342
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/method/PROTOCOL.md",
+      "copy": "accepted/method/PROTOCOL.md",
+      "sha256": "2ccb0382091c617f445f51683cbdb0ca192b9af80b3e15508d840b46ffa4ed8c",
+      "bytes": 14438
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/master_form_equation_comparison_01/ALL_TEN_SHARED_OBSERVABLE_COMPARISON.md",
+      "copy": "accepted/method/ALL_TEN_SHARED_OBSERVABLE_COMPARISON.md",
+      "sha256": "5c7164ccac36ffbbb38bfdada29d7409315cc4883aff3630a0d0111ef9036d9c",
+      "bytes": 18037
+    }
+  ]
+}

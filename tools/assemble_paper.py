@@ -36,6 +36,8 @@ lane_note='''## Selected primary and legacy source lanes
 
 [MainSAM’s source-lane guidance](contracts/SAM_SUPPORT_LOCK_GUIDANCE.json) selects search_00, search_01 and search_02 as PRIMARY terminal-campaign comparisons. Each keeps its own exact input, command, completion, freeze and received-result ancestry. The legacy frozen ten-case report is a separately labelled secondary reproduction and diagnostic context. A shared coefficient point, byte-identical deck or alias does not by itself establish execution or observation equivalence.
 
+The three primary labels identify optimizer policies (A/B/C) applied to the same declared SAM model and coefficient definitions, as specified in the [controlling method protocol](accepted/method/PROTOCOL.md). They are not three alternative heat-transfer or friction-factor model forms. The [separate master model-form comparison](accepted/method/ALL_TEN_SHARED_OBSERVABLE_COMPARISON.md) retains its own sources and limits; this optimizer comparison does not complete the requested P6/localized comparison or certify compiled native equation bodies.
+
 | Source lane | Paper role | Required identity and counting |
 |---|---|---|
 | search_00 | PRIMARY terminal comparison | Exact search_00 freeze and all-ten input/command/completion bindings; retain label. |

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-18T06:48:31.403493+00:00",
+  "status": "PASS",
+  "parent_commit": "f3ae7836982c42aa2a97958df50a954e4866109b",
+  "manuscript_change": "exactly two source-qualified prose paragraphs",
+  "numerical_artifacts_and_input_files_unchanged": true,
+  "numerical_equality_audit_performed": false,
+  "source_review_extends_to_new_revision": false,
+  "local_CFD_admission": false,
+  "whole003004complete": false,
+  "new_pipeline_plot_math_model": false,
+  "compile_exit": 0,
+  "compile_warnings": []
+}

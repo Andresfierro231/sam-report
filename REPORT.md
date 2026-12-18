@@ -22,6 +22,8 @@ The resulting argument proceeds from actual cases and inputs to governing balanc
 
 [MainSAM’s source-lane guidance](contracts/SAM_SUPPORT_LOCK_GUIDANCE.json) selects search_00, search_01 and search_02 as PRIMARY terminal-campaign comparisons. Each keeps its own exact input, command, completion, freeze and received-result ancestry. The legacy frozen ten-case report is a separately labelled secondary reproduction and diagnostic context. A shared coefficient point, byte-identical deck or alias does not by itself establish execution or observation equivalence.
 
+The three primary labels identify optimizer policies (A/B/C) applied to the same declared SAM model and coefficient definitions, as specified in the [controlling method protocol](accepted/method/PROTOCOL.md). They are not three alternative heat-transfer or friction-factor model forms. The [separate master model-form comparison](accepted/method/ALL_TEN_SHARED_OBSERVABLE_COMPARISON.md) retains its own sources and limits; this optimizer comparison does not complete the requested P6/localized comparison or certify compiled native equation bodies.
+
 | Source lane | Paper role | Required identity and counting |
 |---|---|---|
 | search_00 | PRIMARY terminal comparison | Exact search_00 freeze and all-ten input/command/completion bindings; retain label. |
@@ -681,6 +683,8 @@ These accepted saved-data calculations make the source-defined flow groups and i
 Read the [complete native ledger case/model/input context](accepted/native_accounting/native_global_ledgers_v1/CASE_CONTEXT.md), [section context and original field definitions](accepted/native_accounting/native_sections_v1/README.md), and [primary executed case/input tables](PRIMARY_CASE_AND_INPUTS.md) before the values below. These records retain the original closures, geometry, properties, heating/cooling/ambient boundaries, initialization, steady mesh/solver controls, gates and exact execution sources for all ten cases. Original preparation headers remain historical; actual input/command/completion/receiving binds what ran.
 
 The engineering question is where the retained native model places its heat and pressure contributions under those inputs. The [native accounting receiving](accepted/native_accounting/NATIVE_ACCOUNTING_RECEIVING.json) accepts literal issued accounting, not a new calculation, new score or matched CFD assessment. The complete package preserves 320 native component rows and ten original global ledgers, with source/cell hashes, equality checks, zeros, missing states and original flags. These counts are model accounting rows, not additional executions or independent tests. The accepted scalar comparisons above retain their separate flow/fluid-temperature scope.
+
+The linked [bounded framing review](accepted/native_accounting/SAM_NATIVE_DIAGNOSTIC_FRAMING_REVIEW.json) covers explanatory portions of the source README and ACCOUNTING_GUIDE and reports no blocking finding within that documented read scope. Its remit excludes numerical equality checks, unread detailed case tables/scripts/cells, this publication revision and local CFD admission. The case/input routes, original flags and NULL pairing limits above remain controlling; matched PAPER003/004 comparisons remain open.
 
 ### Global exterior rejection includes cap heat
 

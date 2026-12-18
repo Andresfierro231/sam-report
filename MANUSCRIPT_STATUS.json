@@ -46,5 +46,12 @@
     "paired_CFD_and_physical32": null,
     "legacy_CFD": "separate",
     "whole_PAPER003004_complete": false
-  }
+  },
+  "source_framing_review": {
+    "status": "no blocking finding within documented source read scope",
+    "numerical_audit": false,
+    "current_publication_reviewed_by_MainSAM": false,
+    "CFD_pairing_admitted": false
+  },
+  "optimizer_policy_scope": "A/B/C differ in optimization policy; same declared SAM model and coefficient definitions, not three thermal/friction forms; P6/localized comparison remains separate"
 }
