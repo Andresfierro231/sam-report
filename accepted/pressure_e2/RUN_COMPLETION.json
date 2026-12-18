@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE_CONDITIONAL_STATIC_DIAGNOSTIC",
+  "exit_code": 0,
+  "elapsed_s": 22.6889260359967,
+  "result_sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+  "result_bytes": 930088,
+  "physical_validation": false
+}

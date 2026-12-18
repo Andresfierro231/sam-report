@@ -1869,5 +1869,32 @@
   "scope_note": "Original entries preserve legacy/reference identities; accepted primary input/result copies are separately pinned, not substituted by coefficient equality",
   "additional_native_accounting_source_index": "data/NATIVE_ACCOUNTING_IMPORT.json",
   "bounded_framing_and_optimizer_scope_sources": "data/FRAMING_SCOPE_IMPORT.json",
-  "failed_wall_receiving_and_pressure_source_boundary": "data/WALL_RECEIVING_IMPORT.json"
+  "failed_wall_receiving_and_pressure_source_boundary": "data/WALL_RECEIVING_IMPORT.json",
+  "conditional_archived_static_pressure_source_index": "data/PRESSURE_E2_IMPORT.json",
+  "additional_pressure_interpretation_receiving": {
+    "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_INTERPRETATION_RECEIVING.json",
+    "copy": "accepted/pressure_e2/SAM_PRESSURE_INTERPRETATION_RECEIVING.json",
+    "sha256": "618aa8ec55468ff56a18854e5d04a25bd0a760ba00c23750f47212c92cea8f3d",
+    "bytes": 3985
+  },
+  "preferred_pressure_context_sources": [
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/CASE_CONTEXT_CORRECTED.md",
+      "copy": "accepted/pressure_e2/CASE_CONTEXT_CORRECTED.md",
+      "sha256": "63c24f4350cdc12d0414f97a6cd1f119f53d161a8e5965753bba0701fba25b50",
+      "bytes": 173476
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/MAPPING_DISPOSITION.json",
+      "copy": "accepted/pressure_e2/MAPPING_DISPOSITION.json",
+      "sha256": "3c3ddf2d286755e34186de7b4781d0f428ac7a472d73583f0083ca1c82d9755b",
+      "bytes": 67250
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/PRESSURE_E2_CONTEXT_CORRECTION_VERIFICATION.json",
+      "copy": "accepted/pressure_e2/PRESSURE_E2_CONTEXT_CORRECTION_VERIFICATION.json",
+      "sha256": "24f65eef23e65f5184d36c8f542e74b09c4680e1aa42c3194fc2f69203da3f31",
+      "bytes": 1472
+    }
+  ]
 }

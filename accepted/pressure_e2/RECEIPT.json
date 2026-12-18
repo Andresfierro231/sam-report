@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETE_LITERAL_TEN_ROW_TRANSCRIPTION_AND_BOUNDED_INTERPRETATION",
+  "source_result": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01/RESULT.json",
+    "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+    "bytes": 930088
+  },
+  "source_review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/pressure_execution_02_actual/INDEPENDENT_ACTUAL_REVIEW.json",
+    "sha256": "50d90e6cb7406226a8afbb8a74803c458e945d9f0028f94055db9f3e53d657c0",
+    "bytes": 26360
+  },
+  "model_context": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md",
+    "sha256": "ac06ae78ba4c93018bbdc3edbfbde697af2c2985e59d4c70a1732f977256cdcd",
+    "bytes": 168869
+  },
+  "snapshot_context": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/CASE_AND_SNAPSHOT_CONTEXT.json",
+    "sha256": "b2ddba33934ec660c576888d04bd30a8b896acba959567398cb5b3de627793d8",
+    "bytes": 660586
+  },
+  "source_acceptance_sha256": "e55ba97a165093fe148c8bb2c068feb205840adb59be258a9b66a0cb457e0f0d",
+  "ten_row_literal_transcription": "PASS exact row identities and copied field equality; numeric tokens copied without rounding. No pressure arithmetic or independent numerical accuracy check.",
+  "local_authored_link_check": {
+    "status": "PASS",
+    "files": [
+      "CASE_CONTEXT.md",
+      "COPIED_RESULTS.json",
+      "ACCEPTED_RESULT_BYTES.json",
+      "ISSUED_CASE_AND_SNAPSHOT_CONTEXT.json"
+    ],
+    "depth": "Only own packet file links checked. Underlying case/input/CLI/CFD references copied from accepted context; not reopened or statted."
+  },
+  "full_case_input_context_before_values": true,
+  "copied_result_sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+  "statistics_ratios_scores_grades_added": false,
+  "tests_newruns_calls_or_runtime_actions": 0,
+  "route_amendment": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_e2_interpretation_v1/PATH_AMENDMENT.json",
+  "e2_be3e_consumed_allowance_closed": true,
+  "wall_strict_HOLD": true,
+  "wall_policy": null,
+  "wall_cause": null,
+  "wall_retry": false,
+  "PAPER004": "OPEN"
+}

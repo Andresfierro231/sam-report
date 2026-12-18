@@ -1,0 +1,47 @@
+{
+  "source_read_order": [
+    "MainSAM acceptance/receiving",
+    "model/BC/as-run input context",
+    "per-case archived/native context",
+    "full independent review disposition",
+    "exact accepted RESULT bytes"
+  ],
+  "sources": {
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_ACTUAL_ACCEPTANCE.json": {
+      "sha256": "e55ba97a165093fe148c8bb2c068feb205840adb59be258a9b66a0cb457e0f0d",
+      "bytes": 5490
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/ACTUAL_RECEIVING.json": {
+      "sha256": "8f05a37fdcef88fdb3128173e37c9195bededf7c33c46a2b04e71a14890f6af3",
+      "bytes": 7888
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md": {
+      "sha256": "ac06ae78ba4c93018bbdc3edbfbde697af2c2985e59d4c70a1732f977256cdcd",
+      "bytes": 168869
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/CASE_AND_SNAPSHOT_CONTEXT.json": {
+      "sha256": "b2ddba33934ec660c576888d04bd30a8b896acba959567398cb5b3de627793d8",
+      "bytes": 660586
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/pressure_execution_02_actual/INDEPENDENT_ACTUAL_REVIEW.json": {
+      "sha256": "50d90e6cb7406226a8afbb8a74803c458e945d9f0028f94055db9f3e53d657c0",
+      "bytes": 26360
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01/RESULT.json": {
+      "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+      "bytes": 930088
+    }
+  },
+  "result_copy_byte_hash_equal": true,
+  "context_copy_byte_hash_equal": true,
+  "copied_value_fields_per_row": [
+    "native_static_pressure_Pa/upper_minus_lower_Pa",
+    "archived_static_pressure_Pa/upper_minus_lower_Pa",
+    "conditional_signed_model_minus_reference_delta_Pa"
+  ],
+  "rows": 10,
+  "thirty_archive_views_not_duplicated": true,
+  "shared_six_assessment_once": true,
+  "underlying_native_CFD_profile_raw_log_or_property_reads": 0,
+  "arithmetic_replay_or_statistics": false
+}

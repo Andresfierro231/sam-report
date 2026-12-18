@@ -1402,3 +1402,9 @@ S229 is an immutable earlier source-note snapshot. Its living original has since
 ## Failed wall receiving and pressure source boundary
 
 [data/WALL_RECEIVING_IMPORT.json](data/WALL_RECEIVING_IMPORT.json) registers 13 exact named metadata records with original absolute paths, local copies, bytes and SHA-256. [WALL_RECEIVING_STATUS.md](WALL_RECEIVING_STATUS.md) supplies case/input routes before the receiving outcome. Copies retain original headers/statuses and failed evidence. The source freeze, plan, review, release, dispatch, terminal, failure, independent receiving, coordinate trace, endpoint disposition and pressure source review authorize no new calculation or retry. Scalar results and literal native accounting remain separate.
+
+## Conditional archived static-pressure diagnostic
+
+[data/PRESSURE_E2_IMPORT.json](data/PRESSURE_E2_IMPORT.json) preserves the original author's frozen interpretation/context, exact copied result, independent actual review, MainSAM acceptance and named source/plan/release/execution custody. [PRESSURE_CASE_AND_SNAPSHOTS.md](PRESSURE_CASE_AND_SNAPSHOTS.md) gives the reader-facing case/BC/input and distinct archived reference context before the copied ten-row table in [PRESSURE_E2_DIAGNOSTIC.md](PRESSURE_E2_DIAGNOSTIC.md). Original snapshots and failure history remain immutable; no underlying profile/field/log reads, pressure arithmetic, new score or runtime.
+
+Additional MainSAM interpretation receiving is preserved at [accepted/pressure_e2/SAM_PRESSURE_INTERPRETATION_RECEIVING.json](accepted/pressure_e2/SAM_PRESSURE_INTERPRETATION_RECEIVING.json), exact SHA256618aa8ec55468ff56a18854e5d04a25bd0a760ba00c23750f47212c92cea8f3d. It predates the preferred additive corrected context; both receipts and the original frozen records remain distinct in data/PRESSURE_E2_IMPORT.json.

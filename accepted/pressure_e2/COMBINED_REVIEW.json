@@ -1,0 +1,173 @@
+{
+  "status": "ACCEPTED_EXACT_PRESSURE_SOURCE_AND_PLAN",
+  "verdict": "ACCEPTED_WITH_QUALIFICATIONS",
+  "utc": "2026-12-18T10:09:22.652983+00:00",
+  "reviewer": {
+    "identity": "/root/paper_ops/contract_sources",
+    "thread": "01a28789-7ab7-7ba3-b2f0-bc5f73475b71",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independence": "Same original reviewer; additive final binding only, not source/plan/caller author"
+  },
+  "plan": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_runtime_plan_v3/RUNTIME_PLAN.json",
+    "sha256": "b28bc453314e30b76e32da4ffe4934e66df3ec3efcd6905bbeeaedca5c3b8a96"
+  },
+  "source_freeze": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/SOURCE_FREEZE.json",
+    "sha256": "376ce99000c4b661190dce28f3c7c270d3669acd2c1f565ae826ef8bbc8448a5"
+  },
+  "source_closure_sha256": "95e627ff014c534b3f544d6b365e3e961efa6b354aaa5cf6e3defac30db9af5b",
+  "source_closure": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/SOURCE_CLOSURE.json",
+    "sha256": "95e627ff014c534b3f544d6b365e3e961efa6b354aaa5cf6e3defac30db9af5b"
+  },
+  "source_admission": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/SOURCE_ADMISSION.json",
+    "sha256": "4bb4cc30d8dec02380946e5433c14c5b5e5151655166c08866acc7256bdb7701"
+  },
+  "type_schema": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/TYPE_SCHEMA.json",
+    "sha256": "a45a498661d4b863cdc8180c523dea652b2433711f9cf9983d11e554c3551c03"
+  },
+  "API": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/API.md",
+    "sha256": "4e720f04da24e05cfd02c44d4ad3a871bf08804a91db7bb4bda20eacfad3aa4f"
+  },
+  "code": {
+    "consumer.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/consumer.py",
+      "sha256": "22ea10f7009f8c651b1c77f1112e8f6359388cc82e15c0948d35d1d2f1275f9a"
+    },
+    "operators.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/operators.py",
+      "sha256": "bdb584e56ef625d2778518dbdec1dd3472e18a2977f97c22cb221cefa7e98691"
+    }
+  },
+  "caller": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/invoke_api.py",
+    "sha256": "6437f2663297da14e1362523d24bc60d8f52473068d3d752899f87acce78491e"
+  },
+  "MainSAM_new_e2_caller_admission": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/CALLER_ADMISSION.json",
+    "sha256": "3faee566beaa1e6f49f4eb2073bd56efd243b91d797b07836861de4b33191928"
+  },
+  "new_e2_preparation": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/PREPARATION.json",
+    "sha256": "3074b82f45593bc4a0919492aa502f6e0b9e77c8ddbf22cf17e8d9a997c3c6cb"
+  },
+  "retained_startup_controls": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_01/CALLER_CONTROLS.json",
+    "sha256": "f97086f6d814f7f8dc8239452c9221a676ae21d3737356f074451defb5b0e4fd"
+  },
+  "retained_startup_control_source": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_01/check_invoke_api.py",
+    "sha256": "8ff6cb134ff9d7be192e661f8898d5399785504cefcc8013e7c3e0d70f4d6ee1"
+  },
+  "plan_packet_freeze": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_runtime_plan_v3/SOURCE_FREEZE.json",
+    "sha256": "9ce7e09867d443ff99cfeb192717d61a7c7fdd5f1694c6bc55427bd81c9c2eb7"
+  },
+  "plan_packet_completion": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_runtime_plan_v3/COMPLETION.json",
+    "sha256": "381a5753017b39db3ccea607c7c3b11e9312169e6f2cd995e8a914cbe3a315ee",
+    "bytes": 1265
+  },
+  "immutable_source_review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/SOURCE_REVIEW.json",
+    "sha256": "af3a6b459b9852f8075e65f396ee12f6da581100da8b4360bceaeda0268108e8",
+    "bytes": 15432
+  },
+  "scope": "ExactV6 typed-source/API/typeSchema/admission + exactplan3 + specific new execution02 caller/admission/preparation metadata composition. No actual runtime permission, response admission or physical validation.",
+  "findings": [],
+  "required_fixes": [],
+  "resolved_finding": {
+    "id": "PRESSURE5-CONTROL-CONTENT-TYPE-001",
+    "disposition": "Resolved in separateV6 source by exact explicit content roles. Prior accepted review and failed actual attempt remain immutable historical evidence, with prior fixture coverage miss retained."
+  },
+  "metadata_checks": {
+    "evidence": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/FINAL_PLAN_CHECKS.json",
+      "sha256": "f214f4bf7672f988800f4812abf36b7e08977bc7674ded0c823081d0db91f709",
+      "bytes": 307430
+    },
+    "exact_allowlist_entries": 457,
+    "independently_committed_hash_matches": 457,
+    "unmatched": [],
+    "payload_commitments_checked_without_payload_IO": 50,
+    "authority_reading_depth": "Every opaque hash matched accepted compact metadata/catalogs, exact frozen closure/admission/type/e2 caller authority, or original accepted completion compact commitments. Prior opaque433catalog hash verification reused without inheriting prior source correctness or runtime authority. No actual scientific body stat/read/hash.",
+    "required_dependencies": "All native/control/source/module/case/intent/archive refs and dynamic original exporter/preparer/command-provenance/method/prior-archive/state/seed references present; retained commitment/identity roles and nonexpanding caps checked.",
+    "type_association": "All seven exact original path/hash refs mandatory. Frozen admission typed records equal TYPE_SCHEMA; plan role/content_role annotations match six STRICT_JSON_CONTROL entries and index5 INERT_PRODUCER_SOURCE_BYTES. Exact ca315 producer is in reviewed closure, outside executable module refs.",
+    "actual_gates_remain_future": "All ten original current SAM case/input/completion/process/cleanup/six-reduced/source/reconstruction/corrected4a9 producer association/finite alias shape/coordinate order/strict two-cut support gates must pass before archived response scalars. Source preparation is not an actual pass of those gates.",
+    "unknown_sizes": "Unknown actual sizes remain NULL. Per-file/cache/aggregate caps are resource bounds, not observed sizes, size fits or mandatory measured-size fields."
+  },
+  "composition": {
+    "status": "ACCEPTED_WITH_QUALIFICATIONS",
+    "consumer_sha256": "22ea10f7009f8c651b1c77f1112e8f6359388cc82e15c0948d35d1d2f1275f9a",
+    "runner_sha256": "6437f2663297da14e1362523d24bc60d8f52473068d3d752899f87acce78491e",
+    "e2_caller_admission_sha256": "3faee566beaa1e6f49f4eb2073bd56efd243b91d797b07836861de4b33191928",
+    "type_schema_sha256": "a45a498661d4b863cdc8180c523dea652b2433711f9cf9983d11e554c3551c03",
+    "runtime_schema_literal": "trident.pressure.linked.runtime.plan.v4",
+    "physical_namespaces": "V6 typed-control source; plan bundleV3; specific execution02 caller. Unchanged runtime schema literalv4 is correct.",
+    "documented_caller_semantics": "Exact-source-byte authentication <=1MiB; compile cached consumer source with original __file__ and non-main namespace, then documented execute(plan_ref,release_ref,synthetic=False). This does not compile/import/execute the ca315 producer source.",
+    "typed_source_semantics": "Six controls strictly parsed by unchanged Reader.control/strict_json; only known exact producer read as inert bytes under unchanged hash/budget/first-late checks. No extension/content guessing, generic JSON-error skip, permissive parser or lost authority.",
+    "IO_bounds": {
+      "consumer_transaction_read_bytes_max": 268435456,
+      "consumer_cache_bytes_max": 134217728,
+      "per_file_bytes_max": 33554432,
+      "trusted_startup_source_bytes_max": 1048576,
+      "startup_separate_from_consumer_transaction": true,
+      "whole_process_IO_claim": false
+    },
+    "planned_argv": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_runtime_plan_v3/PLANNED_ARGV.json",
+      "sha256": "b85457a0808f34385074a92731e1bb1ef944bbb110c2df7022146ee6018d8e7f",
+      "bytes": 3477
+    },
+    "exact_source_plan_caller_and_release_namespace_checked": true,
+    "release_hash": null,
+    "timeout_s": null,
+    "final_runtime_resource_authority": "Unselected/unissued; proposed1CPU/512MiB is not actual admission. Fresh MainSAM proof/allowance/context/dated release required.",
+    "proposed_nonce": "paper004-primary-pressure-v6-20261218-01",
+    "proposed_output_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs",
+    "nonce_state_depth": "Exact proposed nonce from frozen plan. Metadata packet records unclaimed/unpreflighted. Reviewer did not inspect output/once filesystem state or claim/reserve anything; fresh dispatch-state proof remains MainSAM.",
+    "consumer_review_interface": "Top-level status, exact two-key plan/source_freeze and source_closure_sha256 match unchanged consumer review guard. This is a source/plan composition gate, not release authority."
+  },
+  "reused_independent_evidence": {
+    "source_phase_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/SOURCE_REVIEW.json",
+      "sha256": "af3a6b459b9852f8075e65f396ee12f6da581100da8b4360bceaeda0268108e8",
+      "bytes": 15432
+    },
+    "focused_mixed_type_controls": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/MIXED_TYPE_INDEPENDENT.json",
+      "sha256": "6abc9e6f51448c35e13f1a9f8ab8176df34537c47ab47a0e9e677dd13f3cd39d",
+      "bytes": 3573
+    },
+    "source_phase_control_count": 19,
+    "delta_check": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/DELTA_CHECKS.json",
+      "sha256": "08a23f8a9c044e5e70d29fb04f7e2b0a39673b915f7829172b18b6619a03f5e6",
+      "bytes": 389
+    },
+    "no_controls_replayed_in_additive_phase": true,
+    "fixture_limit": "Full constructed transaction retains disclosed metadata-membership/export/source-reconstruction stand-ins; real typed helper/Reader/transaction/native compact acceptance/pressure paths exercised. Inert Python text in.json filename and execution trap address content-type fidelity. No claim of actual native reconstruction or physical proof.",
+    "caller_controls": "Original four startup controls/source retained and inspected previously; not rerun.",
+    "builder_rebuild": "Author reports byte-identical metadata rebuild; reviewer independently checked frozen artifacts/commitments statically, did not rerun builder."
+  },
+  "qualifications": [
+    "This exact source/type/plan/caller acceptance does not authorize an actual attempt. Separate MainSAM selection, fresh context/resource/no-duplicate proof, allowance and dated single-invocation release/timeout/exact release-hash argv remain mandatory. No query/preflight/reservation/nonce/allowance/release action occurred here.",
+    "Specific execution02 caller/admission/preparation required. All old execution01 admissions, e1 and a924 are historical/spent and confer no new attempt; unused source nonce is not extra authority.",
+    "Prior actual last path remains NULL; source-order association is not a runtime IO trace. Pre-source-claim errors are preserved by caller/outer records, not promised source FAILURE.json; source-owned failure publication applies only inside later postclaim try.",
+    "Current4seed/6current cases,3freeze/shared-six ancestry remain separate from archived CFD snapshots. Salt3 historical code authority and direct case-binding/mesh NULLs remain; no later-version substitution or current-primary CFD equivalence.",
+    "Original P1/staticPa/upper-minus-lower sign and conditional signed model-minus-reference Pa only. Preserve own unequal areas/volumes, instantaneous snapshot/temporal/steady/storage/datum, observer unit/native-build/physical/turbulence/full32 and irreversible-loss limitations. No fitted offset, target/score/grade/ratio/percentage, rescale, globalK or clipped-budget change.",
+    "Wall strict HOLD/gate unchanged, policy/cause NULL, no retry. Earlier reviews, corrections, accepted evidence and failed invocation remain untouched.",
+    "Unknown payload sizes and fixed caps do not guarantee future budget compliance or success; real runtime must reject size/hash/role/support/authority failures. No actual response result or whole PAPER004 completion is established."
+  ],
+  "runtime_release": false,
+  "actual_response_admission": false,
+  "whole_PAPER004_complete": false,
+  "actual_scientific_payload_reads_stats_hashes": 0,
+  "actual_producer_compile_import_execution_consumer_native_CFD_property_receiver_exporter_calls": 0,
+  "tests_replayed_in_additive_phase": 0
+}

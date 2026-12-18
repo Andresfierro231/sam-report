@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-18T10:31:48.192460+00:00",
+  "owner": "/root/paper_ops",
+  "status": "ADDITIVE_ALL_TEN_EXPLICIT_IDENTITY_CONTEXT_MAPPING_VERIFIED",
+  "corrected_context": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/CASE_CONTEXT_CORRECTED.md",
+    "sha256": "63c24f4350cdc12d0414f97a6cd1f119f53d161a8e5965753bba0701fba25b50"
+  },
+  "disposition": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/context_mapping_correction_01/MAPPING_DISPOSITION.json",
+    "sha256": "3c3ddf2d286755e34186de7b4781d0f428ac7a472d73583f0083ca1c82d9755b"
+  },
+  "checked_case_ids": 10,
+  "corrected_only": [
+    "salt_2",
+    "salt_3"
+  ],
+  "other_eight_confirmed": true,
+  "explicit_case_id_joins_and_corrected_text_snapshot_result_pointers_match": true,
+  "Salt3_NULLs_preserved": true,
+  "original_context_interpretation_table_bytes_preserved": true,
+  "pressure_values_or_arithmetic_changed": false,
+  "underlying_payload_access": false,
+  "unresolved": [],
+  "lease_released": true,
+  "writer_ack": "pending"
+}

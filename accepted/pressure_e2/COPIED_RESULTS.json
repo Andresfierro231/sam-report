@@ -1,0 +1,309 @@
+{
+  "status": "LITERAL_TRANSCRIPTION_ACCEPTED_ISSUED_DIFFERENCES_ONLY",
+  "case_context_read_first": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/CASE_CONTEXT.md",
+    "sha256": "6c687093b614e5e3cff709dfb890927b7ae0c8df3a7e5ee6ac031e711d4a2cf4",
+    "bytes": 162660
+  },
+  "source_result": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01/RESULT.json",
+    "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+    "bytes": 930088
+  },
+  "source_acceptance": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRESSURE_ACTUAL_ACCEPTANCE.json",
+    "sha256": "e55ba97a165093fe148c8bb2c068feb205840adb59be258a9b66a0cb457e0f0d"
+  },
+  "source_independent_review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/pressure_execution_02_actual/INDEPENDENT_ACTUAL_REVIEW.json",
+    "sha256": "50d90e6cb7406226a8afbb8a74803c458e945d9f0028f94055db9f3e53d657c0",
+    "bytes": 26360
+  },
+  "unique_actual_cases": 10,
+  "archive_lane_views": 30,
+  "shared_six_execution_assessments": 1,
+  "rows": [
+    {
+      "case_id": "salt_1",
+      "role": "training",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5906.937763158538,
+        "archived_upper_minus_lower_Pa": -5900.390214300893,
+        "issued_signed_model_minus_reference_delta_Pa": -6.54754885764487
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5906.937763158538",
+        "archived_upper_minus_lower_Pa": "-5900.390214300893",
+        "issued_signed_model_minus_reference_delta_Pa": "-6.54754885764487"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/0/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/0/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/0/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/0/case_context_before_values",
+      "archive_context_pointer": "/cases/0/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "7884",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt_2",
+      "role": "training",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5844.37503533141,
+        "archived_upper_minus_lower_Pa": -5855.922017088204,
+        "issued_signed_model_minus_reference_delta_Pa": 11.546981756793684
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5844.37503533141",
+        "archived_upper_minus_lower_Pa": "-5855.922017088204",
+        "issued_signed_model_minus_reference_delta_Pa": "11.546981756793684"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/1/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/1/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/1/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/1/case_context_before_values",
+      "archive_context_pointer": "/cases/1/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "7915",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt_3",
+      "role": "training",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5814.097220785901,
+        "archived_upper_minus_lower_Pa": -5826.13244895324,
+        "issued_signed_model_minus_reference_delta_Pa": 12.035228167338573
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5814.097220785901",
+        "archived_upper_minus_lower_Pa": "-5826.13244895324",
+        "issued_signed_model_minus_reference_delta_Pa": "12.035228167338573"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/2/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/2/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/2/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/2/case_context_before_values",
+      "archive_context_pointer": "/cases/2/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "7618",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt_4",
+      "role": "training",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5779.09064445713,
+        "archived_upper_minus_lower_Pa": -5791.4319065670925,
+        "issued_signed_model_minus_reference_delta_Pa": 12.341262109962372
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5779.09064445713",
+        "archived_upper_minus_lower_Pa": "-5791.4319065670925",
+        "issued_signed_model_minus_reference_delta_Pa": "12.341262109962372"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/3/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/3/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/3/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/3/case_context_before_values",
+      "archive_context_pointer": "/cases/3/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "10000",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt2_lo5q",
+      "role": "retrospective",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5855.976378629595,
+        "archived_upper_minus_lower_Pa": -5861.4044234381745,
+        "issued_signed_model_minus_reference_delta_Pa": 5.428044808579216
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5855.976378629595",
+        "archived_upper_minus_lower_Pa": "-5861.4044234381745",
+        "issued_signed_model_minus_reference_delta_Pa": "5.428044808579216"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/4/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/4/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/4/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/4/case_context_before_values",
+      "archive_context_pointer": "/cases/4/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "10275",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt2_hi5q",
+      "role": "retrospective",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5832.950417674045,
+        "archived_upper_minus_lower_Pa": -5851.10498082962,
+        "issued_signed_model_minus_reference_delta_Pa": 18.154563155575488
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5832.950417674045",
+        "archived_upper_minus_lower_Pa": "-5851.10498082962",
+        "issued_signed_model_minus_reference_delta_Pa": "18.154563155575488"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/5/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/5/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/5/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/5/case_context_before_values",
+      "archive_context_pointer": "/cases/5/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "9780",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt2_lo10q",
+      "role": "retrospective",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5867.764862605589,
+        "archived_upper_minus_lower_Pa": -5871.582538477784,
+        "issued_signed_model_minus_reference_delta_Pa": 3.817675872194741
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5867.764862605589",
+        "archived_upper_minus_lower_Pa": "-5871.582538477784",
+        "issued_signed_model_minus_reference_delta_Pa": "3.817675872194741"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/6/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/6/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/6/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/6/case_context_before_values",
+      "archive_context_pointer": "/cases/6/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "14805",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt2_hi10q",
+      "role": "retrospective",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5821.6938040881505,
+        "archived_upper_minus_lower_Pa": -5837.255268565326,
+        "issued_signed_model_minus_reference_delta_Pa": 15.561464477175832
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5821.6938040881505",
+        "archived_upper_minus_lower_Pa": "-5837.255268565326",
+        "issued_signed_model_minus_reference_delta_Pa": "15.561464477175832"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/7/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/7/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/7/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/7/case_context_before_values",
+      "archive_context_pointer": "/cases/7/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "13765",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt4_lo10q",
+      "role": "retrospective",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5806.972953577293,
+        "archived_upper_minus_lower_Pa": -5813.562468937035,
+        "issued_signed_model_minus_reference_delta_Pa": 6.589515359742109
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5806.972953577293",
+        "archived_upper_minus_lower_Pa": "-5813.562468937035",
+        "issued_signed_model_minus_reference_delta_Pa": "6.589515359742109"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/8/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/8/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/8/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/8/case_context_before_values",
+      "archive_context_pointer": "/cases/8/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "15390",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    },
+    {
+      "case_id": "salt4_hi10q",
+      "role": "retrospective",
+      "issued_values": {
+        "native_upper_minus_lower_Pa": -5752.158233966446,
+        "archived_upper_minus_lower_Pa": -5770.026643439897,
+        "issued_signed_model_minus_reference_delta_Pa": 17.86840947345172
+      },
+      "literal_issued_numeric_tokens": {
+        "native_upper_minus_lower_Pa": "-5752.158233966446",
+        "archived_upper_minus_lower_Pa": "-5770.026643439897",
+        "issued_signed_model_minus_reference_delta_Pa": "17.86840947345172"
+      },
+      "source_field_pointers": {
+        "native_upper_minus_lower_Pa": "/cases/9/native_static_pressure_Pa/upper_minus_lower_Pa",
+        "archived_upper_minus_lower_Pa": "/cases/9/archived_static_pressure_Pa/upper_minus_lower_Pa",
+        "issued_signed_model_minus_reference_delta_Pa": "/cases/9/conditional_signed_model_minus_reference_delta_Pa"
+      },
+      "case_context_pointer": "/cases/9/case_context_before_values",
+      "archive_context_pointer": "/cases/9/archived_snapshot_context_before_values",
+      "archived_snapshot_label": "15650",
+      "ratio": null,
+      "percentage": null,
+      "score": null,
+      "grade": null,
+      "physical_validation": false,
+      "irreversible_loss_qualified": false
+    }
+  ],
+  "arithmetic_replayed": false,
+  "statistics_computed": false
+}

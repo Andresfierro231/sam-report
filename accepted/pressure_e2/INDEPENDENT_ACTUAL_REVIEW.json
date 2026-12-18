@@ -1,0 +1,303 @@
+{
+  "case_context_before_outcome": {
+    "model_BC_all_actual_inputs": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md",
+      "sha256": "ac06ae78ba4c93018bbdc3edbfbde697af2c2985e59d4c70a1732f977256cdcd",
+      "bytes": 168869
+    },
+    "per_case_snapshot_context": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/CASE_AND_SNAPSHOT_CONTEXT.json",
+      "sha256": "b2ddba33934ec660c576888d04bd30a8b896acba959567398cb5b3de627793d8",
+      "bytes": 660586
+    },
+    "explanation": "Existing32fluid/28coupledwall reduced model, fixed calibrated coefficients, supplied duties and original native case proofs. Saved two-cut P1 static-pressure diagnostic versus distinct archived CFD snapshots; native0/fit0/property0. Current-primary CFD equivalence and irreversible loss/physical32/steady equivalence remain false or unqualified."
+  },
+  "per_case_context_pointers": [
+    {
+      "case_id": "salt_1",
+      "context_pointer": "/current_native_case_context_before_future_values/0",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/0338f423cd5b870cf0b627ec/actual/input.i",
+        "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/0"
+    },
+    {
+      "case_id": "salt_3",
+      "context_pointer": "/current_native_case_context_before_future_values/1",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/97ac6bcb6f233ee499bb88e1/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/97ac6bcb6f233ee499bb88e1/actual/input.i",
+        "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/1"
+    },
+    {
+      "case_id": "salt_2",
+      "context_pointer": "/current_native_case_context_before_future_values/2",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/83d50f223d0efbe25c9447ed/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/83d50f223d0efbe25c9447ed/actual/input.i",
+        "sha256": "9adfa8600cbe6b840153910c92f99492b2a4674e837a53225ff69e83678e45f9"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/2"
+    },
+    {
+      "case_id": "salt_4",
+      "context_pointer": "/current_native_case_context_before_future_values/3",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/ccb3a126b43f8e005ecfb3a5/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/execution/training_current_node_02_feasible/study/source_92846f65411d0bf2/evaluations/ccb3a126b43f8e005ecfb3a5/actual/input.i",
+        "sha256": "23bae6f1f6b9af60720f860fc00817401cc5ca12014d501bb70f1de6473b7ca6"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/3"
+    },
+    {
+      "case_id": "salt2_lo5q",
+      "context_pointer": "/current_native_case_context_before_future_values/4",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/input.i",
+        "sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/4"
+    },
+    {
+      "case_id": "salt2_hi5q",
+      "context_pointer": "/current_native_case_context_before_future_values/5",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/input.i",
+        "sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/5"
+    },
+    {
+      "case_id": "salt2_lo10q",
+      "context_pointer": "/current_native_case_context_before_future_values/6",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/input.i",
+        "sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/6"
+    },
+    {
+      "case_id": "salt2_hi10q",
+      "context_pointer": "/current_native_case_context_before_future_values/7",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/input.i",
+        "sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/7"
+    },
+    {
+      "case_id": "salt4_lo10q",
+      "context_pointer": "/current_native_case_context_before_future_values/8",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/input.i",
+        "sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/8"
+    },
+    {
+      "case_id": "salt4_hi10q",
+      "context_pointer": "/current_native_case_context_before_future_values/9",
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/CASE_RECORD.md",
+      "executed_input": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/input.i",
+        "sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132"
+      },
+      "archive_context_pointer": "/archived_CFD_snapshot_context_before_future_values/9"
+    }
+  ],
+  "status": "ACCEPTED_COPIED_CONDITIONAL_ARCHIVED_STATIC_PRESSURE_RESULT_WITH_LIMITS",
+  "utc": "2026-12-18T10:20:28.176790+00:00",
+  "reviewer": {
+    "CODEX_THREAD_ID": "01a28789-7ab7-7ba3-b2f0-bc5f73475b71",
+    "canonical_identity": "/root/paper_ops/contract_sources",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "host": "c318-018.ls6.tacc.utexas.edu",
+    "job": "3691105",
+    "step": "3"
+  },
+  "receiving": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/ACTUAL_RECEIVING.json",
+    "sha256": "8f05a37fdcef88fdb3128173e37c9195bededf7c33c46a2b04e71a14890f6af3"
+  },
+  "exact_named_pins": {
+    "source_freeze": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/SOURCE_FREEZE.json",
+      "sha256": "376ce99000c4b661190dce28f3c7c270d3669acd2c1f565ae826ef8bbc8448a5",
+      "bytes": 5808
+    },
+    "plan": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_runtime_plan_v3/RUNTIME_PLAN.json",
+      "sha256": "b28bc453314e30b76e32da4ffe4934e66df3ec3efcd6905bbeeaedca5c3b8a96",
+      "bytes": 833169
+    },
+    "combined_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/FINAL_COMBINED_REVIEW.json",
+      "sha256": "bee221df03decc090ddf403b642d70dd04aadf11c7dad75c1a26cbbc3bf1cd92"
+    },
+    "release": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_authorizations/RELEASE.json",
+      "sha256": "be3e968fda79b07e6f798e88f71011ae9fa79f317a83fc4d73d611f3968d7b35"
+    },
+    "dispatch": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/DISPATCH.json",
+      "sha256": "82823fcd8442709451bb7d0f478cfcd9979527d6a22494f22650ca0837b9b6c4",
+      "bytes": 5643
+    },
+    "start": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/STARTED.json",
+      "sha256": "b97eb63ccb3980299f476bfaa4dd25dad5471525139bb05262684854997b2e09",
+      "bytes": 549
+    },
+    "terminal": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/TERMINAL.json",
+      "sha256": "cb50928c24ba95c3478bc55bb636dfc3fca807f7f40e0656c5e1774a670a0507",
+      "bytes": 1923
+    },
+    "completion": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01/COMPLETION.json",
+      "sha256": "ab054e47ebeb371ad4bfc44b61cc65696ce17aa12303eec9ce2b6ca441e120db",
+      "bytes": 253
+    },
+    "result": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01/RESULT.json",
+      "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+      "bytes": 930088
+    }
+  },
+  "mismatches": [],
+  "required_fixes": [],
+  "copy_and_metadata_findings": {
+    "all_nine_named_record_hashes_verified": true,
+    "result_bytes": 930088,
+    "cross_pinned_source_plan_review_release_dispatch_start_terminal_completion_result": "MATCH",
+    "source_closure": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/SOURCE_CLOSURE.json",
+      "sha256": "95e627ff014c534b3f544d6b365e3e961efa6b354aaa5cf6e3defac30db9af5b"
+    },
+    "source_admission": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/SOURCE_ADMISSION.json",
+      "sha256": "4bb4cc30d8dec02380946e5433c14c5b5e5151655166c08866acc7256bdb7701"
+    },
+    "type_schema": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/TYPE_SCHEMA.json",
+      "sha256": "a45a498661d4b863cdc8180c523dea652b2433711f9cf9983d11e554c3551c03"
+    },
+    "caller": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/invoke_api.py",
+      "sha256": "6437f2663297da14e1362523d24bc60d8f52473068d3d752899f87acce78491e",
+      "bytes": 2716
+    },
+    "caller_admission": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/CALLER_ADMISSION.json",
+      "sha256": "3faee566beaa1e6f49f4eb2073bd56efd243b91d797b07836861de4b33191928"
+    },
+    "caller_reference_projection": "Identical path/hash. Frozen plan also retains descriptive bytes2716; this extra metadata is not a caller mismatch.",
+    "literal_plan_schema": "trident.pressure.linked.runtime.plan.v4",
+    "once_nonce": "paper004-primary-pressure-v6-20261218-01",
+    "output_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_outputs/paper004-primary-pressure-v6-20261218-01",
+    "unique_actual_case_rows": 10,
+    "archive_lane_views": 30,
+    "shared_six_execution_assessments": 1,
+    "all_ten_native_source_intent_case_input_completion_profile_pointer_joins": "MATCH to context/plan; original receipt case/input/completion/observables hashes agree with copied references",
+    "all_ten_archived_contexts": "Exact dictionary equality with frozen plan, including versions/source proofs/original flags/own-support metadata",
+    "shared_six_authority": "Six retrospective case contexts reference one shared assessment authority; search00/01/02 are three archive views, not thirty unique native cases.",
+    "copied_response_schema": "Native and archived upper/lower/upper-minus-lower static Pa fields; conditional signed model-minus-reference delta_Pa scalar. No arithmetic or operator replay.",
+    "ratio_percentage_score_grade": "NULL for every case",
+    "physical_validation": false,
+    "irreversible_loss_qualified": false,
+    "current_primary_CFD_equivalence": false,
+    "Salt3": "case_binding_sha256 and mesh_metadata_sha256 remain typed NULL; exact archived historical code/version retained, no inferred direct commitment or later-version substitution.",
+    "custody_record_count": 455,
+    "plan_allowlist_count": 457,
+    "reported_consumer_charged_bytes": 80618782,
+    "custody_hash_commitment_identity_role_and_recorded_size_caps": "Every recorded plan entry matches committed metadata. No underlying file stat/read/hash was performed.",
+    "extra_consumed_bootstrap_records": [
+      {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_runtime_plan_v3/RUNTIME_PLAN.json",
+        "sha256": "b28bc453314e30b76e32da4ffe4934e66df3ec3efcd6905bbeeaedca5c3b8a96",
+        "bytes": 833169
+      },
+      {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/primary_pressure_observer_v6_typed_controls/runtime_authorizations/RELEASE.json",
+        "sha256": "be3e968fda79b07e6f798e88f71011ae9fa79f317a83fc4d73d611f3968d7b35"
+      },
+      {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/primary_pressure_observer_v6_typed_controls/FINAL_COMBINED_REVIEW.json",
+        "sha256": "bee221df03decc090ddf403b642d70dd04aadf11c7dad75c1a26cbbc3bf1cd92"
+      }
+    ],
+    "unused_allowlist_paths": [
+      "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_01/CALLER_CONTROLS.json",
+      "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_01/check_invoke_api.py",
+      "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/CALLER_ADMISSION.json",
+      "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/PREPARATION.json",
+      "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/invoke_api.py"
+    ],
+    "all_seven_source_receiving_authorities": "All seven exact path/hash authorities present in result custody, including six strict JSON controls and known ca315 inert producer source. Reuses accepted typed-source review; no source execution here.",
+    "IO_boundary": "Reported80618782 bytes within256MiB consumer transaction;128MiB cache/32MiB per-file fixed contract. Authenticated caller startup source<=1MiB separately bounded; no whole-process IO claim.",
+    "custody_depth": "Copied guard-produced final first/late records and metadata identities, not independently reopened payload hashes, raw IO trace, producer-time certification or repeat gate evaluation."
+  },
+  "process_finality": {
+    "basis": "Named STARTED/TERMINAL/COMPLETION and MainSAM receiving, no fresh process census",
+    "actual_context": {
+      "host": "c318-018.ls6.tacc.utexas.edu",
+      "job": "3691105",
+      "step": "0"
+    },
+    "review_context_step": "3",
+    "outer_exit": 0,
+    "consumer_exit": 0,
+    "owned_child_reaped": true,
+    "watchdog_actions": [],
+    "terminal_source_result_accepted": false,
+    "terminal_acceptance_limit": "Worker terminal did not independently promote scientific results. This receiving review accepts only the exact copied conditional artifact.",
+    "result_hash_committed_by_completion": true,
+    "attempt_accounting": {
+      "outer_attempts": 1,
+      "release_consumed": true,
+      "remaining_authorized_attempts": 0,
+      "automatic_retry": false
+    },
+    "allowance": "e2/be3e consumed/closed; no further attempt or retry authority"
+  },
+  "disposition": {
+    "accepted_scope": "Exact copied conditional current-native versus distinct archived-CFD snapshot static-pressure diagnostic artifact and record/custody linkage only.",
+    "not_established": [
+      "Independent recomputation or numerical accuracy",
+      "Physical validation, current-primary CFD equivalence, full32 or irreversible-loss qualification",
+      "Common steady/time/storage/datum support or observer-unit/native-build physical applicability",
+      "Whole PAPER004 completion, paper interpretation or further runtime"
+    ],
+    "own_support_limits": "Keep own unequal port areas/volumes, original static-Pa/P1/sign conventions, instantaneous archived snapshots and time/datum/unit-build/physical limits; no common-area normalization, offset, score or response fitting.",
+    "wall": {
+      "accepted_wall_values": false,
+      "strict_HOLD": true,
+      "policy": null,
+      "cause": null,
+      "retry": false
+    },
+    "whole_PAPER004_complete": false,
+    "retry_or_additional_dispatch": false
+  },
+  "review_access_limits": {
+    "context_read_before_result": true,
+    "underlying_scientific_payload_read_stat_hash": false,
+    "native_profile_CFD_payload_access": false,
+    "raw_logs_read": false,
+    "pressure_arithmetic_or_operator_replay": false,
+    "new_tests_or_runtime_calls": false,
+    "resource_query_preflight_allowance_nonce_release_action": false,
+    "earlier_failures_reviews_results_and_markers_mutated": false
+  },
+  "preservation": "All issued source/review/release/dispatch/result/failure/once records remain in place and unchanged. This additive review creates no new execution authority."
+}

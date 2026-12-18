@@ -1,0 +1,149 @@
+{
+  "utc": "2026-12-18T10:37:18.529699+00:00",
+  "reviewer": "writer",
+  "scope": "Sentence-by-sentence coherence of new pressure section and portable-context framing; no new scientific review or numerical audit",
+  "parent_revision": "3d729184f0866c96017cefbcdb51c8abacfcffa7",
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "opening": "The engineering question is whether the existing reduced native model and a distinct archived CFD snapshot give different static-pressure di",
+      "central_purpose": "State selected-cut question",
+      "sentence_roles": [
+        "State selected-cut question",
+        "Fix four/six exposure and shared-once count",
+        "Separate archive views from independent cases",
+        "Keep scalar/native lanes distinct",
+        "Connect prior current-primary gap to archived diagnostic"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 2,
+      "opening": "Read the [full pressure-case and archived-snapshot context](PRESSURE_CASE_AND_SNAPSHOTS.md), including the preserved comprehensive case/mode",
+      "central_purpose": "Require full case/model/BC/input/archive context before values",
+      "sentence_roles": [
+        "Require full case/model/BC/input/archive context before values",
+        "Identify actual native versus archived source custody",
+        "Apply same-author corrected case identities and Salt3NULL",
+        "Distinguish native indexes/result row locators",
+        "Preserve original freeze while qualifying transposition",
+        "Link correction verification/import history",
+        "Limit current-primary equivalence"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 3,
+      "opening": "The [accepted interpretation receiving](accepted/pressure_e2/SAM_PRESSURE_INTERPRETATION_RECEIVING.json) requires editable definitions of th",
+      "central_purpose": "Identify additional receiving authority for editable definitions",
+      "sentence_roles": [
+        "Identify additional receiving authority for editable definitions",
+        "Exclude evaluation",
+        "Define native coordinates/nodes/pressures and units",
+        "Define P1 interpolation weight before equation"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 4,
+      "opening": "For an archived ordered port $j$, $p_f^{\\mathrm{face}}$ is its originally interpolated face static pressure in Pa and $a_f$ is the positive ",
+      "central_purpose": "Define original interpolated face pressure and positive face area",
+      "sentence_roles": [
+        "Define original interpolated face pressure and positive face area",
+        "Define own pressure-area moment and area with units",
+        "Introduce archived static-pressure operator"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 5,
+      "opening": "Each port retains its own area; the ordered counterpart sides retain their original paired-side gates. The native upper/lower cuts are $s_U,",
+      "central_purpose": "Keep own areas and paired-side gates",
+      "sentence_roles": [
+        "Keep own areas and paired-side gates",
+        "Name native cuts and archived ordered ports",
+        "Define signed quantities and Pa before equation"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 6,
+      "opening": "These definitions preserve upper-minus-lower and native-minus-reference signs. They do not transform static pressure into irreversible loss,",
+      "central_purpose": "Retain two sign conventions",
+      "sentence_roles": [
+        "Retain two sign conventions",
+        "Limit pressure-to-loss/datum/performance inference",
+        "Retain literal tokens without equation evaluation"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 7,
+      "opening": "The following table transcribes the original hydraulics author's frozen interpretation and its [copied-value field pointers/tokens](accepted",
+      "central_purpose": "Identify frozen table/token source",
+      "sentence_roles": [
+        "Identify frozen table/token source",
+        "State actual review and acceptance limits",
+        "Distinguish additional interpretation receiving from later correction",
+        "Exclude arithmetic/replay/independent accuracy claims"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 8,
+      "opening": "Each `/cases/i` points to that row in the [byte-identical accepted result copy](accepted/pressure_e2/ACCEPTED_RESULT_BYTES.json). The [froze",
+      "central_purpose": "Bind result rows to exact accepted bytes",
+      "sentence_roles": [
+        "Bind result rows to exact accepted bytes",
+        "Link frozen completion/coordinator transcription check",
+        "Describe issued negative within-model signs",
+        "Describe issued discrepancy signs",
+        "Avoid performance thresholds/grades"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 9,
+      "opening": "The reference remains a distinct archived instantaneous snapshot. Own unequal areas and volumes, version differences and temporal/datum/unit",
+      "central_purpose": "Identify distinct instantaneous archive reference",
+      "sentence_roles": [
+        "Identify distinct instantaneous archive reference",
+        "Retain unequal support/version/time/datum/unit/build limits",
+        "Separate static pressure and irreversible loss/friction cause",
+        "Leave full32/enthalpy/work/storage unresolved",
+        "Keep performance ratios/grades/fit NULL or absent"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    },
+    {
+      "paragraph": 10,
+      "opening": "The successful e2 attempt and be3e release are consumed, with no remaining authorized attempt or retry. The earlier e1 control-type failure ",
+      "central_purpose": "Close consumed attempt/release allowance",
+      "sentence_roles": [
+        "Close consumed attempt/release allowance",
+        "Preserve e1 and later acceptance chronology",
+        "Keep PAPER004 open",
+        "Preserve wallHOLD/cause-policyNULL/no retry",
+        "Exclude underlying access and new runtime authority"
+      ],
+      "connection_review": "Reviewed individually: source/case terms precede claims; each sentence develops the paragraph purpose."
+    }
+  ],
+  "table_review": "Eight model/observation rows before ten copied result rows; full corrected comprehensive reader tables linked first. Exact token strings preserved, no pressure arithmetic.",
+  "equations_review": "Native editable original P1 interpolation, own-port pressure-area and upper-minus-lower/native-minus-reference static Pa definitions; all symbols/units defined before use. No operator evaluation or new scientific method.",
+  "portable_companion_review": "Uses same-author corrected full context with explicit-case-ID locator table before copied source; original omission/header language retained and qualified; known local links rewritten, unavailable source bodies represented as original absolute pointer text.",
+  "nine_questions": {
+    "ordering": "Case/model/source and operators precede result values",
+    "plain_actions": "Compare/copy/retain stated directly",
+    "terminology": "Static difference versus irreversible loss; training versus retrospective explicit",
+    "headings": "Name question/context/operators/values/limits",
+    "repetition": "Short status rows route to main explanation; no extra pressure plot/statistic",
+    "unresolved_decisions": "Scientific limits not filled with values, fits or tolerances",
+    "meaning": "Own-port area and original signs retained; datum cancellation limited within model",
+    "internal_detail": "Detailed hashes/locators in companion/source index; main source correction explained where necessary",
+    "attribution": "Same original interpretation author and MainSAM acceptance/correction history distinguished"
+  },
+  "author_comments": "All three incoming bounded inputs ACKed, including additive correction and extra receiving receipt; original freezes unchanged",
+  "new_calculation_or_field_access_or_runtime": false,
+  "author_approval_or_physical_validation_claimed": false
+}

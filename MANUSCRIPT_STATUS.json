@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-18T08:34:06.600964+00:00",
+  "as_of_utc": "2026-12-18T10:30:09.000193+00:00",
   "status": "WORKING_PAPER_ACCEPTED_SCALAR_RESULTS_INTEGRATED",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
@@ -67,5 +67,23 @@
     "scope": "ten exact named primary inventory records lack reviewed port producer/operator/payload bridge; not global absence",
     "complete_API_or_actual_comparison_accepted": false,
     "canonical_CFD_bridge": "source work pending"
+  },
+  "pressure_e2_diagnostic": {
+    "status": "Exact copied ten-case conditional static-Pa diagnostic accepted with limits",
+    "cases": 10,
+    "training": 4,
+    "retrospective": 6,
+    "shared_six_execution_assessments": 1,
+    "archived_snapshot_reference": "distinct from current-primary CFD; source/version/support limits retained",
+    "observation": "original axial P1 upper-minus-lower Pa; archived own-port pArea/positive area; issued native-minus-reference discrepancy",
+    "Salt3": "historical version, direct case-binding/mesh commitments typed NULL",
+    "calculations_percentages_scores_grades_fitting_physical_validation": false,
+    "current_primary_CFD_equivalence_or_irreversible_loss": false,
+    "e2_be3e": "consumed; allowance closed; prior e1 failure preserved",
+    "wall": "strict HOLD, cause/policy NULL, no retry",
+    "PAPER004": "OPEN",
+    "source_index": "data/PRESSURE_E2_IMPORT.json",
+    "new_run_or_backup_dispatch": false,
+    "case_context": "Same-author additive corrected context and explicit case-ID mapping preferred; original frozen source/result tokens retained"
   }
 }

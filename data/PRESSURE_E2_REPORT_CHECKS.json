@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-18T10:37:18.529699+00:00",
+  "status": "PASS_SCOPED_PRESSURE_COPY_AND_CONTEXT_INTEGRATION",
+  "exact_metadata_and_result_copy_hashes": 27,
+  "pressure_table": "Exact frozen table string and all original numeric token strings; no pressure arithmetic",
+  "case_context": "Preferred same-author correction SHA63c24f4350cd; explicit case-ID mapping and original frozen evidence preserved",
+  "additional_interpretation_receiving": "Exact618aa8ec55468ff56a18854e5d04a25bd0a760ba00c23750f47212c92cea8f3d retained; predates correction",
+  "new_pressure_case_rows": 10,
+  "native_source_vs_result_locators": "Salt3 source1/result2; Salt2 source2/result1",
+  "outside_added_section": "Only two source/status table rows revised",
+  "local_link_checks": 54,
+  "old_accepted_scalar_native_wall_inputs_and_figures": "Unchanged",
+  "editable_math": "Original operator definitions only, symbols/units defined; no evaluation",
+  "source_or_operator_replay_calculations_plots_new_runs": false,
+  "coherence_review": "editorial/PRESSURE_E2_REVIEW.json",
+  "prior_checks": "Prior issued checks retained, not re-audited",
+  "visual_inspection": false,
+  "compile": {
+    "exit_code": 0,
+    "warnings": [],
+    "actual_compiler": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+    "scope": "Compile only, no visual inspection"
+  },
+  "reproduction_note": "Existing reproduce.sh adds only portable corrected context presentation step; full reproduction/figure/verification not run for this finite update",
+  "authored_whitespace_check": "PASS; immutable accepted source documents retain original issued EOF blank lines and exact source hashes"
+}

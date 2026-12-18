@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE_ACCEPTED_COPY_INTERPRETATION_ONLY",
+  "utc": "2026-12-18T10:25:02.131037+00:00",
+  "exit_code": 0,
+  "elapsed_s_copy_reporting": 2.3667076739948243,
+  "outputs": [
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/CASE_CONTEXT.md",
+      "sha256": "6c687093b614e5e3cff709dfb890927b7ae0c8df3a7e5ee6ac031e711d4a2cf4",
+      "bytes": 162660
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/ACCEPTED_RESULT_BYTES.json",
+      "sha256": "088870d58c7a923b72b5bc812c09f13d04270d50242f6b93aed584ae8435b78d",
+      "bytes": 930088
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/ISSUED_CASE_AND_SNAPSHOT_CONTEXT.json",
+      "sha256": "b2ddba33934ec660c576888d04bd30a8b896acba959567398cb5b3de627793d8",
+      "bytes": 660586
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/COPIED_RESULTS.json",
+      "sha256": "b8aea04d67cc63ac64a6b2072e67db49c897db55d16f18ed35f9851bce1d109c",
+      "bytes": 14692
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/PAPER_INTERPRETATION.md",
+      "sha256": "ee63de0938a3ba001a0fb7921868cd54ed1972bed5b9ea3c1edbf936b4bddaa8",
+      "bytes": 7125
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/WRITING_REVIEW.json",
+      "sha256": "826b26b6df43fb6ad2cef5590ccfc4ef50900912a8d131e00ed5019a7fc522c7",
+      "bytes": 985
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/SOURCE_AND_COPY_MANIFEST.json",
+      "sha256": "28b3b139943775cf2087319c174a9ec858c3c2bf1955b35083355a102ab8cb61",
+      "bytes": 3091
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pressure_execution_02/interpretation_01/RECEIPT.json",
+      "sha256": "280956ba1325ed975b330bdceec0a7e1f43835fef326d26f996f876d8db369f2",
+      "bytes": 3130
+    }
+  ],
+  "literal_cases": 10,
+  "actual_pressure_arithmetic_or_statistics": 0,
+  "underlying_native_CFD_profile_raw_log_access": 0,
+  "native_CFD_property_calls_or_new_runtime": 0,
+  "case_first_writing_review_complete": true,
+  "writer_only_integration": true,
+  "PAPER004": "OPEN"
+}
