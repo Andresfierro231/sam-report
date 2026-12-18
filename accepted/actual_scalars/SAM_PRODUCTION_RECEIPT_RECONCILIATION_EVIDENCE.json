@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-18T06:06:08.025358+00:00",
+  "owner": "MainSAM",
+  "status": "PRESERVED_REVIEWED_RECEIPT_FOUND_NARROW_RECONCILIATION_EVIDENCE",
+  "old_reviewed_receipt": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/artifacts/349cc96b3ba05808aacefecf754828d606971ca6c37ee907d0380f637c87b8a9/COMPLETION.json",
+    "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+    "bytes": 7146
+  },
+  "current_receipt_as_observed": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+    "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+  },
+  "old_generation": "349cc96b3ba05808aacefecf754828d606971ca6c37ee907d0380f637c87b8a9",
+  "new_generation": "9f01ec08d47a63693111704b57702326f41ed5adfe04b2a0d12a8f5eb714acce",
+  "verified_equal_fields": [
+    "code",
+    "source_input_pins",
+    "tests"
+  ],
+  "changed_receipt_paths": [
+    "/checks/path",
+    "/documentation_before added_or_removed",
+    "/generation",
+    "/identity/path",
+    "/identity/sha256",
+    "/previous_completion added_or_removed",
+    "/utc",
+    "/verification_note added_or_removed"
+  ],
+  "producer_verification_note": "Original38 constructed test evidence reused: all tested core/runner/test hashes unchanged. Documentation-only clarification now states11pre-review+2review=13bindings; prior exact text preserved.",
+  "producer_documentation_before": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/documentation_history/production_v2_README.before_hash_count_clarification.md",
+    "sha256": "7f3561cb42896528916f8068214b1b677d6c27b51b2931b462e934c3feb3fcc5",
+    "bytes": 3083
+  },
+  "interpretation": "Old exact receipt bytes are preserved. Code/scientific-source-input pins/test evidence fields are identical in these two receipts. Existing reviewer can narrow reconciliation to the changed receipt/identity/documentation bindings; this is evidence, not a dispatch or claim that all mutable references already match.",
+  "no_replay": {
+    "native": 0,
+    "actual_metric": 0,
+    "core_tests": 0,
+    "source_scalar_equality": 0
+  },
+  "ownership": "Existing author/reviewer/coordinator handles final additive bindings and actual dispatch. MainSAM changed no owner code, receipt or review."
+}

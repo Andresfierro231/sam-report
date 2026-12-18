@@ -1,5 +1,7 @@
 # Source and exact input index
 
+Accepted primary scalar outputs and exact primary input/command/completion copies are indexed separately in [ACTUAL_RESULTS_IMPORT.json](data/ACTUAL_RESULTS_IMPORT.json). Read [PRIMARY_CASE_AND_INPUTS.md](PRIMARY_CASE_AND_INPUTS.md) before their discrepancies. Original absolute locations and hashes for these additions are retained in that index; the earlier entries below remain unchanged legacy/reference snapshots.
+
 Each original path is printed so the source can be located directly. Copies preserve source bytes, including historical preparation labels. Portable masks are not a newly executed case.
 
 - S001: [current_scientific_status](sources/current_scientific_status.md)

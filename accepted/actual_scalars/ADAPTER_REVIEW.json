@@ -1,0 +1,142 @@
+{
+  "status": "ACCEPTED_WITH_QUALIFICATIONS",
+  "task": "Independent adapter_v2 exact scalar-source and expected-mask review",
+  "utc": "2026-12-18T05:49:04.415379+00:00",
+  "reviewer": {
+    "identity": "/root/paper_ops/contract_sources",
+    "thread": "01a28789-7ab7-7ba3-b2f0-bc5f73475b71",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "job": "3691105",
+    "step": "3",
+    "independent_of_adapter_author": true,
+    "prior_scope": "001source assembler,006definition/core reviewer; not metrics/evaluator/adapter author"
+  },
+  "artifacts": {
+    "SOURCE_BINDING_PLAN.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/SOURCE_BINDING_PLAN.json",
+      "sha256": "5a220c14a95127b3b5671acc784367b9cd314616efda25de1d29e5ad37fa0ecc",
+      "bytes": 25746
+    },
+    "README.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/README.md",
+      "sha256": "85bba7c5cdcd4702bfb67cc4cbabb37861dc96f3d2675961edd6d83b1270871b",
+      "bytes": 4408
+    },
+    "COMPLETION.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/COMPLETION.json",
+      "sha256": "990e3940018018bb7580ce0e3342cbaaa64786725acf35120300170d13ce3fb6",
+      "bytes": 1899
+    },
+    "RECEIPT.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/RECEIPT.json",
+      "sha256": "990e3940018018bb7580ce0e3342cbaaa64786725acf35120300170d13ce3fb6",
+      "bytes": 1899
+    },
+    "CHECKS.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/CHECKS.json",
+      "sha256": "4c0093347c031b302701c4c00791a965c054d8c81d4918de71b4378c2fa72e41",
+      "bytes": 828
+    },
+    "adapter.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/adapter.py",
+      "sha256": "a4fcde929347dfe56724049230699e518a1c5f32927194a145328d67d7994e41",
+      "bytes": 17701
+    },
+    "test_adapter.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/test_adapter.py",
+      "sha256": "7bd411b984e771aaf7882700777626977b39d6f516eeacffb7b82229e0524e02",
+      "bytes": 5493
+    },
+    "DATASET.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/DATASET.json",
+      "sha256": "1d7b367be2f47b7d53dbd2a7ac310079f7fdb461dd3c64dacbcbb2edb46aceeb",
+      "bytes": 1520221
+    },
+    "EXPECTED_MASKS.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/EXPECTED_MASKS.json",
+      "sha256": "592b21c5c3aeb4fdb759736f6d85f11b9bacb222879df5ae94616e07ce88e178",
+      "bytes": 665577
+    },
+    "SOURCE_MANIFEST.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/SOURCE_MANIFEST.json",
+      "sha256": "a15505734aac3114acd6340e383dbac68be71e30a904161f0384cdeccc11d4df",
+      "bytes": 58041
+    }
+  },
+  "MainSAM_exact_source_guidance": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_ADAPTER_ELIGIBILITY_GUIDANCE.json",
+    "sha256": "243b623d626b85080279c1264db52855e73eab5ca95e8d7ab9ab0a85f53bd62b",
+    "bytes": 167091
+  },
+  "core_review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v2/REVIEW.json",
+    "sha256": "8a7feca59b83cedfd71ebce71c255d5b6706df3a136478f36b88b7aae6b5c5e3",
+    "bytes": 9176
+  },
+  "independent_checks": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/adapter_v2/CHECKS.json",
+    "sha256": "8d7aab8ebcc2871bce5e8d80cbcca5932e90ec221975bad679a70f1f3bea5501",
+    "bytes": 28990
+  },
+  "independent_check_script": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/adapter_v2/check_sources.py",
+    "sha256": "62a2e8387954086ca7384d803ac72de3cf5beebcda8c52d9f7284889bbf38328",
+    "bytes": 9923
+  },
+  "required_adapter_revisions": [],
+  "accepted_scope": [
+    "All36 original scalar records were independently joined through exact prediction/target JSON pointers, observation IDs, case IDs, original-record hashes, support/unit/operator definitions and source file byte hashes. The108 labelled rows contain exact copied scalar values; this review performed equality only, no prediction-minus-reference arithmetic.",
+    "Actual executed deck bytes match accepted input hashes. Original completion metadata and exact CLI argv bind the same actual CASE_RECORD/deck and accepted OBSERVABLES digest; original process/cleanup/reduced-model gate collection flags pass. Accepted training candidate/receipt and shared typed assessment receipt identities join. No gate pass was inferred merely from an unverified string or a newly chosen threshold.",
+    "All ten cases and the original4flow+14T training plus6flow+12T testing source records remain. Each accepted record is labelled across search_00/search_01/search_02 without changing values or source identity. Shared-six receipt ancestry is retained once; lane views are not independent executions. No legacy, alternate global mass scalar or profile interpolation substituted for the exact original prediction pointer.",
+    "The102lane-strata masks comprise8source-defined flow groups and26temperature singleton comparisons per lane. Nominal Salt2/3/4 instantaneous flow has its own three-case group, Salt1 mean its own singleton and each of six retrospective flows its own case/window stratum. Expected case/support IDs and literal positive comparison weights match MainSAM guidance.",
+    "All temperature masks are single original scalar pairs with unit comparison weight, preserving source operator/support/window and avoiding new pooled temperature summaries. Weight1 is a singleton identity under the coordinator handoff; it is not uncertainty, sampling, area, probability or a learned property.",
+    "Typed window gaps remain. No test-flow interval, stationarity criterion or duration quadrature was inferred from nearby heat checkpoints. Relative/share/residual outputs remain outside the admitted source comparison.",
+    "Row and expected-mask field schemas match the reviewed core. role=predicted denotes a solved response eligible for dimensional comparison, while observation context explicitly retains calibrated_training_comparison or conditional_retrospective_exposed_test. All current predictive masks contain only solved flow/T roles; no mixed-role expected-mask shrinkage is introduced.",
+    "SOURCE_BINDING_PLAN precedes the recorded source parse and binds the exact guidance/receipts/scalar tables. Source manifest hashes, code hashes and produced output hashes match. All11constructed controls pass; current gate joins have0unresolved entries. Accepted evaluator_v2 code remains byte-identical. The adapter producer was not rerun; constructed temporary metadata writes were confined to the review folder."
+  ],
+  "qualifications_before_actual_execution": [
+    "Acceptance covers this exact source dataset and masks only. It establishes provenance equality and source-defined comparison support, not prediction accuracy, physical validity, uncertainty coverage or independent cooler prediction.",
+    "The reviewed evaluator_v2 evaluate_fixture API rejects ACTUAL_SAVED_SOURCE_ADAPTER_NOT_EVALUATED bundles and absolute actual-source URIs. Matching its field schema is not executable actual-data API compatibility. Never relabel actual data as constructed fixtures or replace actual source URIs with fixture:// to bypass the guard.",
+    "Implement the separately commissioned minimal actual-entry API with exact dispatch/source/contract/code/mask guard while retaining reviewed mathematical validators and arithmetic; independently inspect that exact diff and production-runner composition before the existing coordinator actual-data dispatch. This is a concrete implementation task under the accepted workflow, not a new scientific gate or redundant approval.",
+    "Production composition must preserve these exact mask hashes and source/lane/shared-execution identities, report102strata without creating mixed-operator or cross-lane aggregates, retain calibrated versus retrospective labels and expected denominators, and keep unsupported diagnostic/relative/share/residual results unavailable.",
+    "No further adapter parsing or repetition of36scalar equality checks is required while the accepted dataset/mask/source bytes remain unchanged. A future changed source bundle must retain exact hash provenance rather than silently replacing this accepted version."
+  ],
+  "core_API_alignment": {
+    "typed_row_fields": "MATCH",
+    "expected_spec_fields": "MATCH",
+    "all_masks_strictly_predicted_flow_or_fluidT": true,
+    "actual_entry_available_in_reviewed_v2": false,
+    "reason": "Constructed-only dataset-kind and URI guard; production API/composition remains separate exact review."
+  },
+  "check_summary": {
+    "constructed_tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "unique_original_pointers": 36,
+    "labelled_rows": 108,
+    "mask_count": 102,
+    "flowgroups_per_lane": 8,
+    "temperature_single_pair_masks": 78,
+    "all10_cases": true,
+    "all_source_byte_hashes_match": true,
+    "declared_gate_collections_pass": true,
+    "unresolved_gate_joins": 0,
+    "core_schema_matches": true,
+    "accepted_core_unchanged": true,
+    "core_called_on_actual_values": false,
+    "actual_errors_or_metrics_computed": 0
+  },
+  "reviewer_control_note": "An initial reviewer script expected a paraphrased test-role enum; it was corrected to the exact source literal conditional_retrospective_exposed_test before final PASS. No author artifact changed.",
+  "activity": {
+    "actual_source_scalar_equality_checks": true,
+    "actual_error_or_metric_math": 0,
+    "core_calls_on_actual_values": 0,
+    "native_field_property_calls": 0,
+    "profile_interpolations": 0,
+    "adapter_producer_reruns": 0,
+    "author_edits": 0,
+    "images_viewed": 0
+  },
+  "handoff": "Receive exact adapter_v2/source masks; continue minimal actual-entry and runner-composition implementation review. Do not repeat accepted source equality work or invoke metrics before that composition and explicit coordinator dispatch."
+}

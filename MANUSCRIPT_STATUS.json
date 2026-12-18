@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-18T05:19:36.498530+00:00",
-  "status": "WORKING_PAPER_ANALYSIS_INCOMPLETE",
+  "as_of_utc": "2026-12-18T06:24:40.713557+00:00",
+  "status": "WORKING_PAPER_ACCEPTED_SCALAR_RESULTS_INTEGRATED",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
   "initial_revision_preserved": "55b7716809220428921837f6c9983bbca06ba836",
@@ -9,12 +9,10 @@
   "heat_paths": "Existing16inner/fourcap diagnostic comparison; received source-only schemas, physical32 mapping NULL",
   "performance_grades": "Raw published discrepancies and descriptive evidence statuses; no arbitrary thresholds/new scoring",
   "remaining": [
-    "PAPER001 source-definition review",
-    "PAPER003 evaluated conservative physical-section/path ledger",
-    "PAPER004 matched pressure support",
-    "PAPER005 wall/profile/path assessment",
-    "PAPER006 justified metric/criteria receiving",
-    "PAPER007 unified analysis pipeline receiving"
+    "qualified physical-section/path ledger",
+    "matched CFD pressure/local-loss assessment",
+    "wall/profile receiving and physical support",
+    "relative/uncertainty qualification where currently withheld"
   ],
   "new_observation_admission": false,
   "new_native_calls": 0,
@@ -25,5 +23,17 @@
   "writer_exclusive_checkout": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/manuscripts/sam-report",
   "Overleaf": "Superseded active target; previous source/auth evidence retained",
   "shared_test_count": "One shared six-case execution through accepted dedup receipt; not three independent tests",
-  "thermal_readiness": "Received source-only catalog; actual endpoint/profile values not received"
+  "thermal_readiness": "Received source-only catalog; actual endpoint/profile values not received",
+  "primary_scalar_results": {
+    "status": "accepted and transcribed from immutable saved-data output",
+    "cases": 10,
+    "unique_pairs": 36,
+    "labelled_views": 108,
+    "source_groups": 102,
+    "flow": "literal source groups only",
+    "temperature": "individual pairs only",
+    "shared_six": "one execution via accepted ancestry",
+    "writer_evaluator_observer_rerun": false
+  },
+  "receipt_history": "MainSAM alert closed; immutable result/completion and original reviewed receipt preserved additively; no retry"
 }

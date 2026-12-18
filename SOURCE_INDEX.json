@@ -1863,5 +1863,8 @@
       "bytes": 1017,
       "sha256": "f9dcb5a9c80d133cfe696e43b66a73d0f232f1d611f19ca5b18bd97ef455bb98"
     }
-  ]
+  ],
+  "additional_accepted_source_index": "data/ACTUAL_RESULTS_IMPORT.json",
+  "primary_case_input_tables": "PRIMARY_CASE_AND_INPUTS.md",
+  "scope_note": "Original entries preserve legacy/reference identities; accepted primary input/result copies are separately pinned, not substituted by coefficient equality"
 }

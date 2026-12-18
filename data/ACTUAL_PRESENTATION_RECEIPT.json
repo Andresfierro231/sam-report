@@ -1,0 +1,14 @@
+{
+  "source_sha256": "807068eda26d39e5e41a440c39342b45716d49c567a89988daf2087b2b33908b",
+  "completion_sha256": "6492e6cc3af6b8f6578c5faa1d698cdb6128af5f2b7802667a3480f1d7355661",
+  "flow_group_views": 24,
+  "individual_temperature_pairs": 26,
+  "labelled_temperature_views": 78,
+  "source_groups": 102,
+  "display_significant_digits": 9,
+  "arithmetic_recomputed": false,
+  "evaluator_imported_or_executed": false,
+  "observations_replayed": false,
+  "new_plots": false,
+  "producer_sha256": "df8dd3ae672471f2e4309394ab7d24c9c65a7c11774b69a01c63e4d314f80f23"
+}

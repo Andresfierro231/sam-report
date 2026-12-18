@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "status": "FROZEN_REPORTING_DEFINITIONS_NOT_EVALUATION_RELEASE",
+  "task": "SAM-CFD-PAPER-006",
+  "utc": "2026-12-18T05:22:36.271457+00:00",
+  "coordinator": "/root/paper_ops",
+  "exact_sources": {
+    "reviewed_candidate": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/metrics_definition/METRICS_CONTRACT.json",
+      "sha256": "838fe649a711c17a37281a50867c478efbcfa0f9a3a29bca7853f209f6aaebdf"
+    },
+    "reviewed_definitions": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/metrics_definition/DEFINITIONS.md",
+      "sha256": "abe57148f61641a5800d330403485c353bd5a2c7d3099e159ae298dd85672f4d"
+    },
+    "support_lock": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SUPPORT_RECEIPT.json",
+      "sha256": "dc5ec4a843a965916fb77bceb193bca049bde08881a825238e9a06e574c88f32"
+    },
+    "MainSAM_lane_selection": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_SUPPORT_LOCK_GUIDANCE.json",
+      "sha256": "4af17fcab5d156361470b6bc7c2bd9ade0c03084ab92cc7b9dacb3345fef1928"
+    },
+    "independent_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/REVIEW.json",
+      "sha256": "737d3c91120a7bd4262e680d40cfa5bde0412eecfa53ffb6ac911f0bcef8ddf3"
+    }
+  },
+  "definitions": "Apply exact reviewed candidate and DEFINITIONS.md pinned above, subject to the following explicit source/identity/operator qualifications. Candidate bytes preserved.",
+  "primary_lanes": [
+    "search_00",
+    "search_01",
+    "search_02"
+  ],
+  "legacy_lane": "secondary historical context only, never silently merged with terminal comparisons",
+  "shared_six_ancestry": "Accepted MainSAM terminal result authority and exact freeze bindings in pinned MainSAM_lane_selection. One shared accepted six-case execution; separate lane labels are not independent repetitions. Coefficient/input equality is not ancestry.",
+  "roster": {
+    "training": [
+      "salt_1",
+      "salt_2",
+      "salt_3",
+      "salt_4"
+    ],
+    "retrospective_exposed_tests": [
+      "salt2_lo5q",
+      "salt2_hi5q",
+      "salt2_lo10q",
+      "salt2_hi10q",
+      "salt4_lo10q",
+      "salt4_hi10q"
+    ],
+    "all_ten_in_main_paper": true,
+    "no_refitting_or_selection_on_test_results": true
+  },
+  "eligible_family_roles": {
+    "new_dimensional_reporting": "original admitted flow/fluid-temperature pairs with exact gate/source/observer/support/operator identities",
+    "original_training": "4flow+14fluidT",
+    "original_testing": "6flow+12fluidT",
+    "cross_form_training": "separate4flow+5fluidT",
+    "diagnostic_only": [
+      "wall temperature",
+      "fluid-to-wall heat transfer",
+      "exterior heat loss",
+      "source/cooler heat",
+      "pressure and reconstructed local hydraulic terms"
+    ]
+  },
+  "operator_strata": {
+    "new_dimensional_statistics": "Partition by physical quantity/unit, source-defined observable/operator/window kind, actual support and lane; no distinct-operator pooling. Preserve case-level and within-case support weights only for the intended stratum. Mixed retrospective cohort is labelled mixed support, not homogeneous repeated measurements.",
+    "historical_objectives": "Existing issued mixed-operator objectives remain separately labelled historical/conditional with original row sets, scales and arithmetic; never silently replaced by new dimensional aggregate.",
+    "time_operator": "Preserve original arithmetic sample means, snapshots, reconstructed ray/core and transport operators exactly. Candidate duration quadrature describes a future truly time-resolved admitted operator only; it does not replace any original operator/window.",
+    "coverage": "Report expected case/support IDs and typed missing reasons in each stratum. Missing required rows cannot become zero error or reduced-denominator full coverage."
+  },
+  "diagnostic_exclusions": "No new scoring of wall, heat, exterior, supplied-source/cooler or pressure quantities until separately admitted by MainSAM. No ratios/shares/residuals from unsupported denominators or incomplete physical ledgers.",
+  "actual_evaluation_gate": {
+    "released": false,
+    "required": [
+      "future evaluator implementing frozen source/roster/support/operator/lane/shared-execution checks",
+      "meaningful constructed fixtures for missing/duplicate/foreign/nonfinite/gates and exact statistic locations",
+      "independent evaluator review by a thread different from author and evaluator",
+      "explicit coordinator actual-data dispatch within accepted compact saved sources"
+    ],
+    "Q4": "validate finite positive-weight support, all intermediates/final outputs, expected cases, exact gates, units, identities, code/input hashes and max-error locations",
+    "Q5": "actual relative metrics suppressed without qualified near-zero resolution; unknown storage/work/enthalpy terms NULL; no new threshold implied"
+  },
+  "no_new_native_field_or_property_calls": true,
+  "new_observation_admission": false,
+  "case_source_freeze_distinct": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CONTRACT_FREEZE_RECEIPT.json",
+  "future_actual_values_scored": 0
+}

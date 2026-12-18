@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETED",
+  "utc": "2026-12-18T06:02:29.996654+00:00",
+  "exit_code": 0,
+  "elapsed_s": 0.9682773759996053,
+  "dispatch_sha256": "95d5e169a55609822f2f352e5ff3f9460611a1cfa97c228e2c0782de96126196",
+  "source_code_pins": {
+    "core": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/evaluator.py",
+      "sha256": "b07d6a5840ad7c2706965eb94161400ff659254360d300f2684c92db018be06a",
+      "bytes": 18785
+    },
+    "dataset": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/DATASET.json",
+      "sha256": "1d7b367be2f47b7d53dbd2a7ac310079f7fdb461dd3c64dacbcbb2edb46aceeb",
+      "bytes": 1520221
+    },
+    "expected_masks": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/EXPECTED_MASKS.json",
+      "sha256": "592b21c5c3aeb4fdb759736f6d85f11b9bacb222879df5ae94616e07ce88e178",
+      "bytes": 665577
+    },
+    "source_manifest": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/SOURCE_MANIFEST.json",
+      "sha256": "a15505734aac3114acd6340e383dbac68be71e30a904161f0384cdeccc11d4df",
+      "bytes": 58041
+    },
+    "metrics_freeze": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/FREEZE_RECEIPT.json",
+      "sha256": "59f88bf492f88b01dfe72b7df2b15d70178107c42b82612c3b23a6ab5d164242",
+      "bytes": 3269
+    },
+    "metrics_contract": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/METRICS_CONTRACT.json",
+      "sha256": "2d654b1e876806e8a4349996b5c0ad1f4f188b31b8d7b8f8bb902d51c1298c0b",
+      "bytes": 6149
+    },
+    "adapter_code": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/adapter.py",
+      "sha256": "a4fcde929347dfe56724049230699e518a1c5f32927194a145328d67d7994e41",
+      "bytes": 17701
+    },
+    "runner": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/run.py",
+      "sha256": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128",
+      "bytes": 11801
+    },
+    "core_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/REVIEW.json",
+      "sha256": "ae6a644d0b33f3e5fcbc0d83a79717a7e2e0ae86fe19feadd6bbb59a7d7df64d",
+      "bytes": 11282
+    },
+    "adapter_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/adapter_v2/REVIEW.json",
+      "sha256": "431e93dfa43d52e153dbf88304641af1538f2eea7edccf3107d025f7aea025bb",
+      "bytes": 12490
+    }
+  },
+  "result_sha256": "807068eda26d39e5e41a440c39342b45716d49c567a89988daf2087b2b33908b",
+  "context_routes": {
+    "dataset": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/DATASET.json",
+      "sha256": "1d7b367be2f47b7d53dbd2a7ac310079f7fdb461dd3c64dacbcbb2edb46aceeb",
+      "bytes": 1520221
+    },
+    "case_model_route": "/case_context_before_values",
+    "observation_route": "/observation_context_before_values"
+  },
+  "native_field_property_calls": 0
+}

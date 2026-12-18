@@ -9,7 +9,7 @@ intro='''# Thermal and hydraulic assessment of a retained SAM model against ten 
 
 ## Abstract
 
-A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper identifies three separately labelled terminal-search comparisons as primary and retains the legacy comparison as secondary context, across four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new solve, parameter fit or scientific release is introduced.
+A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper identifies three separately labelled terminal-search comparisons as primary and retains the legacy comparison as secondary context, across four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new native solve, observer or parameter fit is performed by this manuscript integration.
 
 ## Introduction: SAM and the question addressed here
 
@@ -168,7 +168,7 @@ The writer’s exact coordination request, task ACK and publication receipt are 
 
 The active author-selected source is GitHub Andresfierro231/sam-report. The original main.tex is preserved in Git history and history/initial_main.tex. The earlier blocked Overleaf route and issued local technical report are historical evidence, not current publication dependencies. SOURCE_INDEX.md/JSON preserve exact original paths, compact copies and hashes; TECHNICAL_REPORT.md is the prior issued existing-evidence report, including its historical status statements. MODEL_AND_INPUTS.md and inputs/ preserve the runnable historical standalone decks separately from portable include reconstructions.
 
-Run python3 tools/plot_heat_difference.py to reproduce the figure from the issued CSV, python3 tools/render_latex.py to render this Markdown into native LaTeX, and bash build.sh to compile. These operations do not launch SAM/CFD or recompute the original scores. The checked PDF is paper.pdf; build receipts record actual compiler identity. Visual PDF/image inspection requires separate named approval.
+Run python3 tools/present_actual_scalars.py to transcribe accepted scalar outputs without evaluating them, and python3 tools/plot_heat_difference.py to reproduce the figure from the issued CSV, python3 tools/render_latex.py to render this Markdown into native LaTeX, and bash build.sh to compile. These operations do not launch SAM/CFD or recompute the original scores. The checked PDF is paper.pdf; build receipts record actual compiler identity. Visual PDF/image inspection requires separate named approval.
 
 ## References
 
@@ -176,6 +176,17 @@ Run python3 tools/plot_heat_difference.py to reproduce the figure from the issue
 
 [R2] Rui Hu and colleagues. [SAM User’s Guide](https://publications.anl.gov/anlpubs/2025/05/196122.pdf), ANL/NSE-19/18 Rev.2, April2025, Sections4.4.1–4.4.3. Used as documented interface intent, not source-to-binary proof for the January2025 lite package.
 '''
+# Accepted immutable scalar output is transcribed, never evaluated by the paper workflow.
+primary=(R/'PRIMARY_SCALAR_RESULTS.md').read_text()
+s=s.replace('## Legacy solver acceptance and execution records',primary+'\n## Legacy solver acceptance and execution records')
+s=s.replace('Lane-specific primary numerical tables require their actual typed received outputs and original receiver/source bindings before integration, without a new observer or scorer.','Lane-specific primary scalar tables below now transcribe accepted immutable outputs with their exact receiver/source bindings; no new observer or scoring is performed by the paper workflow.')
+s=s.replace('No new observation, score or runtime was selected.','That source-only stage selected no new observation, score or runtime; the later accepted scalar postprocessing is documented below.')
+s=s.replace('no new observation, score or runtime was selected.','the source-only guidance selected no new observation or native runtime; accepted scalar postprocessing is documented below.')
+s=s.replace('no new score or runtime is selected.','that source-readiness packet alone selects no score or native runtime. The accepted original scalar comparison below is distinct from pending endpoint/profile receiving.')
+s=s.replace('PAPER-006 must establish any additional justified performance criteria before new scoring.','PAPER-006 froze qualified reporting definitions; no arbitrary performance criteria or physical-error tolerance was introduced. The accepted primary section uses literal flow groups and individual temperature pairs.')
+s=s.replace('| PAPER-006 | Freeze metrics/justified criteria before additional scoring; independent numerical review | Original raw-unit errors are reused; no new grade thresholds or uncertainty bounds introduced. |','| PAPER-006 | Qualified definitions and actual scalar receiving accepted | Source-group flow metrics and individual temperature pairs are copied from the immutable result; no relative/diagnostic/physical-validation promotion. |')
+s=s.replace('| PAPER-007 | One versioned compact dataset/pipeline with exact producer receipts | Existing data drive current tables/figure; no duplicate native or field campaign. |','| PAPER-007 | Immutable saved-scalar evaluation completed and received | RESULTS/COMPLETION and MainSAM receiving are preserved; writer only transcribes outputs. Remaining non-scalar analysis is separate; no rerun. |')
+s=s.replace('## Hydraulic and thermal performance evidence','## Secondary legacy performance evidence')
 (R/'REPORT.md').write_text(s)
 model='''# Actual SAM model and inputs
 

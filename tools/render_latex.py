@@ -18,7 +18,7 @@ def inline(t):
   elif x.startswith('**'):out.append(r'\textbf{'+esc(x[2:-2])+'}')
   elif re.fullmatch(r'\[[^\]]+\]\([^)]+\)',x):
    m=re.match(r'\[([^\]]+)\]\(([^)]+)\)',x);label,url=m.groups();key=ids.get(url)
-   out.append(r'\href{'+url+'}{'+esc(label)+'}' if url.startswith('https://') else esc(label)+(f' [{key}]' if key else ' (see source/input companions)'))
+   out.append(r'\href{'+url+'}{'+esc(label)+'}' if url.startswith('https://') else (esc(label)+f' [{key}]' if key else r'\href{https://github.com/Andresfierro231/sam-report/blob/main/'+url+'}{'+esc(label)+'}'))
   else:out.append(esc(x))
  return ''.join(out)
 s=(O/'REPORT.md').read_text().splitlines();out=[];i=0

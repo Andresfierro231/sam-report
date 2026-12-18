@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-18T06:04:05.793518+00:00",
+  "owner": "MainSAM",
+  "status": "RELAY_CORRECTION_GENERATION_ALSO_DIFFERS_SCOPE_MUST_BE_ESTABLISHED",
+  "original_finding": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRODUCTION_REVIEW_PIN_FINDING.json",
+    "sha256": "f1888bc333e2cc1370d6894a9470f4a773b93493890588e834463579e4bc9309"
+  },
+  "correction": "The short Astra queue relay incorrectly said same generation. The original stored finding correctly recorded same_author_generation=false. Both current receipt hashes and generation differ. Do not classify the discrepancy as timestamp-only without comparing the preserved reviewed/current bytes and source identity.",
+  "reviewed_author_generation": "349cc96b3ba05808aacefecf754828d606971ca6c37ee907d0380f637c87b8a9",
+  "current_author_generation": "9f01ec08d47a63693111704b57702326f41ed5adfe04b2a0d12a8f5eb714acce",
+  "current_receipt": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+    "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+  },
+  "verified_boundary": "Other five selected critical review code/composition references matched when checked. This does not alone prove all other source/docs/receipt content unchanged.",
+  "requested_action": "Existing author/reviewer establish exact changed scope, preserve versions, and bind a narrow additive final review/receipt reconciliation before dispatch. No automatic broad rerun, extra scientific target/gate, duplicate process or silent hash bypass."
+}

@@ -1,0 +1,124 @@
+{
+  "status": "ACCEPTED_WITH_QUALIFICATIONS",
+  "task": "Independent006 minimal actualentry and productionrunner composition review",
+  "utc": "2026-12-18T06:00:30.019781+00:00",
+  "reviewer": {
+    "identity": "/root/paper_ops/contract_sources",
+    "thread": "01a28789-7ab7-7ba3-b2f0-bc5f73475b71",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "job": "3691105",
+    "step": "3",
+    "not_author": true,
+    "prior_roles": "001source assembler;006definitions,corev1/v2 and adapterv2 reviewer"
+  },
+  "code": {
+    "evaluator.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/evaluator.py",
+      "sha256": "b07d6a5840ad7c2706965eb94161400ff659254360d300f2684c92db018be06a",
+      "bytes": 18785
+    },
+    "run.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/run.py",
+      "sha256": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128",
+      "bytes": 11801
+    },
+    "test_admitted.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/test_admitted.py",
+      "sha256": "6330e47667ad78c1bbd06a944c9f078fbeb8765b94da969be5a091b845aa5366",
+      "bytes": 5996
+    },
+    "test_runner.py": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/test_runner.py",
+      "sha256": "f3a5b16a2bf9999675e51f9fe66c57bf047d0eeb5d03d27a3ca49f061445bc0e",
+      "bytes": 4825
+    }
+  },
+  "composition": {
+    "status": "ACCEPTED_WITH_QUALIFICATIONS",
+    "runner_sha256": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128",
+    "runner_path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/run.py",
+    "required_production_runner_revisions": [],
+    "actual_run_performed": false,
+    "scope": "Exact trusted production_v2 runner plus evaluator_v3 evaluate_admitted; original flow/T adapter_v2 mask/source scope only."
+  },
+  "required_current_core_revisions": [],
+  "author_generation": "349cc96b3ba05808aacefecf754828d606971ca6c37ee907d0380f637c87b8a9",
+  "author_receipt": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+    "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+    "bytes": 7146
+  },
+  "runner_completion": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/COMPLETION.json",
+    "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+    "bytes": 7146
+  },
+  "core_readme": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/README.md",
+    "sha256": "64b611b1ec0347b73e461947fe9a0b3df587ebc77488b314274fc311dfcdf3e0",
+    "bytes": 3052
+  },
+  "runner_readme": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/README.md",
+    "sha256": "efa88c1c0bc94017927aa7a842cd16a10eab758eb86dd04297b2a6d3296110b4",
+    "bytes": 3034
+  },
+  "final_pin_check": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/FINAL_PINS.json",
+    "sha256": "7e79d47f58f33cfa689177d2ed17f71928b8bed050cc086524fc167c561ff5d1",
+    "bytes": 8577
+  },
+  "independent_tests": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/CHECKS.json",
+    "sha256": "32c5cba8aacecadd8c4958755889a9542187735157c5fec9ff2bc98992386c94",
+    "bytes": 2860
+  },
+  "independent_script": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/check_composition.py",
+    "sha256": "dae8ff7bb666721fdfbddb4d9768bc534f820de80d148269d7c63398278121d1",
+    "bytes": 3709
+  },
+  "exact_diff": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/CORE_DIFF.txt",
+    "sha256": "848567ebd81e9fd74dbbd3a6ac11be99e60a6bf1809d0e52fc5807c78054aa71",
+    "bytes": 7591
+  },
+  "review_basis": [
+    "Original v2 mathematical helpers are exactly AST-identical. Shared validator/calculator is AST-identical after only three explicit transport normalizations: fixture-kind guard moves to strict wrapper, URI policy is selected by admitted entry, and result kind/actual flag preserve transport provenance. Original25tests are byte-identical and EV1-001 guard is retained.",
+    "Fixture API still requires constructed kind and fixture:// sources. New admitted API accepts the unchanged actual-adapter kind and absolute reviewed source routes only with exact permitted scope, bundle/source-registry/expected-mask/core-code bindings, dispatch schema/issuer/status/digest, accepted review statuses and one-time claim proof. No actual-as-fixture relabelling or URI substitution occurs.",
+    "Core pure API validates authorization content; the trusted runner verifies the exact artifact/source bytes, freeze/contract/code pins, independent review status/artifact hashes and accepted runner composition before import/call. Core review binds exact evaluator.py hash and runner composition hash; adapter review binds dataset, expected masks, source manifest and adapter code.",
+    "Production runner defaults to source-only planning and does not call actual core on the default branch. Actual mode requires a separately provided coordinator release whose dispatch binds every content/code/review hash and admitted scope. No actual production release or real-data evaluation was performed by this review.",
+    "Exclusive output directory/CLAIM creation prevents duplicate fresh execution; partial outputs refuse automatic replay. Completed cache reuse requires same dispatch identity, successful completion and unchanged result digest. Failures preserve partials and FAILURE evidence instead of rerunning silently.",
+    "Runner passes the exact bundle unchanged to evaluate_admitted. Case-model and observation context precede metrics in the result wrapper; exact source strata and expected support/case counts accompany outputs. Scope remains flow/fluidT only, source-defined flow strata, individual temperature pairs and accepted shared execution ancestry, without cross-lane or mixed-operator aggregation.",
+    "32constructed core checks plus6synthetic runner integration checks pass independently; five additional authorization-binding mutations reject. Synthetic composition preserves original bundle and returns actual_data_evaluated=false under CONSTRUCTED_METHOD_TEST authority. All final author source/code/evidence pins match the final immutable generation and runner lock."
+  ],
+  "qualifications": [
+    "This accepts the exact actual-entry API and trusted runner composition for the already accepted adapter/source masks. It does not itself issue the coordinator actual-data dispatch and does not claim actual numerical outcomes.",
+    "Use production_v2 with its exact hash-bound release/dispatch; do not call the private shared calculator directly, fabricate pure-API proof objects, relabel actual data as fixtures or bypass source/review checks. Pure API is not a standalone filesystem-authentication service; runner performs those checks.",
+    "Keep source-defined calibrated-training versus conditional-retrospective labels, all10cases,36unique original observations/108labelled views and102exactstrata. Shared-six is one accepted execution across three freezes; repeated lane labels are not independent repetitions. Legacy context remains separate.",
+    "Continue withholding unsupported pooled temperature, diagnostic wall/heat/pressure, relative metrics, shares, physical residuals and invented uncertainty/threshold claims. Singleton temperature weight1 remains a comparison identity; flow comparison weights retain exact source authority.",
+    "Accepted adapter equality work need not be repeated while dataset/mask/source bytes remain unchanged. This review only byte-hashed those previously accepted artifacts; it did not reparse source prediction tables or compute actual errors. The ordinary runner will verify source digests again at an authorized actual dispatch.",
+    "After a real run, distinguish receipt completion and source-defined numerical discrepancies from physical validation or independent cooler prediction; retain actual output hashes and explicit unavailable evidence."
+  ],
+  "checks_summary": {
+    "independent_constructed_tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "extra_binding_mutations_rejected": 5,
+    "shared_math_and_validator_preserved": true,
+    "final_core_hash": "b07d6a5840ad7c2706965eb94161400ff659254360d300f2684c92db018be06a",
+    "final_runner_hash": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128",
+    "all_final_pins_match": true
+  },
+  "activity": {
+    "actual_mode_called": false,
+    "actual_bundle_parsed_for_evaluation": false,
+    "actual_core_values_evaluated": false,
+    "actual_error_or_metric_math": 0,
+    "native_field_property_calls": 0,
+    "author_edits": 0,
+    "images_viewed": 0
+  },
+  "handoff": "Coordinator may bind this exact review/core/composition in the existing explicit bounded production dispatch. No new scientific gate, approval or repeated adapter parsing is requested."
+}

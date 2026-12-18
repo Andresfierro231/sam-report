@@ -1,0 +1,1525 @@
+{
+  "source": "accepted/actual_scalars/RESULTS.json",
+  "source_sha256": "807068eda26d39e5e41a440c39342b45716d49c567a89988daf2087b2b33908b",
+  "scope": "Copy only; no computation; shared assessment not independent repetitions",
+  "rows": [
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_training_salt1_terminal_mean_7284_7884",
+      "expected_case_ids": [
+        "salt_1"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt_1",
+          "support_id": "salt_1:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": -0.0002893889144505238,
+        "MAE": 0.0002893889144505238,
+        "RMSE": 0.0002893889144505238,
+        "max_abs": 0.0002893889144505238,
+        "max_signed": -0.0002893889144505238,
+        "min_signed": -0.0002893889144505238,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_00:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_00:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_00:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_training_salt1_terminal_mean_7284_7884"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_training_salt234_instant_facezone",
+      "expected_case_ids": [
+        "salt_2",
+        "salt_3",
+        "salt_4"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt_3",
+          "support_id": "salt_3:mdot"
+        },
+        {
+          "case_id": "salt_2",
+          "support_id": "salt_2:mdot"
+        },
+        {
+          "case_id": "salt_4",
+          "support_id": "salt_4:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0008748725709294489,
+        "MAE": 0.0008748725709294489,
+        "RMSE": 0.0009023201358127216,
+        "max_abs": 0.0011650830696185686,
+        "max_signed": 0.0011650830696185686,
+        "min_signed": 0.000629753232424729,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt_4:mdot",
+            "case_id": "salt_4",
+            "support_id": "salt_4:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_00:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt_4:mdot",
+            "case_id": "salt_4",
+            "support_id": "salt_4:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_00:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt_2:mdot",
+            "case_id": "salt_2",
+            "support_id": "salt_2:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_00:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_training_salt234_instant_facezone"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_testing_salt2_lo5q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_lo5q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_lo5q",
+          "support_id": "salt2_lo5q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0003485613608227873,
+        "MAE": 0.0003485613608227873,
+        "RMSE": 0.0003485613608227873,
+        "max_abs": 0.0003485613608227873,
+        "max_signed": 0.0003485613608227873,
+        "min_signed": 0.0003485613608227873,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_testing_salt2_lo5q_source_window_unresolved"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_testing_salt2_hi5q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_hi5q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_hi5q",
+          "support_id": "salt2_hi5q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0009419448230698034,
+        "MAE": 0.0009419448230698034,
+        "RMSE": 0.0009419448230698034,
+        "max_abs": 0.0009419448230698034,
+        "max_signed": 0.0009419448230698034,
+        "min_signed": 0.0009419448230698034,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_testing_salt2_hi5q_source_window_unresolved"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_testing_salt2_lo10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_lo10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_lo10q",
+          "support_id": "salt2_lo10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.00027756691225056494,
+        "MAE": 0.00027756691225056494,
+        "RMSE": 0.00027756691225056494,
+        "max_abs": 0.00027756691225056494,
+        "max_signed": 0.00027756691225056494,
+        "min_signed": 0.00027756691225056494,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_testing_salt2_lo10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_testing_salt2_hi10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_hi10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_hi10q",
+          "support_id": "salt2_hi10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0008956295974238276,
+        "MAE": 0.0008956295974238276,
+        "RMSE": 0.0008956295974238276,
+        "max_abs": 0.0008956295974238276,
+        "max_signed": 0.0008956295974238276,
+        "min_signed": 0.0008956295974238276,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_testing_salt2_hi10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_testing_salt4_lo10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt4_lo10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt4_lo10q",
+          "support_id": "salt4_lo10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0007094799613033744,
+        "MAE": 0.0007094799613033744,
+        "RMSE": 0.0007094799613033744,
+        "max_abs": 0.0007094799613033744,
+        "max_signed": 0.0007094799613033744,
+        "min_signed": 0.0007094799613033744,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_testing_salt4_lo10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_00",
+      "stratum_id": "search_00:flow_testing_salt4_hi10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt4_hi10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt4_hi10q",
+          "support_id": "salt4_hi10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0014794859340225286,
+        "MAE": 0.0014794859340225286,
+        "RMSE": 0.0014794859340225286,
+        "max_abs": 0.0014794859340225286,
+        "max_signed": 0.0014794859340225286,
+        "min_signed": 0.0014794859340225286,
+        "max_abs_locations": [
+          {
+            "row_id": "search_00:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_00:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_00:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_00",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_00:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_00:flow_testing_salt4_hi10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_training_salt1_terminal_mean_7284_7884",
+      "expected_case_ids": [
+        "salt_1"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt_1",
+          "support_id": "salt_1:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": -0.0002893889144505238,
+        "MAE": 0.0002893889144505238,
+        "RMSE": 0.0002893889144505238,
+        "max_abs": 0.0002893889144505238,
+        "max_signed": -0.0002893889144505238,
+        "min_signed": -0.0002893889144505238,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_01:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_01:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_01:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_training_salt1_terminal_mean_7284_7884"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_training_salt234_instant_facezone",
+      "expected_case_ids": [
+        "salt_2",
+        "salt_3",
+        "salt_4"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt_3",
+          "support_id": "salt_3:mdot"
+        },
+        {
+          "case_id": "salt_2",
+          "support_id": "salt_2:mdot"
+        },
+        {
+          "case_id": "salt_4",
+          "support_id": "salt_4:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0008748725709294489,
+        "MAE": 0.0008748725709294489,
+        "RMSE": 0.0009023201358127216,
+        "max_abs": 0.0011650830696185686,
+        "max_signed": 0.0011650830696185686,
+        "min_signed": 0.000629753232424729,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt_4:mdot",
+            "case_id": "salt_4",
+            "support_id": "salt_4:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_01:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt_4:mdot",
+            "case_id": "salt_4",
+            "support_id": "salt_4:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_01:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt_2:mdot",
+            "case_id": "salt_2",
+            "support_id": "salt_2:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_01:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_training_salt234_instant_facezone"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_testing_salt2_lo5q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_lo5q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_lo5q",
+          "support_id": "salt2_lo5q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0003485613608227873,
+        "MAE": 0.0003485613608227873,
+        "RMSE": 0.0003485613608227873,
+        "max_abs": 0.0003485613608227873,
+        "max_signed": 0.0003485613608227873,
+        "min_signed": 0.0003485613608227873,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_testing_salt2_lo5q_source_window_unresolved"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_testing_salt2_hi5q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_hi5q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_hi5q",
+          "support_id": "salt2_hi5q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0009419448230698034,
+        "MAE": 0.0009419448230698034,
+        "RMSE": 0.0009419448230698034,
+        "max_abs": 0.0009419448230698034,
+        "max_signed": 0.0009419448230698034,
+        "min_signed": 0.0009419448230698034,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_testing_salt2_hi5q_source_window_unresolved"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_testing_salt2_lo10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_lo10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_lo10q",
+          "support_id": "salt2_lo10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.00027756691225056494,
+        "MAE": 0.00027756691225056494,
+        "RMSE": 0.00027756691225056494,
+        "max_abs": 0.00027756691225056494,
+        "max_signed": 0.00027756691225056494,
+        "min_signed": 0.00027756691225056494,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_testing_salt2_lo10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_testing_salt2_hi10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_hi10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_hi10q",
+          "support_id": "salt2_hi10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0008956295974238276,
+        "MAE": 0.0008956295974238276,
+        "RMSE": 0.0008956295974238276,
+        "max_abs": 0.0008956295974238276,
+        "max_signed": 0.0008956295974238276,
+        "min_signed": 0.0008956295974238276,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_testing_salt2_hi10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_testing_salt4_lo10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt4_lo10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt4_lo10q",
+          "support_id": "salt4_lo10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0007094799613033744,
+        "MAE": 0.0007094799613033744,
+        "RMSE": 0.0007094799613033744,
+        "max_abs": 0.0007094799613033744,
+        "max_signed": 0.0007094799613033744,
+        "min_signed": 0.0007094799613033744,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_testing_salt4_lo10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_01",
+      "stratum_id": "search_01:flow_testing_salt4_hi10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt4_hi10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt4_hi10q",
+          "support_id": "salt4_hi10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0014794859340225286,
+        "MAE": 0.0014794859340225286,
+        "RMSE": 0.0014794859340225286,
+        "max_abs": 0.0014794859340225286,
+        "max_signed": 0.0014794859340225286,
+        "min_signed": 0.0014794859340225286,
+        "max_abs_locations": [
+          {
+            "row_id": "search_01:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_01:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_01:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_01",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_01:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_01:flow_testing_salt4_hi10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_training_salt1_terminal_mean_7284_7884",
+      "expected_case_ids": [
+        "salt_1"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt_1",
+          "support_id": "salt_1:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": -0.0002893889144505238,
+        "MAE": 0.0002893889144505238,
+        "RMSE": 0.0002893889144505238,
+        "max_abs": 0.0002893889144505238,
+        "max_signed": -0.0002893889144505238,
+        "min_signed": -0.0002893889144505238,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_02:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_02:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt_1:mdot",
+            "case_id": "salt_1",
+            "support_id": "salt_1:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_02:flow_training_salt1_terminal_mean_7284_7884"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_training_salt1_terminal_mean_7284_7884"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_training_salt234_instant_facezone",
+      "expected_case_ids": [
+        "salt_2",
+        "salt_3",
+        "salt_4"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt_3",
+          "support_id": "salt_3:mdot"
+        },
+        {
+          "case_id": "salt_2",
+          "support_id": "salt_2:mdot"
+        },
+        {
+          "case_id": "salt_4",
+          "support_id": "salt_4:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0008748725709294489,
+        "MAE": 0.0008748725709294489,
+        "RMSE": 0.0009023201358127216,
+        "max_abs": 0.0011650830696185686,
+        "max_signed": 0.0011650830696185686,
+        "min_signed": 0.000629753232424729,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt_4:mdot",
+            "case_id": "salt_4",
+            "support_id": "salt_4:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_02:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt_4:mdot",
+            "case_id": "salt_4",
+            "support_id": "salt_4:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_02:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt_2:mdot",
+            "case_id": "salt_2",
+            "support_id": "salt_2:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json#seed_incumbent_exact_four_cases",
+            "stratum_id": "search_02:flow_training_salt234_instant_facezone"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_training_salt234_instant_facezone"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_testing_salt2_lo5q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_lo5q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_lo5q",
+          "support_id": "salt2_lo5q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0003485613608227873,
+        "MAE": 0.0003485613608227873,
+        "RMSE": 0.0003485613608227873,
+        "max_abs": 0.0003485613608227873,
+        "max_signed": 0.0003485613608227873,
+        "min_signed": 0.0003485613608227873,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt2_lo5q:mdot",
+            "case_id": "salt2_lo5q",
+            "support_id": "salt2_lo5q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_lo5q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_testing_salt2_lo5q_source_window_unresolved"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_testing_salt2_hi5q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_hi5q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_hi5q",
+          "support_id": "salt2_hi5q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0009419448230698034,
+        "MAE": 0.0009419448230698034,
+        "RMSE": 0.0009419448230698034,
+        "max_abs": 0.0009419448230698034,
+        "max_signed": 0.0009419448230698034,
+        "min_signed": 0.0009419448230698034,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt2_hi5q:mdot",
+            "case_id": "salt2_hi5q",
+            "support_id": "salt2_hi5q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_hi5q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_testing_salt2_hi5q_source_window_unresolved"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_testing_salt2_lo10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_lo10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_lo10q",
+          "support_id": "salt2_lo10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.00027756691225056494,
+        "MAE": 0.00027756691225056494,
+        "RMSE": 0.00027756691225056494,
+        "max_abs": 0.00027756691225056494,
+        "max_signed": 0.00027756691225056494,
+        "min_signed": 0.00027756691225056494,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt2_lo10q:mdot",
+            "case_id": "salt2_lo10q",
+            "support_id": "salt2_lo10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_lo10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_testing_salt2_lo10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_testing_salt2_hi10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt2_hi10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt2_hi10q",
+          "support_id": "salt2_hi10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0008956295974238276,
+        "MAE": 0.0008956295974238276,
+        "RMSE": 0.0008956295974238276,
+        "max_abs": 0.0008956295974238276,
+        "max_signed": 0.0008956295974238276,
+        "min_signed": 0.0008956295974238276,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt2_hi10q:mdot",
+            "case_id": "salt2_hi10q",
+            "support_id": "salt2_hi10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt2_hi10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_testing_salt2_hi10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_testing_salt4_lo10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt4_lo10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt4_lo10q",
+          "support_id": "salt4_lo10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0007094799613033744,
+        "MAE": 0.0007094799613033744,
+        "RMSE": 0.0007094799613033744,
+        "max_abs": 0.0007094799613033744,
+        "max_signed": 0.0007094799613033744,
+        "min_signed": 0.0007094799613033744,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt4_lo10q:mdot",
+            "case_id": "salt4_lo10q",
+            "support_id": "salt4_lo10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt4_lo10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_testing_salt4_lo10q_source_window_unresolved"
+    },
+    {
+      "lane": "search_02",
+      "stratum_id": "search_02:flow_testing_salt4_hi10q_source_window_unresolved",
+      "expected_case_ids": [
+        "salt4_hi10q"
+      ],
+      "expected_support_ids": [
+        {
+          "case_id": "salt4_hi10q",
+          "support_id": "salt4_hi10q:mdot"
+        }
+      ],
+      "missing_support_ids": [],
+      "full_cohort": {
+        "bias": 0.0014794859340225286,
+        "MAE": 0.0014794859340225286,
+        "RMSE": 0.0014794859340225286,
+        "max_abs": 0.0014794859340225286,
+        "max_signed": 0.0014794859340225286,
+        "min_signed": 0.0014794859340225286,
+        "max_abs_locations": [
+          {
+            "row_id": "search_02:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "max_signed_locations": [
+          {
+            "row_id": "search_02:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "min_signed_locations": [
+          {
+            "row_id": "search_02:salt4_hi10q:mdot",
+            "case_id": "salt4_hi10q",
+            "support_id": "salt4_hi10q:mdot",
+            "lane": "search_02",
+            "execution_id": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json#assessment_request_id",
+            "stratum_id": "search_02:flow_testing_salt4_hi10q_source_window_unresolved"
+          }
+        ],
+        "null_reason": null
+      },
+      "relative_metrics": {
+        "value": null,
+        "null_reason": "No source-qualified near-zero resolution/normalization admitted by this fixture API."
+      },
+      "ratio_share_residual": {
+        "value": null,
+        "null_reason": "Unsupported denominator/storage/work/enthalpy ledger; no physical residual or share implemented."
+      },
+      "source_pointer": "/result/strata/search_02:flow_testing_salt4_hi10q_source_window_unresolved"
+    }
+  ]
+}

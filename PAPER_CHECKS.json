@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-18T05:20:36.830215+00:00",
+  "utc": "2026-12-18T06:25:27.392144+00:00",
   "status": "PASS",
   "cases": [
     "salt_1",
@@ -29,8 +29,11 @@
     "bounded payload/credential-pattern check"
   ],
   "problems": [],
-  "new_scoring": false,
+  "writer_new_scoring": false,
+  "accepted_actual_metric_groups": 102,
+  "accepted_unique_pairs": 36,
+  "accepted_labelled_views": 108,
   "native_calls": 0,
   "visual_inspection": false,
-  "analysis_status": "Working paper; named matched/path/metrics tasks remain incomplete"
+  "analysis_status": "Accepted scalar comparison integrated; diagnostic/path/pressure/wall-profile work remains incomplete"
 }

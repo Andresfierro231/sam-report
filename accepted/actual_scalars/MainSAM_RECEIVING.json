@@ -1,0 +1,93 @@
+{
+  "utc": "2026-12-18T06:10:01.852507+00:00",
+  "owner": "MainSAM",
+  "status": "ACCEPTED_EXISTING_MODEL_SOURCE_DEFINED_SCALAR_DISCREPANCIES_ONLY",
+  "engineering_question": "Receive the completed source-defined flow/fluid-temperature discrepancy calculation for four calibrated training and six previously exposed retrospective cases, without promoting it to physical validation.",
+  "case_model_assumption_boundary_input_record_before_result_receiving": {
+    "case_contract": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+    "actual_primary_model_inputs": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md",
+    "exact_case_and_observation_source": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_TERMINAL_OBSERVATION_CUSTODY.json",
+    "context_is_in_result_before_metric_values": true
+  },
+  "coordinator_dispatch": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/ACTUAL_EVALUATION_DISPATCH.json",
+    "sha256": "158d14edefb044b95f23844b31400bc72e79b44d37de200d12dfea04f1d06bbc"
+  },
+  "exact_release": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/ACTUAL_EVALUATION_RELEASE.json",
+    "sha256": "8735b8c45555969fbe0ca1bce385924915b5147d0896f81c45e8e6c6cf1d88ef"
+  },
+  "coordinator_receiving": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/ACTUAL_EVALUATION_RECEIVING.json",
+    "sha256": "62c98c49babb344ae0d6434f634dc3d8e06a53c667f6dab29eebe5b32074700b"
+  },
+  "actual_completion": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/runs/paper007-original-scalars-20261218T060223Z/COMPLETION.json",
+    "sha256": "6492e6cc3af6b8f6578c5faa1d698cdb6128af5f2b7802667a3480f1d7355661"
+  },
+  "actual_result": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/runs/paper007-original-scalars-20261218T060223Z/RESULTS.json",
+    "sha256": "807068eda26d39e5e41a440c39342b45716d49c567a89988daf2087b2b33908b"
+  },
+  "expected_masks": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/adapter_v2/EXPECTED_MASKS.json",
+    "sha256": "592b21c5c3aeb4fdb759736f6d85f11b9bacb222879df5ae94616e07ce88e178"
+  },
+  "critical_runtime_binding_names_verified": [
+    "core",
+    "dataset",
+    "expected_masks",
+    "source_manifest",
+    "metrics_freeze",
+    "metrics_contract",
+    "adapter_code",
+    "runner",
+    "core_review",
+    "adapter_review"
+  ],
+  "verification_scope": "Current output/completion/release and recorded code/data/mask/contracts/review hashes; declared source-set, case/lane/unit/support completeness and withheld-output flags. No recomputation of errors or source prediction equality.",
+  "accepted_reporting_scope": {
+    "unique_actual_case_records": 10,
+    "unique_original_observation_pairs": 36,
+    "labelled_lane_observation_views": 108,
+    "reporting_strata": 102,
+    "temperature": "Individual original scalar pairs only; no pooledT score/grade.",
+    "flow": "Frozen exact source operator/window groups only.",
+    "calibration_exposure": "Training calibrated; six test cases retrospective and previously exposed; no refit or selection on test outcomes.",
+    "shared_execution": "Shared six-case assessment counted once through accepted ancestry; lane labels are not independent repetitions.",
+    "execution_id_count_warning": "The result bookkeeping execution-ID count groups training-seed and shared-assessment cohorts; it is not a native-solver invocation count. Ten actual case records and campaign call ledgers retain their separate meaning."
+  },
+  "explicitly_not_accepted": [
+    "physical or experimental validation",
+    "blind prospective prediction",
+    "independent cooler-capacity or total-heat-loss prediction under supplied cooler duties",
+    "new wall/heat/pressure observations or scoring",
+    "same-QoI uncertainty intervals or invented acceptance thresholds",
+    "unsupported percentage, share or full physical energy-residual results"
+  ],
+  "postrun_receipt_history_note": {
+    "finding": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRODUCTION_REVIEW_PIN_FINDING.json",
+    "correction": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRODUCTION_REVIEW_PIN_FINDING_CORRECTION.json",
+    "reconciliation_evidence": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_PRODUCTION_RECEIPT_RECONCILIATION_EVIDENCE.json",
+    "old_exact_reviewed_receipt": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/artifacts/349cc96b3ba05808aacefecf754828d606971ca6c37ee907d0380f637c87b8a9/COMPLETION.json",
+      "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f"
+    },
+    "newer_receipt_as_observed": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+      "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+    },
+    "runtime_binding_effect": "All10critical actual-run bindings match; code/scientific-input/test fields equal preserved reviewed original. The producer receipt/documentation-history clarification is not grounds to cancel or rerun the already completed exact calculation. Existing reviewer/coordinator may record an additive alias/snapshot reconciliation without changing this immutable run.",
+    "actual_run_predates_MainSAM_alert": true,
+    "not_a_whole_paper_hold": true
+  },
+  "no_new_workload_by_MainSAM": {
+    "solver_calls": 0,
+    "field_reads": 0,
+    "property_calls": 0,
+    "parser_or_observer_replay": 0,
+    "statistics_recomputation": 0,
+    "actual_run_retry": 0
+  },
+  "next_owner": "Coordinator and writer integrate the completed scalar comparisons with case/source/role limits. Continue remaining path/pressure/thermal evidence under their separate actual eligibility; no automatic new native study."
+}

@@ -1,0 +1,120 @@
+{
+  "utc": "2026-12-18T06:03:11.308504+00:00",
+  "owner": "MainSAM",
+  "status": "REVIEWED_RECEIPT_METADATA_REBIND_REQUIRED_BEFORE_DISPATCH_NO_CODE_DEFECT_FOUND",
+  "review": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/REVIEW.json",
+    "sha256": "ae6a644d0b33f3e5fcbc0d83a79717a7e2e0ae86fe19feadd6bbb59a7d7df64d"
+  },
+  "critical_checked_refs": [
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/evaluator.py",
+        "sha256": "b07d6a5840ad7c2706965eb94161400ff659254360d300f2684c92db018be06a",
+        "bytes": 18785
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/evaluator.py",
+        "sha256": "b07d6a5840ad7c2706965eb94161400ff659254360d300f2684c92db018be06a"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/run.py",
+        "sha256": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128",
+        "bytes": 11801
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/run.py",
+        "sha256": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/test_admitted.py",
+        "sha256": "6330e47667ad78c1bbd06a944c9f078fbeb8765b94da969be5a091b845aa5366",
+        "bytes": 5996
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/test_admitted.py",
+        "sha256": "6330e47667ad78c1bbd06a944c9f078fbeb8765b94da969be5a091b845aa5366"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/test_runner.py",
+        "sha256": "f3a5b16a2bf9999675e51f9fe66c57bf047d0eeb5d03d27a3ca49f061445bc0e",
+        "bytes": 4825
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/test_runner.py",
+        "sha256": "f3a5b16a2bf9999675e51f9fe66c57bf047d0eeb5d03d27a3ca49f061445bc0e"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+        "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+        "bytes": 7146
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+        "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/COMPLETION.json",
+        "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+        "bytes": 7146
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/COMPLETION.json",
+        "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/FINAL_PINS.json",
+        "sha256": "7e79d47f58f33cfa689177d2ed17f71928b8bed050cc086524fc167c561ff5d1",
+        "bytes": 8577
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/evaluator_v3/FINAL_PINS.json",
+        "sha256": "7e79d47f58f33cfa689177d2ed17f71928b8bed050cc086524fc167c561ff5d1"
+      }
+    }
+  ],
+  "mismatches": [
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+        "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+        "bytes": 7146
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/evaluator_v3/RECEIPT.json",
+        "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+      }
+    },
+    {
+      "expected": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/COMPLETION.json",
+        "sha256": "ecee1922fded653360d756f4bbeb418053ba3487f1942c61e2fd9d01d62e905f",
+        "bytes": 7146
+      },
+      "actual": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/pipeline/production_v2/COMPLETION.json",
+        "sha256": "31bf6ca001ab14f42944d7e762ed680faaffa83edaf5603273a5173f657831b5"
+      }
+    }
+  ],
+  "same_author_generation": false,
+  "code_and_composition_refs_match": true,
+  "scope": "Exact terminal receipt identity mismatch only; independent core/composition acceptance and accepted36scalar source checks are not reopened. MainSAM did not edit owner code/review/receipts or run tests.",
+  "required_action": "Existing author/reviewer/coordinator reconcile the two overwritten receipt references: preserve reviewed original bytes if available and current bytes, explain metadata change, and issue one small additive exact-receipt binding or reference an immutable reviewed snapshot. Bind it in actual dispatch. Do not mutate the issued review, silently ignore hashes, rerun science or repeat source/whole-method reviews.",
+  "if_already_dispatched": "Preserve exact actual terminal/receipts and report actual guard outcome; do not cancel, repair in-place or automatically retry.",
+  "no_new_scientific_gate": true,
+  "native_calls": 0,
+  "actual_metric_calls": 0
+}

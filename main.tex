@@ -15,7 +15,7 @@
 
 \section{Abstract}
 
-A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper identifies three separately labelled terminal-search comparisons as primary and retains the legacy comparison as secondary context, across four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new solve, parameter fit or scientific release is introduced.
+A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper identifies three separately labelled terminal-search comparisons as primary and retains the legacy comparison as secondary context, across four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new native solve, observer or parameter fit is performed by this manuscript integration.
 
 \section{Introduction: SAM and the question addressed here}
 
@@ -33,7 +33,7 @@ The resulting argument proceeds from actual cases and inputs to governing balanc
 
 \section{Selected primary and legacy source lanes}
 
-MainSAM's source-lane guidance (see source/input companions) selects search\_\allowbreak 00, search\_\allowbreak 01 and search\_\allowbreak 02 as PRIMARY terminal-campaign comparisons. Each keeps its own exact input, command, completion, freeze and received-result ancestry. The legacy frozen ten-case report is a separately labelled secondary reproduction and diagnostic context. A shared coefficient point, byte-identical deck or alias does not by itself establish execution or observation equivalence.
+\href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/SAM_SUPPORT_LOCK_GUIDANCE.json}{MainSAM's source-lane guidance} selects search\_\allowbreak 00, search\_\allowbreak 01 and search\_\allowbreak 02 as PRIMARY terminal-campaign comparisons. Each keeps its own exact input, command, completion, freeze and received-result ancestry. The legacy frozen ten-case report is a separately labelled secondary reproduction and diagnostic context. A shared coefficient point, byte-identical deck or alias does not by itself establish execution or observation equivalence.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.26087\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.25000\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.48913\linewidth-6pt\relax}}
@@ -46,11 +46,11 @@ Shared retrospective assessment & One six-case execution associated with the thr
 legacy\_\allowbreak frozen\_\allowbreak ten\_\allowbreak case\_\allowbreak report & SECONDARY reproduction and existing diagnostic context & Retain its own source/receiver/run identity; not a terminal-lane substitute. \\
 \bottomrule\end{longtable}\endgroup
 
-The accepted terminal assessment receipt (see source/input companions) binds all three exact training freezes to the shared six-case execution. This ancestry is the basis for the single execution count; coefficient equality is not the basis. No test-error winner is selected, and all six cases remain retrospective.
+The \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/PRIMARY_FINAL_ASSESSMENT_RECEIPT.json}{accepted terminal assessment receipt} binds all three exact training freezes to the shared six-case execution. This ancestry is the basis for the single execution count; coefficient equality is not the basis. No test-error winner is selected, and all six cases remain retrospective.
 
-The original observation contract is eighteen training rows (four flow and fourteen fluid temperatures) and eighteen retrospective rows (six flow and twelve temperatures). Wall temperatures, heat paths and pressure remain diagnostic. Physical32 mapping remains NULL. The quantitative legacy tables and issued legacy heat figure below retain that lane label; they are not relabelled terminal results. Lane-specific primary numerical tables require their actual typed received outputs and original receiver/source bindings before integration, without a new observer or scorer.
+The original observation contract is eighteen training rows (four flow and fourteen fluid temperatures) and eighteen retrospective rows (six flow and twelve temperatures). Wall temperatures, heat paths and pressure remain diagnostic. Physical32 mapping remains NULL. The quantitative legacy tables and issued legacy heat figure below retain that lane label; they are not relabelled terminal results. Lane-specific primary scalar tables below now transcribe accepted immutable outputs with their exact receiver/source bindings; no new observer or scoring is performed by the paper workflow.
 
-The thermal-profile completion (see source/input companions) receives source readiness only, with the typed thermal-support catalog (see source/input companions). It does not receive endpoint/profile values, admit observations, grade predictions or qualify physical equivalence. Typed NULL endpoint receiving and mixed-radius limits remain explicit; no new score or runtime is selected.
+The \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/THERMAL_READINESS_COMPLETION.json}{thermal-profile completion} receives source readiness only, with the \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/THERMAL_SUPPORT.json}{typed thermal-support catalog}. It does not receive endpoint/profile values, admit observations, grade predictions or qualify physical equivalence. Typed NULL endpoint receiving and mixed-radius limits remain explicit; that source-readiness packet alone selects no score or native runtime. The accepted original scalar comparison below is distinct from pending endpoint/profile receiving.
 
 \section{Legacy case and input contract before results}
 
@@ -370,7 +370,7 @@ Actual standalone input [S202], original case record [S190], native command [S19
 
 \subsection{Received observation definitions and scientific lanes}
 
-The coordinator's source-definition freeze (see source/input companions), case matrix (see source/input companions) and observation contract (see source/input companions) freeze all ten case identities, exact provenance and existing observation definitions. The status is SOURCE\_\allowbreak DEFINITIONS\_\allowbreak FROZEN\_\allowbreak REVIEW\_\allowbreak PENDING. That source-definition freeze alone did not select a scientific lane, admit observations or authorize scoring. MainSAM subsequently selected the existing source lanes described above; no new observation, score or runtime was selected. Original candidate headers in the copied packet remain preserved under the coordinator's freeze notice.
+The coordinator's \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/CONTRACT_FREEZE_RECEIPT.json}{source-definition freeze}, \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/CASE_MATRIX.json}{case matrix} and \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/CASE_AND_OBSERVATIONS.md}{observation contract} freeze all ten case identities, exact provenance and existing observation definitions. The status is SOURCE\_\allowbreak DEFINITIONS\_\allowbreak FROZEN\_\allowbreak REVIEW\_\allowbreak PENDING. That source-definition freeze alone did not select a scientific lane, admit observations or authorize scoring. MainSAM subsequently selected the existing source lanes described above; the source-only guidance selected no new observation or native runtime; accepted scalar postprocessing is documented below. Original candidate headers in the copied packet remain preserved under the coordinator's freeze notice.
 
 The quantitative tables in this paper retain the legacy frozen comparison. Three later terminal-winner input lanes remain separately identified in the matrix; they are not merged with the legacy decks merely because a coefficient point is shared. The original training contract contains four flow and fourteen fluid-temperature rows, while the separate later common comparison uses four flows and five temperatures. All six retrospective cases retain six flows and twelve temperatures. Those row sets and their objectives are not interchangeable.
 
@@ -476,7 +476,7 @@ Let P be total solid generation, Qw outward solid exterior transfer, Qwf wall-to
 P-Q_w-Q_{wf}=0,\qquad Q_{wf}+Q_c-Q_{cap}=0,\qquad P+Q_c-Q_w-Q_{cap}=0.
 \]
 
-Because heater power $P$ and signed supplied cooler duty $Q_c$ are prescribed, the accepted steady reduced balance constrains total modeled ambient rejection $Q_w+Q_{cap}$ to their net input $P+Q_c$, within the existing 0.01 W global balance gate. Local temperatures, circulation and the division of that rejection among wall and cap paths remain conditional predictions under the fitted closures. Matching total rejection to this prescribed net budget is therefore not an independent prediction or validation of total heat loss or cooler capacity. Local path comparisons remain necessary and retain their support limitations. The original reduced-balance checker (see source/input companions) records the unchanged residual and gate; it was not executed for this clarification.
+Because heater power $P$ and signed supplied cooler duty $Q_c$ are prescribed, the accepted steady reduced balance constrains total modeled ambient rejection $Q_w+Q_{cap}$ to their net input $P+Q_c$, within the existing 0.01 W global balance gate. Local temperatures, circulation and the division of that rejection among wall and cap paths remain conditional predictions under the fitted closures. Matching total rejection to this prescribed net budget is therefore not an independent prediction or validation of total heat loss or cooler capacity. Local path comparisons remain necessary and retain their support limitations. The \href{https://github.com/Andresfierro231/sam-report/blob/main/sources/heat/check_native_balances.py#L225-L250}{original reduced-balance checker} records the unchanged residual and gate; it was not executed for this clarification.
 
 Cap heat is counted once. The core cooler sections pipe\_\allowbreak 10 and pipe\_\allowbreak 11 have no native wall or film state; a zero wall-to-fluid entry there records an absent exchange path, not zero applied cooler removal. Adjacent ordinary-wall temperatures cannot be reassigned to unsupported cooler surfaces.
 
@@ -623,9 +623,145 @@ The preceding Salt3 case table defines the physical question, inputs, boundary/i
 
 Global SC\_\allowbreak WF carries the retained Darcy multiplier. The ordinary wall parameter object supplies hydraulic area/diameter, cylindrical radius, layer thicknesses, materials and radial elements; pipe\_\allowbreak 00 references that object and adds its actual axial length and fluid mesh. User\_\allowbreak defined\_\allowbreak WF\_\allowbreak parameters selects the 64/Re friction form, while fluid\_\allowbreak conduction=false is an explicit fluid switch. These friction settings do not identify the native thermal film correlation. The wall dimension declaration does not independently prove axial solid connectivity.
 
-The complete Salt3 executed input [S083], native command [S074], completion [S082] and source translation [S077] preserve the complete case. MODEL\_\allowbreak AND\_\allowbreak INPUTS.md (see source/input companions) provides all ten full case records and the source/input index. The shared base/coefficient/mask composition above is a later portable reconstruction; it is not substituted for the standalone deck that actually ran.
+The complete Salt3 executed input [S083], native command [S074], completion [S082] and source translation [S077] preserve the complete case. \href{https://github.com/Andresfierro231/sam-report/blob/main/MODEL_AND_INPUTS.md}{MODEL\_\allowbreak AND\_\allowbreak INPUTS.md} provides all ten full case records and the source/input index. The shared base/coefficient/mask composition above is a later portable reconstruction; it is not substituted for the standalone deck that actually ran.
 
 Each case's exact command preserves application path, launcher/CLI overrides and runtime configuration. Completion and native endpoint proofs remain distinct from source preparation and numerical acceptance. Source-to-binary correspondence is limited by the original evidence; hashing today cannot recreate a historical build proof.
+
+\section{Accepted primary scalar comparisons}
+
+\subsection{Actual model, inputs and observation support before results}
+
+Read the \href{https://github.com/Andresfierro231/sam-report/blob/main/PRIMARY_CASE_AND_INPUTS.md}{full primary case/model/boundary/input tables}, \href{https://github.com/Andresfierro231/sam-report/blob/main/accepted/PRIMARY_CASE_AND_INPUTS.original.md}{original primary export case record}, and \href{https://github.com/Andresfierro231/sam-report/blob/main/contracts/CASE_AND_OBSERVATIONS.md}{frozen observation contract} before the discrepancies below. Each of search\_\allowbreak 00, search\_\allowbreak 01 and search\_\allowbreak 02 retains its own executed decks, commands, completions and accepted source ancestry. The preceding governing balances, assumed property laws and closure limits explain the model; the primary records control each actual case. Missing original CFD evolution controls and uncertainty remain explicit rather than being reconstructed.
+
+The comparison uses specified heater powers, ambient conditions and supplied cooler removal. It solves steady circulation and fluid/wall temperatures under the retained fitted closures and original numerical gates. The new operation is saved-scalar postprocessing of already received simulations, not a new simulation, observer, interpolation or fit. Its processing duration is not the archived simulation cost. \href{https://github.com/Andresfierro231/sam-report/blob/main/accepted/actual_scalars/RESULTS.json}{RESULTS.json} places full case and observation context before its metrics; \href{https://github.com/Andresfierro231/sam-report/blob/main/accepted/actual_scalars/COMPLETION.json}{COMPLETION.json} records exact code/data/source bindings, and \href{https://github.com/Andresfierro231/sam-report/blob/main/accepted/actual_scalars/MainSAM_RECEIVING.json}{MainSAM receiving} bounds the accepted reporting scope.
+
+Ten actual case records yield thirty archive-lane case views, thirty-six unique original scalar pairs and one hundred eight labelled observation views. The accepted output contains one hundred two source-defined reporting groups. These are provenance/reporting counts, not numbers of independent experiments or native solver invocations. The shared six-case assessment is counted once through its accepted ancestry. The three primary labels and secondary legacy context remain distinct, even where accepted source reuse leads to repeated numbers.
+
+The accepted completion and \href{https://github.com/Andresfierro231/sam-report/blob/main/accepted/actual_scalars/MainSAM_RECEIVING.json}{MainSAM receiving/history records} control evaluation status; preparation labels in source snapshots remain historical text. Both reviewed receipt generations, including the \href{https://github.com/Andresfierro231/sam-report/blob/main/accepted/actual_scalars/ORIGINAL_REVIEWED_COMPLETION.json}{original reviewed completion}, are preserved additively with the immutable result. No original record is replaced, and no retry is needed for the closed receipt-history clarification.
+
+\subsection{Meaning of the discrepancies and completeness}
+
+Discrepancy means SAM minus the original source-defined CFD reference: negative indicates underprediction and positive indicates overprediction. Mass-flow discrepancies use kg/s and temperature discrepancies use K. Flow bias is the signed mean, MAE the mean absolute discrepancy, RMSE the root mean square discrepancy and maximum the largest absolute discrepancy, under the frozen source-group weights. Unit flow weights are comparison-case weights, not uncertainty, duration, area or normalization weights. Maximum-case locations are copied from the result.
+
+Temperature rows are individual admitted observation pairs. The displayed signed discrepancy is the accepted single-observation bias; no new pooled temperature statistic is formed. The earlier mixed-operator objectives/legacy pooled statistics remain separately labelled historical and are not replaced or extended by these source groups. All numbers below are transcribed from the immutable accepted result, rounded only to nine significant digits for display. Full precision, expected support IDs, missing reasons and source/operator/window identities remain in the result and exported tables. No subtraction, averaging, reweighting or other metric evaluation is performed by the paper exporter.
+
+No arbitrary performance bands, uncertainty intervals or unsupported relative errors are introduced. Wall/heat/exterior/source-cooler/pressure quantities remain diagnostic and are not included in the new scalar metrics. Shares and full physical energy residuals remain withheld. Supplied cooler duty and the constrained net heat budget do not establish independent cooler capacity, total-loss prediction or physical validation.
+
+\subsection{Flow source groups}
+
+Salt1's training terminal-window mean is separate from the Salt2--4 instantaneous group. Each retrospective flow case remains its own comparison because common time-window equivalence is unresolved. These are the literal frozen source groups; none is created by pooling new operators. The required cases/supports and missing reasons accompany every reported group.
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.26087\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.25000\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.48913\linewidth-6pt\relax}}
+\toprule \textbf{ID} & \textbf{Original source group} & \textbf{Expected cases} \\ \midrule\endfirsthead
+\toprule \textbf{ID} & \textbf{Original source group} & \textbf{Expected cases} \\ \midrule\endhead
+F01 & flow\_\allowbreak training\_\allowbreak salt1\_\allowbreak terminal\_\allowbreak mean\_\allowbreak 7284\_\allowbreak 7884 & salt\_\allowbreak 1 \\
+F02 & flow\_\allowbreak training\_\allowbreak salt234\_\allowbreak instant\_\allowbreak facezone & salt\_\allowbreak 2, salt\_\allowbreak 3, salt\_\allowbreak 4 \\
+F03 & flow\_\allowbreak testing\_\allowbreak salt2\_\allowbreak lo5q\_\allowbreak source\_\allowbreak window\_\allowbreak unresolved & salt2\_\allowbreak lo5q \\
+F04 & flow\_\allowbreak testing\_\allowbreak salt2\_\allowbreak hi5q\_\allowbreak source\_\allowbreak window\_\allowbreak unresolved & salt2\_\allowbreak hi5q \\
+F05 & flow\_\allowbreak testing\_\allowbreak salt2\_\allowbreak lo10q\_\allowbreak source\_\allowbreak window\_\allowbreak unresolved & salt2\_\allowbreak lo10q \\
+F06 & flow\_\allowbreak testing\_\allowbreak salt2\_\allowbreak hi10q\_\allowbreak source\_\allowbreak window\_\allowbreak unresolved & salt2\_\allowbreak hi10q \\
+F07 & flow\_\allowbreak testing\_\allowbreak salt4\_\allowbreak lo10q\_\allowbreak source\_\allowbreak window\_\allowbreak unresolved & salt4\_\allowbreak lo10q \\
+F08 & flow\_\allowbreak testing\_\allowbreak salt4\_\allowbreak hi10q\_\allowbreak source\_\allowbreak window\_\allowbreak unresolved & salt4\_\allowbreak hi10q \\
+\bottomrule\end{longtable}\endgroup
+
+\subsubsection{search\_\allowbreak 00 flow: source-defined groups [kg/s]}
+
+\begin{landscape}
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}}
+\toprule \textbf{Group} & \textbf{Required cases} & \textbf{Missing} & \textbf{Bias} & \textbf{MAE} & \textbf{RMSE} & \textbf{Max absolute} & \textbf{Max case} \\ \midrule\endfirsthead
+\toprule \textbf{Group} & \textbf{Required cases} & \textbf{Missing} & \textbf{Bias} & \textbf{MAE} & \textbf{RMSE} & \textbf{Max absolute} & \textbf{Max case} \\ \midrule\endhead
+F01 & salt\_\allowbreak 1 & none & -0.000289388914 & 0.000289388914 & 0.000289388914 & 0.000289388914 & salt\_\allowbreak 1 \\
+F02 & salt\_\allowbreak 2, salt\_\allowbreak 3, salt\_\allowbreak 4 & none & 0.000874872571 & 0.000874872571 & 0.000902320136 & 0.00116508307 & salt\_\allowbreak 4 \\
+F03 & salt2\_\allowbreak lo5q & none & 0.000348561361 & 0.000348561361 & 0.000348561361 & 0.000348561361 & salt2\_\allowbreak lo5q \\
+F04 & salt2\_\allowbreak hi5q & none & 0.000941944823 & 0.000941944823 & 0.000941944823 & 0.000941944823 & salt2\_\allowbreak hi5q \\
+F05 & salt2\_\allowbreak lo10q & none & 0.000277566912 & 0.000277566912 & 0.000277566912 & 0.000277566912 & salt2\_\allowbreak lo10q \\
+F06 & salt2\_\allowbreak hi10q & none & 0.000895629597 & 0.000895629597 & 0.000895629597 & 0.000895629597 & salt2\_\allowbreak hi10q \\
+F07 & salt4\_\allowbreak lo10q & none & 0.000709479961 & 0.000709479961 & 0.000709479961 & 0.000709479961 & salt4\_\allowbreak lo10q \\
+F08 & salt4\_\allowbreak hi10q & none & 0.00147948593 & 0.00147948593 & 0.00147948593 & 0.00147948593 & salt4\_\allowbreak hi10q \\
+\bottomrule\end{longtable}\endgroup
+\end{landscape}
+
+\subsubsection{search\_\allowbreak 01 flow: source-defined groups [kg/s]}
+
+\begin{landscape}
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}}
+\toprule \textbf{Group} & \textbf{Required cases} & \textbf{Missing} & \textbf{Bias} & \textbf{MAE} & \textbf{RMSE} & \textbf{Max absolute} & \textbf{Max case} \\ \midrule\endfirsthead
+\toprule \textbf{Group} & \textbf{Required cases} & \textbf{Missing} & \textbf{Bias} & \textbf{MAE} & \textbf{RMSE} & \textbf{Max absolute} & \textbf{Max case} \\ \midrule\endhead
+F01 & salt\_\allowbreak 1 & none & -0.000289388914 & 0.000289388914 & 0.000289388914 & 0.000289388914 & salt\_\allowbreak 1 \\
+F02 & salt\_\allowbreak 2, salt\_\allowbreak 3, salt\_\allowbreak 4 & none & 0.000874872571 & 0.000874872571 & 0.000902320136 & 0.00116508307 & salt\_\allowbreak 4 \\
+F03 & salt2\_\allowbreak lo5q & none & 0.000348561361 & 0.000348561361 & 0.000348561361 & 0.000348561361 & salt2\_\allowbreak lo5q \\
+F04 & salt2\_\allowbreak hi5q & none & 0.000941944823 & 0.000941944823 & 0.000941944823 & 0.000941944823 & salt2\_\allowbreak hi5q \\
+F05 & salt2\_\allowbreak lo10q & none & 0.000277566912 & 0.000277566912 & 0.000277566912 & 0.000277566912 & salt2\_\allowbreak lo10q \\
+F06 & salt2\_\allowbreak hi10q & none & 0.000895629597 & 0.000895629597 & 0.000895629597 & 0.000895629597 & salt2\_\allowbreak hi10q \\
+F07 & salt4\_\allowbreak lo10q & none & 0.000709479961 & 0.000709479961 & 0.000709479961 & 0.000709479961 & salt4\_\allowbreak lo10q \\
+F08 & salt4\_\allowbreak hi10q & none & 0.00147948593 & 0.00147948593 & 0.00147948593 & 0.00147948593 & salt4\_\allowbreak hi10q \\
+\bottomrule\end{longtable}\endgroup
+\end{landscape}
+
+\subsubsection{search\_\allowbreak 02 flow: source-defined groups [kg/s]}
+
+\begin{landscape}
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.12500\linewidth-6pt\relax}}
+\toprule \textbf{Group} & \textbf{Required cases} & \textbf{Missing} & \textbf{Bias} & \textbf{MAE} & \textbf{RMSE} & \textbf{Max absolute} & \textbf{Max case} \\ \midrule\endfirsthead
+\toprule \textbf{Group} & \textbf{Required cases} & \textbf{Missing} & \textbf{Bias} & \textbf{MAE} & \textbf{RMSE} & \textbf{Max absolute} & \textbf{Max case} \\ \midrule\endhead
+F01 & salt\_\allowbreak 1 & none & -0.000289388914 & 0.000289388914 & 0.000289388914 & 0.000289388914 & salt\_\allowbreak 1 \\
+F02 & salt\_\allowbreak 2, salt\_\allowbreak 3, salt\_\allowbreak 4 & none & 0.000874872571 & 0.000874872571 & 0.000902320136 & 0.00116508307 & salt\_\allowbreak 4 \\
+F03 & salt2\_\allowbreak lo5q & none & 0.000348561361 & 0.000348561361 & 0.000348561361 & 0.000348561361 & salt2\_\allowbreak lo5q \\
+F04 & salt2\_\allowbreak hi5q & none & 0.000941944823 & 0.000941944823 & 0.000941944823 & 0.000941944823 & salt2\_\allowbreak hi5q \\
+F05 & salt2\_\allowbreak lo10q & none & 0.000277566912 & 0.000277566912 & 0.000277566912 & 0.000277566912 & salt2\_\allowbreak lo10q \\
+F06 & salt2\_\allowbreak hi10q & none & 0.000895629597 & 0.000895629597 & 0.000895629597 & 0.000895629597 & salt2\_\allowbreak hi10q \\
+F07 & salt4\_\allowbreak lo10q & none & 0.000709479961 & 0.000709479961 & 0.000709479961 & 0.000709479961 & salt4\_\allowbreak lo10q \\
+F08 & salt4\_\allowbreak hi10q & none & 0.00147948593 & 0.00147948593 & 0.00147948593 & 0.00147948593 & salt4\_\allowbreak hi10q \\
+\bottomrule\end{longtable}\endgroup
+\end{landscape}
+
+Repeated test rows are labelled views of the one accepted six-case execution, not three new tests. The single-case groups preserve their unresolved temporal support; the Salt2--4 group alone summarizes its admitted instantaneous training observations. Full source/group membership and maximum locations remain in \href{https://github.com/Andresfierro231/sam-report/blob/main/data/PRIMARY_FLOW_TABLE.json}{PRIMARY\_\allowbreak FLOW\_\allowbreak TABLE.json}.
+
+\subsection{Individual temperature observation pairs}
+
+The original observations include transport-weighted temperatures, direct point-probe arithmetic means and reconstructed ray/core values. Their spatial support and temporal operation remain unchanged, as explained in the case/observation tables above. A native one-dimensional component temperature is not automatically an identical three-dimensional surface/profile observable. Pair IDs below are display labels in source order, not rankings; exact original observation IDs, coordinates/local position, reference operator/window and source pointers are in \href{https://github.com/Andresfierro231/sam-report/blob/main/data/PRIMARY_TEMPERATURE_TABLE.json}{PRIMARY\_\allowbreak TEMPERATURE\_\allowbreak TABLE.json}. Each label represents one expected support per lane, with its own missing reason, rather than a homogeneous pooled temperature sample.
+\begin{landscape}
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.14286\linewidth-6pt\relax}}
+\toprule \textbf{Pair ID} & \textbf{Case} & \textbf{Native component} & \textbf{Missing supports} & \textbf{search\_\allowbreak 00 deltaT [K]} & \textbf{search\_\allowbreak 01 deltaT [K]} & \textbf{search\_\allowbreak 02 deltaT [K]} \\ \midrule\endfirsthead
+\toprule \textbf{Pair ID} & \textbf{Case} & \textbf{Native component} & \textbf{Missing supports} & \textbf{search\_\allowbreak 00 deltaT [K]} & \textbf{search\_\allowbreak 01 deltaT [K]} & \textbf{search\_\allowbreak 02 deltaT [K]} \\ \midrule\endhead
+T01 & salt\_\allowbreak 1 & pipe\_\allowbreak 00 & none & 2.50213385 & 2.50213385 & 2.50213385 \\
+T02 & salt\_\allowbreak 1 & pipe\_\allowbreak 04 & none & 1.34086703 & 1.34086703 & 1.34086703 \\
+T03 & salt\_\allowbreak 3 & pipe\_\allowbreak 17 & none & 5.28895297 & 5.28895297 & 5.28895297 \\
+T04 & salt\_\allowbreak 3 & pipe\_\allowbreak 24 & none & 4.96154075 & 4.96154075 & 4.96154075 \\
+T05 & salt\_\allowbreak 3 & pipe\_\allowbreak 10 & none & 4.84976104 & 4.84976104 & 4.84976104 \\
+T06 & salt\_\allowbreak 3 & pipe\_\allowbreak 02\_\allowbreak quartz & none & 4.5846448 & 4.5846448 & 4.5846448 \\
+T07 & salt\_\allowbreak 2 & pipe\_\allowbreak 17 & none & 4.68689688 & 4.68689688 & 4.68689688 \\
+T08 & salt\_\allowbreak 2 & pipe\_\allowbreak 24 & none & 4.36533737 & 4.36533737 & 4.36533737 \\
+T09 & salt\_\allowbreak 2 & pipe\_\allowbreak 10 & none & 4.23920568 & 4.23920568 & 4.23920568 \\
+T10 & salt\_\allowbreak 2 & pipe\_\allowbreak 02\_\allowbreak quartz & none & 4.00537723 & 4.00537723 & 4.00537723 \\
+T11 & salt\_\allowbreak 4 & pipe\_\allowbreak 17 & none & 5.55665276 & 5.55665276 & 5.55665276 \\
+T12 & salt\_\allowbreak 4 & pipe\_\allowbreak 24 & none & 5.18752242 & 5.18752242 & 5.18752242 \\
+T13 & salt\_\allowbreak 4 & pipe\_\allowbreak 10 & none & 5.09894124 & 5.09894124 & 5.09894124 \\
+T14 & salt\_\allowbreak 4 & pipe\_\allowbreak 02\_\allowbreak quartz & none & 4.76861565 & 4.76861565 & 4.76861565 \\
+T15 & salt2\_\allowbreak lo5q & pipe\_\allowbreak 00 & none & 7.34048037 & 7.34048037 & 7.34048037 \\
+T16 & salt2\_\allowbreak lo5q & pipe\_\allowbreak 04 & none & 5.87867915 & 5.87867915 & 5.87867915 \\
+T17 & salt2\_\allowbreak hi5q & pipe\_\allowbreak 00 & none & 12.8118591 & 12.8118591 & 12.8118591 \\
+T18 & salt2\_\allowbreak hi5q & pipe\_\allowbreak 04 & none & 11.2817326 & 11.2817326 & 11.2817326 \\
+T19 & salt2\_\allowbreak lo10q & pipe\_\allowbreak 00 & none & 6.77585643 & 6.77585643 & 6.77585643 \\
+T20 & salt2\_\allowbreak lo10q & pipe\_\allowbreak 04 & none & 5.46776392 & 5.46776392 & 5.46776392 \\
+T21 & salt2\_\allowbreak hi10q & pipe\_\allowbreak 00 & none & 11.464999 & 11.464999 & 11.464999 \\
+T22 & salt2\_\allowbreak hi10q & pipe\_\allowbreak 04 & none & 10.2434329 & 10.2434329 & 10.2434329 \\
+T23 & salt4\_\allowbreak lo10q & pipe\_\allowbreak 00 & none & 6.90563521 & 6.90563521 & 6.90563521 \\
+T24 & salt4\_\allowbreak lo10q & pipe\_\allowbreak 04 & none & 5.7746785 & 5.7746785 & 5.7746785 \\
+T25 & salt4\_\allowbreak hi10q & pipe\_\allowbreak 00 & none & 11.6418663 & 11.6418663 & 11.6418663 \\
+T26 & salt4\_\allowbreak hi10q & pipe\_\allowbreak 04 & none & 10.5498595 & 10.5498595 & 10.5498595 \\
+\bottomrule\end{longtable}\endgroup
+\end{landscape}
+
+The table reports local, source-defined discrepancies rather than an overall thermal accuracy grade. Positive and negative values retain their sign, and no new cross-observation mean, RMSE, percentage or uncertainty band is inferred. Any repeated values are justified only by the accepted receiver/source ancestry preserved with each view. Local support, averaging and property/closure limitations remain part of interpretation.
+
+\subsection{What the accepted scalar comparison establishes}
+
+These accepted saved-data calculations make the source-defined flow groups and individual temperature discrepancies available for all ten cases under the three primary labels. They do not assess independent cooler performance, wall/heat/pressure fidelity or experimental physical validity. Full path/pressure/wall-profile assessment remains open under its own evidence gates. Historical mixed objectives remain at their issued sources: the new result explicitly leaves their replacement unavailable. The secondary legacy results below remain historical context, not new primary pooled temperature scores.
 
 \section{Legacy solver acceptance and execution records}
 
@@ -731,9 +867,9 @@ salt4\_\allowbreak lo10q & fluid\_\allowbreak temperature [K] & 2 & 6.34015685 &
 
 No measurement-noise distribution, input covariance or calibrated discrepancy distribution is supplied. Reference temporal support and observation operators differ. Mesh sensitivity, calibration-member sensitivity and reference discrepancy therefore cannot be combined into a probability-based uncertainty band without another justified model.
 
-\section{Hydraulic and thermal performance evidence}
+\section{Secondary legacy performance evidence}
 
-The error tables above quantify supported observations; they do not supply universal pass/fail tolerances for a physical loop. The following evidence statuses grade what can presently be assessed. They are descriptive reporting categories, not new numerical gates, arbitrary letter grades or probability statements. PAPER-006 must establish any additional justified performance criteria before new scoring.
+The error tables above quantify supported observations; they do not supply universal pass/fail tolerances for a physical loop. The following evidence statuses grade what can presently be assessed. They are descriptive reporting categories, not new numerical gates, arbitrary letter grades or probability statements. PAPER-006 froze qualified reporting definitions; no arbitrary performance criteria or physical-error tolerance was introduced. The accepted primary section uses literal flow groups and individual temperature pairs.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.26087\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.25000\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.48913\linewidth-6pt\relax}}
@@ -783,7 +919,7 @@ C03 & direct\_\allowbreak cap / pipe\_\allowbreak 19 & pipe\_\allowbreak 19 \\
 C04 & direct\_\allowbreak cap / pipe\_\allowbreak 29 & pipe\_\allowbreak 29 \\
 \bottomrule\end{longtable}\endgroup
 
-The machine-readable group map (see source/input companions) and all signed case/group rates [S207] retain CFD patch membership, signs and watts. The following common model-path table identifies what each quantity means before the numerical heat comparison.
+The \href{https://github.com/Andresfierro231/sam-report/blob/main/data/COMPARISON_GROUPS.json}{machine-readable group map} and all signed case/group rates [S207] retain CFD patch membership, signs and watts. The following common model-path table identifies what each quantity means before the numerical heat comparison.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr 0.26087\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.25000\linewidth-6pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.48913\linewidth-6pt\relax}}
@@ -880,7 +1016,7 @@ The actual case/model/BC tables above control every row. The figure displays the
 
 \begin{landscape}\begin{figure}[p]\centering\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{figures/heat_difference.pdf}\caption{Legacy-lane signed regional heat-transfer differences in watts for all four training and six retrospective cases. Source: issued SIGNED\_\allowbreak HEAT\_\allowbreak COMPARISON.csv; display groups: COMPARISON\_\allowbreak GROUPS.json. Color shows descriptive computational differences, not physical error bounds.}\end{figure}\end{landscape}
 
-The cap and inner groups retain different physical meanings. Interpret their patterns using the pathway table and unresolved branch-temperature/operator qualifications, rather than treating a uniform color as a fitted local resistance. The plot receipt (see source/input companions) identifies its source hash and programmatic layout checks; the figure has not been visually inspected.
+The cap and inner groups retain different physical meanings. Interpret their patterns using the pathway table and unresolved branch-temperature/operator qualifications, rather than treating a uniform color as a fitted local resistance. The \href{https://github.com/Andresfierro231/sam-report/blob/main/data/FIGURE_RECEIPT.json}{plot receipt} identifies its source hash and programmatic layout checks; the figure has not been visually inspected.
 
 \section{Legacy pressure differences, friction and buoyancy}
 
@@ -980,8 +1116,8 @@ PAPER-001 & Source definitions frozen; independent review pending & MainSAM sele
 PAPER-003 & Source-supported physical-section/path crosswalk and conservative per-case ledger, including explicit NULL/unallocated terms & Issued16-inner/four-cap groups and source-only ledger schemas are received; physical32 mapping and unmatched evaluated quantities remain NULL. Full film/conduction/exterior/storage/branch ledger is incomplete. \\
 PAPER-004 & Matched hydraulic metrics and mechanical/pressure decomposition across all ten & Flow errors and native diagnostics exist; matched CFD irreversible local loss is unqualified. \\
 PAPER-005 & Matched fluid/wall profile and heat-loss-share assessment & Source readiness catalog received; actual endpoint/profile receiving stays NULL. Wall/interface, complete path partition and temporal support remain incomplete. \\
-PAPER-006 & Freeze metrics/justified criteria before additional scoring; independent numerical review & Original raw-unit errors are reused; no new grade thresholds or uncertainty bounds introduced. \\
-PAPER-007 & One versioned compact dataset/pipeline with exact producer receipts & Existing data drive current tables/figure; no duplicate native or field campaign. \\
+PAPER-006 & Qualified definitions and actual scalar receiving accepted & Source-group flow metrics and individual temperature pairs are copied from the immutable result; no relative/diagnostic/physical-validation promotion. \\
+PAPER-007 & Immutable saved-scalar evaluation completed and received & RESULTS/COMPLETION and MainSAM receiving are preserved; writer only transcribes outputs. Remaining non-scalar analysis is separate; no rerun. \\
 \bottomrule\end{longtable}\endgroup
 
 The writer's exact coordination request, task ACK and publication receipt are retained with the author request bundle. Each incoming analysis must identify its actual case, input/config/CLI/completion, physical support, signs/units, exposure and evidence limits. Unavailable quantities remain explicit rather than receiving plausible values. This working-paper status allows useful source publication while the named assessment work proceeds.
@@ -990,7 +1126,7 @@ The writer's exact coordination request, task ACK and publication receipt are re
 
 The active author-selected source is GitHub Andresfierro231/sam-report. The original main.tex is preserved in Git history and history/initial\_\allowbreak main.tex. The earlier blocked Overleaf route and issued local technical report are historical evidence, not current publication dependencies. SOURCE\_\allowbreak INDEX.md/JSON preserve exact original paths, compact copies and hashes; TECHNICAL\_\allowbreak REPORT.md is the prior issued existing-evidence report, including its historical status statements. MODEL\_\allowbreak AND\_\allowbreak INPUTS.md and inputs/ preserve the runnable historical standalone decks separately from portable include reconstructions.
 
-Run python3 tools/plot\_\allowbreak heat\_\allowbreak difference.py to reproduce the figure from the issued CSV, python3 tools/render\_\allowbreak latex.py to render this Markdown into native LaTeX, and bash build.sh to compile. These operations do not launch SAM/CFD or recompute the original scores. The checked PDF is paper.pdf; build receipts record actual compiler identity. Visual PDF/image inspection requires separate named approval.
+Run python3 tools/present\_\allowbreak actual\_\allowbreak scalars.py to transcribe accepted scalar outputs without evaluating them, and python3 tools/plot\_\allowbreak heat\_\allowbreak difference.py to reproduce the figure from the issued CSV, python3 tools/render\_\allowbreak latex.py to render this Markdown into native LaTeX, and bash build.sh to compile. These operations do not launch SAM/CFD or recompute the original scores. The checked PDF is paper.pdf; build receipts record actual compiler identity. Visual PDF/image inspection requires separate named approval.
 
 \section{References}
 

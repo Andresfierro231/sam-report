@@ -1,0 +1,40 @@
+{
+  "utc": "2026-12-18T05:22:36.271457+00:00",
+  "status": "REPORTING_DEFINITIONS_FROZEN_WITH_INDEPENDENT_REVIEW_QUALIFICATIONS",
+  "task": "SAM-CFD-PAPER-006",
+  "contract": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/METRICS_CONTRACT.json",
+    "sha256": "2d654b1e876806e8a4349996b5c0ad1f4f188b31b8d7b8f8bb902d51c1298c0b"
+  },
+  "sources": {
+    "reviewed_candidate": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/metrics_definition/METRICS_CONTRACT.json",
+      "sha256": "838fe649a711c17a37281a50867c478efbcfa0f9a3a29bca7853f209f6aaebdf"
+    },
+    "reviewed_definitions": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/metrics_definition/DEFINITIONS.md",
+      "sha256": "abe57148f61641a5800d330403485c353bd5a2c7d3099e159ae298dd85672f4d"
+    },
+    "support_lock": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SUPPORT_RECEIPT.json",
+      "sha256": "dc5ec4a843a965916fb77bceb193bca049bde08881a825238e9a06e574c88f32"
+    },
+    "MainSAM_lane_selection": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_SUPPORT_LOCK_GUIDANCE.json",
+      "sha256": "4af17fcab5d156361470b6bc7c2bd9ade0c03084ab92cc7b9dacb3345fef1928"
+    },
+    "independent_review": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/numerics_review/REVIEW.json",
+      "sha256": "737d3c91120a7bd4262e680d40cfa5bde0412eecfa53ffb6ac911f0bcef8ddf3"
+    }
+  },
+  "dispositions": {
+    "Q1": "exact candidate/definitions/support/MainSAM hashes pinned; three primary lanes/legacy separation explicit",
+    "Q2": "literal per-operator strata, historical mixed objectives separate and original arithmetic operators preserved",
+    "Q3": "accepted sharedsix ancestry bound once; diagnostic exclusions explicit",
+    "Q4_Q5": "actual evaluator implementation/review requirements only, not actual execution approval",
+    "Q6": "stale navigation pointers retained as planning snapshots; scientific sources unchanged"
+  },
+  "actual_evaluation_released": false,
+  "early_source_freeze": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CONTRACT_FREEZE_RECEIPT.json"
+}
