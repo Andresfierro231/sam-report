@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "parent_preserved": "1ed254f127db7469d5155509d4311ca3c43dda35",
+  "accepted_scalar_result_completion_receiving_and_section_bytes_unchanged": true,
+  "figure_bytes_unchanged": true,
+  "global_exterior_includes_caps_warning": true,
+  "section_exterior_excludes_caps_warning": true,
+  "native_copy_producers_executed": false,
+  "numeric_math_performed": false,
+  "visual_inspection": false
+}

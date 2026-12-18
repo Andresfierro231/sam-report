@@ -1,0 +1,20 @@
+{
+  "sentence_coherence_review": "completed",
+  "paragraph_jobs": [
+    "purpose and scope",
+    "case-first engineering model",
+    "ten actual cases and execution lineage",
+    "provenance and missingness",
+    "section/global distinction and mapping limits",
+    "units and diagnostic definitions",
+    "literal CSV preview",
+    "reproduction and validity limits"
+  ],
+  "remaining_scientific_limits": [
+    "physical32 CFD support",
+    "matched local heat/pressure operators",
+    "full energy/storage equivalence",
+    "CFD uncertainty",
+    "independent cooler prediction"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": "TEN_ORIGINAL_GLOBAL_MODEL_LEDGERS_COPIED_NO_NEW_MATH",
+  "utc": "2026-12-18T06:32:19.722744+00:00",
+  "exit_code": 0,
+  "elapsed_s": 0.21225017699907767,
+  "inputs": {
+    "handoff": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/inbox/mainSAM_native_reporting_next_step_01.json",
+      "sha256": "681c8b2e56ade00615e3c15668d2acc07704c17477dc414b6a7580d7cdd15017",
+      "bytes": 2990
+    },
+    "SAM_NATIVE_SECTION_DIAGNOSTIC_RECEIVING.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_NATIVE_SECTION_DIAGNOSTIC_RECEIVING.json",
+      "sha256": "aea6ae69c5566cc886a5796232bced2b4cba55c6326794be4f5a10f41786b48b",
+      "bytes": 908708
+    },
+    "SAM_NATIVE_GLOBAL_BUDGET_RECEIVING.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_NATIVE_GLOBAL_BUDGET_RECEIVING.json",
+      "sha256": "279fd0599b92606a96d750a65512530219049fa17d9e613ae66174cfec87c974",
+      "bytes": 52076
+    },
+    "SAM_ACTUAL_EVALUATION_RECEIVING.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_ACTUAL_EVALUATION_RECEIVING.json",
+      "sha256": "db5201b62a1654a40e8bad104c10b2b0ae5f09f7b884d4909d9e285b02d8bb96",
+      "bytes": 8127
+    },
+    "primary_casebook": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/CASE_AND_INPUTS.md",
+      "sha256": "ac06ae78ba4c93018bbdc3edbfbde697af2c2985e59d4c70a1732f977256cdcd",
+      "bytes": 168869
+    }
+  },
+  "producer": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/copy_ledgers.py",
+    "sha256": "59ffb83fc2c74ab17fbe03b7b3d6e81a6464aca9c6d34a8ab0764aedb479ac10",
+    "bytes": 9557
+  },
+  "outputs": {
+    "GLOBAL_MODEL_LEDGERS.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/GLOBAL_MODEL_LEDGERS.json",
+      "sha256": "4729d087fe114294b9c9de7dc05cc06088b9b16528de300ad16c2e5f937b66eb",
+      "bytes": 93560
+    },
+    "GLOBAL_MODEL_LEDGERS.csv": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/GLOBAL_MODEL_LEDGERS.csv",
+      "sha256": "9b597a79e10cb8a224a83f572b28757ab5966142f9e9f47899e0999d6106fb8c",
+      "bytes": 35471
+    },
+    "CASE_CONTEXT.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/CASE_CONTEXT.md",
+      "sha256": "0a54fe33e0db4cae09fcf7fa1cf98716d16b217b35831d11a8be3ff8bbed7d02",
+      "bytes": 70150
+    },
+    "PREVIEW.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/PREVIEW.md",
+      "sha256": "cf6a0ededf56c8a61c377fdd309147a326e48d651b3050d2ec5606c55a06fa3f",
+      "bytes": 281
+    },
+    "COPY_CHECKS.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/COPY_CHECKS.json",
+      "sha256": "3be3c468f772cf27c934c4f16a646b5f06e11fda2554801f3ae540b243654c0d",
+      "bytes": 433
+    }
+  },
+  "scope": "Bounded issued-native-model accounting, not whole PAPER003004 completion, new CFD observation or physical validation.",
+  "no_new_scientific_math_or_calls": true
+}

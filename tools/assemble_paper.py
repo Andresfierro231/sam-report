@@ -187,6 +187,7 @@ s=s.replace('PAPER-006 must establish any additional justified performance crite
 s=s.replace('| PAPER-006 | Freeze metrics/justified criteria before additional scoring; independent numerical review | Original raw-unit errors are reused; no new grade thresholds or uncertainty bounds introduced. |','| PAPER-006 | Qualified definitions and actual scalar receiving accepted | Source-group flow metrics and individual temperature pairs are copied from the immutable result; no relative/diagnostic/physical-validation promotion. |')
 s=s.replace('| PAPER-007 | One versioned compact dataset/pipeline with exact producer receipts | Existing data drive current tables/figure; no duplicate native or field campaign. |','| PAPER-007 | Immutable saved-scalar evaluation completed and received | RESULTS/COMPLETION and MainSAM receiving are preserved; writer only transcribes outputs. Remaining non-scalar analysis is separate; no rerun. |')
 s=s.replace('## Hydraulic and thermal performance evidence','## Secondary legacy performance evidence')
+s=s.replace('## Legacy solver acceptance and execution records',(R/'NATIVE_MODEL_ACCOUNTING.md').read_text()+'\n## Legacy solver acceptance and execution records')
 (R/'REPORT.md').write_text(s)
 model='''# Actual SAM model and inputs
 

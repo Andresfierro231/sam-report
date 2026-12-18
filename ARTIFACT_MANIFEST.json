@@ -1,5 +1,5 @@
 {
-  "scope": "Accepted immutable scalar comparisons, separately labelled primary lanes and legacy context; primary cases/inputs first; no evaluation rerun or diagnostic promotion",
+  "scope": "Accepted scalar publication retained; literal320native section rows/10original global ledgers added, no new accounting math/CFD pairing/grades",
   "files": [
     {
       "path": ".gitignore",
@@ -8,13 +8,13 @@
     },
     {
       "path": "BUILD_RECEIPT.json",
-      "bytes": 532,
-      "sha256": "fdd3e5bda0e0f38086c2ed130e66f221dc0a1dc22a14f05181c8bc82c8ecb7bc"
+      "bytes": 534,
+      "sha256": "d9a32c8817db3a1f87b816a4cf29cc3549f18e5ee4580df18427106395effabe"
     },
     {
       "path": "MANUSCRIPT_STATUS.json",
-      "bytes": 2374,
-      "sha256": "576e60976ac465baed105b4dca75a0ff0d03c03d6093f9403e12ea70e90a5875"
+      "bytes": 2787,
+      "sha256": "228c05d839a6bbeec1e29dfeb14c1edc9f61e9c009099568048ac21da0cd2e1b"
     },
     {
       "path": "MODEL_AND_INPUTS.md",
@@ -22,9 +22,14 @@
       "sha256": "35c3a3e2f59a6889698c1607e7686d60a8b2e38538dc11a60541d3baa80c58bc"
     },
     {
+      "path": "NATIVE_MODEL_ACCOUNTING.md",
+      "bytes": 8677,
+      "sha256": "89e61277483b13c8ee2fc0be83be30f4301b89bc7c44970480310b25445e5fbc"
+    },
+    {
       "path": "PAPER_CHECKS.json",
       "bytes": 1087,
-      "sha256": "d8c74f57e79f2dfee574b146c5d94ceb1e89913eee7ef0cd036f4e8951fb4636"
+      "sha256": "6ff55051052ed81b25d95a400d1053ac1cce64c03012ed96e009f939058ca7b7"
     },
     {
       "path": "PRIMARY_CASE_AND_INPUTS.md",
@@ -38,23 +43,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 6492,
-      "sha256": "976ffd1b1fba68161b77eca622e6658bd3ac80a0d59cb0b9eea2f2aea7b36eb7"
+      "bytes": 7155,
+      "sha256": "1b0596ee0d8a462342435f0b0923a58ee09f7d8e65520877f080ea6e2c7561e1"
     },
     {
       "path": "RENDER_RECEIPT.json",
       "bytes": 316,
-      "sha256": "3f6373d360315e2fc33ff31a790c756442ff82997413179308d79bd082c8b5fa"
+      "sha256": "90c18924b3bb087679168062c017c6fc27e4cd06a119f49608b377bf6b24b035"
     },
     {
       "path": "REPORT.md",
-      "bytes": 117809,
-      "sha256": "cd6a09c7b641ab4ae490490d2eb849f9b7bebb22c4f98d4bd0b550eb2919fc59"
+      "bytes": 126487,
+      "sha256": "710029b909a96bbd9bc9e73ff287234aa7eb7566342a4133c1e0841fb231b377"
     },
     {
       "path": "SOURCE_INDEX.json",
-      "bytes": 120241,
-      "sha256": "7a6311b43452bc3f0a98175cb3d881be55b4eec2ba87d1553ec79e0b9de082eb"
+      "bytes": 120326,
+      "sha256": "27d847980e87488f0f5623230a6ddc027e3960197c1dc747caaefee6e531f327"
     },
     {
       "path": "SOURCE_INDEX.md",
@@ -162,6 +167,96 @@
       "sha256": "2d16a3806a0cc59c1ebfc3da2382c9f41f8dbe8f9f8a0357cd5f2907e65c3128"
     },
     {
+      "path": "accepted/native_accounting/NATIVE_ACCOUNTING_HANDOFF.md",
+      "bytes": 7194,
+      "sha256": "a714ecbfba5e7f4a8836ef08e438907c2f8e3cf30543819846a1809414894f79"
+    },
+    {
+      "path": "accepted/native_accounting/NATIVE_ACCOUNTING_RECEIVING.json",
+      "bytes": 7505,
+      "sha256": "91aa307745b3d0c11074e8c0ca77dfa223d987766e237aeb8cebb13a8dc4fc12"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/ACCOUNTING_GUIDE.md",
+      "bytes": 10035,
+      "sha256": "3c8fa9c924a034b54b502c37d0b86896fc1c00504c346dc79134bb2d4a7f5cb2"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/CASE_CONTEXT.md",
+      "bytes": 70150,
+      "sha256": "0a54fe33e0db4cae09fcf7fa1cf98716d16b217b35831d11a8be3ff8bbed7d02"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/COMPLETION.json",
+      "bytes": 4077,
+      "sha256": "b6850a7cba868a4c5d3da4a788fd8f51f8eebeb981b78d21bb2c2ef21e482422"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/COPY_CHECKS.json",
+      "bytes": 433,
+      "sha256": "3be3c468f772cf27c934c4f16a646b5f06e11fda2554801f3ae540b243654c0d"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/COPY_RECEIPT.json",
+      "bytes": 4919,
+      "sha256": "88f1b1842030e39f46c57712160284587fe5b0c9c52a51c6f6d767c4b7d430cd"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/GLOBAL_MODEL_LEDGERS.csv",
+      "bytes": 35471,
+      "sha256": "9b597a79e10cb8a224a83f572b28757ab5966142f9e9f47899e0999d6106fb8c"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/GLOBAL_MODEL_LEDGERS.json",
+      "bytes": 93560,
+      "sha256": "4729d087fe114294b9c9de7dc05cc06088b9b16528de300ad16c2e5f937b66eb"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/PREVIEW.md",
+      "bytes": 281,
+      "sha256": "cf6a0ededf56c8a61c377fdd309147a326e48d651b3050d2ec5606c55a06fa3f"
+    },
+    {
+      "path": "accepted/native_accounting/native_global_ledgers_v1/WRITING_REVIEW.json",
+      "bytes": 16158,
+      "sha256": "152e17d20e255a77050fee656c4875ee32712936ef154f38ecd2e9b13db5803e"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/CHECKS.json",
+      "bytes": 18881,
+      "sha256": "9de48b1f87d6b0beace80a6fba338306efb2888156ebd65cb670ca3d2dc611de"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/COMPLETION.json",
+      "bytes": 985,
+      "sha256": "8518bd0d72c4bbdf946b649ed78c065a607cf7fe4082daa8a292feb2528ff22c"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/NATIVE_SECTION_TABLE.csv",
+      "bytes": 5644549,
+      "sha256": "5d7869166c78572c1c5f6d6ec7ae795ddba878d4032c433213599ce74f326a5b"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/NATIVE_SECTION_TABLE.json",
+      "bytes": 6598163,
+      "sha256": "63d1d3c0e9f2f44f4aa212aab82e0e7cd108e900be14457b583364ba1726b1b6"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/README.md",
+      "bytes": 14004,
+      "sha256": "aff2fa358df0fcd6a9b6aa6577c85d4439f397e181bd789d44b079f37dcf0b85"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/WRITING_REVIEW.json",
+      "bytes": 587,
+      "sha256": "c8e694557a801bb1638585267facf55f15e939928cda96bfcb76f03f5f43cd61"
+    },
+    {
+      "path": "accepted/native_accounting/native_sections_v1/copy_native_sections.py",
+      "bytes": 6962,
+      "sha256": "e5d0d4467b3fee659f408dbf21d5f64dc3a477d4b636687ba9da0b42ecbad1c1"
+    },
+    {
       "path": "build.sh",
       "bytes": 2066,
       "sha256": "810cc9a736a3b2d84f01ee8937d908485683c57aa6bbca9df70a7bfe17be280b"
@@ -267,6 +362,21 @@
       "sha256": "8d27c315dc54eafed4d22ef4d3b567929673a43f659315c0db34ad530f5bab78"
     },
     {
+      "path": "data/NATIVE_ACCOUNTING_IMPORT.json",
+      "bytes": 8886,
+      "sha256": "28fb62f67f8ac375631351ff3241035289c3367d851011230d5463c8eda59801"
+    },
+    {
+      "path": "data/NATIVE_ACCOUNTING_PRESENTATION.json",
+      "bytes": 473,
+      "sha256": "a5d5d4b13cb8c58dc8b652ca45dcb51aafd59afb40434138977ba868b12fc803"
+    },
+    {
+      "path": "data/NATIVE_ACCOUNTING_SCOPED_CHECKS.json",
+      "bytes": 413,
+      "sha256": "334a1e57d4371df5399a63354b6a7531abb8ffeb03a653c6b18c4115bd5b4296"
+    },
+    {
       "path": "data/PAPER_SCOPE.json",
       "bytes": 486,
       "sha256": "e525853074b59619cbd11063d9ffe896af4cf6d6faee0f3a3b79358aafff7eba"
@@ -290,6 +400,11 @@
       "path": "editorial/HEAT_FRAMING_REVIEW.md",
       "bytes": 938,
       "sha256": "160cac65bb7005d9ea077485335aebd6b421eef1f298a24724f596299611a587"
+    },
+    {
+      "path": "editorial/NATIVE_ACCOUNTING_REVIEW.md",
+      "bytes": 2830,
+      "sha256": "62f73dcc2d0c2046d904e4256deb0777638af4f03c97ab75b3b517e2979be77a"
     },
     {
       "path": "editorial/SENTENCE_REVIEW.json",
@@ -1973,18 +2088,18 @@
     },
     {
       "path": "main.tex",
-      "bytes": 172721,
-      "sha256": "3ac440be779cf01af162a0d49881e842fae3993820a6b7f5324aba371d179237"
+      "bytes": 185045,
+      "sha256": "9310dcf4b3f4ac3049e9f6cc1bd138346f45a1cddaab0c5f90b9a541969b8d1c"
     },
     {
       "path": "paper.pdf",
-      "bytes": 399144,
-      "sha256": "aa50d00d8a32eb0b8214334c279b37069107863d3a89e8bb582111d6d9ebe7f0"
+      "bytes": 408433,
+      "sha256": "1205cfaf1c181f5618e928cbcf2d9e3905bf56499c0e0d1640bd1af51d4bb4b7"
     },
     {
       "path": "reproduce.sh",
-      "bytes": 241,
-      "sha256": "f5fdf71adfd32cbc6396efcb10387f2d4708f863c1866a71aace5657f9a219a9"
+      "bytes": 284,
+      "sha256": "7099a0de746c861e66fc54b776c33f471b734def9f7886eb4baf703fc44e9cbe"
     },
     {
       "path": "sources/axial_interface/AXIAL_PROPERTY_COMPATIBILITY.md",
@@ -2268,8 +2383,8 @@
     },
     {
       "path": "tools/assemble_paper.py",
-      "bytes": 32047,
-      "sha256": "4f64f694afe248a916ba34a3c178269addf80f3bff7a9879384c6ed9ad3bb194"
+      "bytes": 32211,
+      "sha256": "d548a8069b613bdd80538eb3bc45c05176fbd456aeb5424b4454f22829b1550c"
     },
     {
       "path": "tools/plot_heat_difference.py",
@@ -2282,14 +2397,19 @@
       "sha256": "df8dd3ae672471f2e4309394ab7d24c9c65a7c11774b69a01c63e4d314f80f23"
     },
     {
+      "path": "tools/present_native_accounting.py",
+      "bytes": 8898,
+      "sha256": "a9e0f28dae6cfe30e265bf40b6819661cffdb8189620abd11c32064cb2918d37"
+    },
+    {
       "path": "tools/render_latex.py",
       "bytes": 5914,
       "sha256": "e86fd3e00b075be3bc4ee31669c0ac50b8596ef4c16f951104e3755e05c093a1"
     },
     {
       "path": "tools/verify_paper.py",
-      "bytes": 6944,
-      "sha256": "ffa68b47abfdffd734884e33b644b0faa2fd585e5a5b515ed66e265eb5f3e869"
+      "bytes": 7429,
+      "sha256": "2aba7ae2187e8dd8cfe2e95e4091fd3b0c7ece76c04372839d70f32dde985f70"
     }
   ]
 }

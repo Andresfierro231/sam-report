@@ -1866,5 +1866,6 @@
   ],
   "additional_accepted_source_index": "data/ACTUAL_RESULTS_IMPORT.json",
   "primary_case_input_tables": "PRIMARY_CASE_AND_INPUTS.md",
-  "scope_note": "Original entries preserve legacy/reference identities; accepted primary input/result copies are separately pinned, not substituted by coefficient equality"
+  "scope_note": "Original entries preserve legacy/reference identities; accepted primary input/result copies are separately pinned, not substituted by coefficient equality",
+  "additional_native_accounting_source_index": "data/NATIVE_ACCOUNTING_IMPORT.json"
 }

@@ -1,0 +1,51 @@
+{
+  "status": "BOUNDED_NATIVE_GLOBAL_ACCOUNTING_COMPLETE_NO_NEW_MATH",
+  "utc": "2026-12-18T06:33:34.336961+00:00",
+  "exit_code": 0,
+  "copy_receipt": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/COPY_RECEIPT.json",
+    "sha256": "88f1b1842030e39f46c57712160284587fe5b0c9c52a51c6f6d767c4b7d430cd",
+    "bytes": 4919
+  },
+  "outputs": {
+    "GLOBAL_MODEL_LEDGERS.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/GLOBAL_MODEL_LEDGERS.json",
+      "sha256": "4729d087fe114294b9c9de7dc05cc06088b9b16528de300ad16c2e5f937b66eb",
+      "bytes": 93560
+    },
+    "GLOBAL_MODEL_LEDGERS.csv": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/GLOBAL_MODEL_LEDGERS.csv",
+      "sha256": "9b597a79e10cb8a224a83f572b28757ab5966142f9e9f47899e0999d6106fb8c",
+      "bytes": 35471
+    },
+    "CASE_CONTEXT.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/CASE_CONTEXT.md",
+      "sha256": "0a54fe33e0db4cae09fcf7fa1cf98716d16b217b35831d11a8be3ff8bbed7d02",
+      "bytes": 70150
+    },
+    "ACCOUNTING_GUIDE.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/ACCOUNTING_GUIDE.md",
+      "sha256": "3c8fa9c924a034b54b502c37d0b86896fc1c00504c346dc79134bb2d4a7f5cb2",
+      "bytes": 10035
+    },
+    "WRITING_REVIEW.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/WRITING_REVIEW.json",
+      "sha256": "152e17d20e255a77050fee656c4875ee32712936ef154f38ecd2e9b13db5803e",
+      "bytes": 16158
+    },
+    "COPY_CHECKS.json": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/COPY_CHECKS.json",
+      "sha256": "3be3c468f772cf27c934c4f16a646b5f06e11fda2554801f3ae540b243654c0d",
+      "bytes": 433
+    },
+    "PREVIEW.md": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/native_global_ledgers_v1/PREVIEW.md",
+      "sha256": "cf6a0ededf56c8a61c377fdd309147a326e48d651b3050d2ec5606c55a06fa3f",
+      "bytes": 281
+    }
+  },
+  "validation": "Ten original case JSON objects and CSV strings/flags equal source; all required case/deck/CLI/completion paths exist; three handoff hashes verified; source gates and NULLs preserved.",
+  "scope": "Native-model global ledger reporting only. No section table duplication, sums, residual recalculation, shares, new metrics, targets, gates, native/field/property/parser/scorer calls, images or owner checkout edits.",
+  "whole_PAPER003004_complete": false,
+  "next": "Coordinator receives bounded artifact; writer may integrate with complete case/context and limits, separate section table and CFD evidence gates."
+}

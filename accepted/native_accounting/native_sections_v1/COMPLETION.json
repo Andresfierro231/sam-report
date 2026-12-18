@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETED_LITERAL_COPY_ONLY",
+  "utc": "2026-12-18T06:31:55.694557+00:00",
+  "exit_code": 0,
+  "elapsed_wall_seconds": 0.8105941699977848,
+  "actual_cases": 10,
+  "native_section_rows": 320,
+  "scientific_calls": 0,
+  "new_metrics": false,
+  "artifacts": {
+    "NATIVE_SECTION_TABLE.json": "63d1d3c0e9f2f44f4aa212aab82e0e7cd108e900be14457b583364ba1726b1b6",
+    "NATIVE_SECTION_TABLE.csv": "5d7869166c78572c1c5f6d6ec7ae795ddba878d4032c433213599ce74f326a5b",
+    "CHECKS.json": "9de48b1f87d6b0beace80a6fba338306efb2888156ebd65cb670ca3d2dc611de",
+    "copy_native_sections.py": "e5d0d4467b3fee659f408dbf21d5f64dc3a477d4b636687ba9da0b42ecbad1c1",
+    "README.md": "aff2fa358df0fcd6a9b6aa6577c85d4439f397e181bd789d44b079f37dcf0b85",
+    "WRITING_REVIEW.json": "c8e694557a801bb1638585267facf55f15e939928cda96bfcb76f03f5f43cd61"
+  },
+  "limits": "PAPER003004 not complete; no physical32 CFD pairing, new balance math, independent cooling prediction or physical validation."
+}

@@ -1,0 +1,321 @@
+{
+  "status": "PURPOSE_AND_SENTENCE_COHERENCE_REVIEW_COMPLETE",
+  "skill": "trident-writing",
+  "canonical_rules": "trident-writing/references/engineering-writing.md",
+  "paragraph_reverse_outline": [
+    {
+      "paragraph_central_idea": "Question and case scope",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The accounting question is where the retained native model sends the prescribed heating under each case\u2019s supplied cooler duty and ambient conditions.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "These are computational reduced-model records for four calibrated training cases and six previously exposed retrospective cases; they do not establish blind prediction or experimental validation.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Case context before values",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "Read the complete case tables below before using the ledger preview.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "They define the model, closures, topology and dimensions, material laws and range, prescribed boundaries and source allocation, fixed and estimated parameters, initialization, mesh, solver controls, original gates and observation limits for all ten actual cases.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Historical source and execution distinction",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The case tables preserve their original preparation definitions.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Actual deck hashes, saved command references and accepted completions establish what ran; preserved preparation headers are not execution evidence.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "The model is steady: output-event labels are not a simulated one-second transient, and recorded wall time is an execution cost rather than physical time.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Conditional model meaning",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The primary model solves pressure, axial velocity and fluid/layered-wall temperatures in a closed one-dimensional loop with radial wall conduction, bulk-film exchange, exterior convection and radiation.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Its source-declared heating and cooler removal constrain total steady modeled ambient rejection.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "A conditional partition can explain the model\u2019s heat paths, while agreement of that constrained total cannot independently assess cooler capacity or total heat-loss prediction.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Thermal units and signs",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "Every thermal field below is in watts (W).",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Specified solid generation is an input; the signed cooler source is negative for removal.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Solid exterior and direct-cap outputs use outward rejection, while positive wall-to-fluid exchange transfers heat internally into the fluid.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Ownership of global heat",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "GLOBAL exterior_heat_W already includes the direct-cap paths; adding direct_endcap_heat_out_W to that global field counts them twice.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "The companion SECTION exterior_heat_W denotes solid exterior transfer only and excludes caps.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Internal wall-to-fluid exchange must not be counted as a second ambient loss; it cancels between the connected model solid and fluid ledgers.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Correlated reduced residuals",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The global, solid and fluid reduced residuals are copied producer diagnostics, not newly calculated balances.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "They share the same inputs and internal exchanges and are algebraically related, so they are not three independent physical tests.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "The recorded section maximum is also copied; this task evaluates no new maximum, sum, residual, fraction, error or grade.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Original gates and missing physical support",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "Original numerical gate flags and the false CFD-match and physical-validation flags remain unchanged for each case.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Receiving a scalar discrepancy elsewhere does not upgrade those flags.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Physical32 CFD assignments, a complete enthalpy/work/storage ledger and a paired CFD local heat/pressure comparison remain explicit NULLs with reasons.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Pressure interpretation",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "Companion section pressures are in pascals (Pa) and follow each original native component coordinate.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Static pressure drop means pressure at the component start minus pressure at its end, and it can contain gravity and acceleration as well as resistance.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Static pressure, hydrostatically corrected p_rgh, total pressure, traction force, work and irreversible loss are distinct quantities.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Pressure remainder and allocation",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The selected wall-demand and signed gravity/acceleration terms are model diagnostics.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "The reconstructed pressure remainder is not the assembled native weak residual, a new convergence gate or a qualified CFD irreversible-loss measurement.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "A globally specified loss coefficient has no unique local allocation unless the owning source defines it; no arbitrary distribution over corners or sections is introduced here.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Resolution and lane boundaries",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The separate section-table owner reports the320 native component rows; this task copies only ten global case ledgers.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Four grouped cap sinks do not resolve seven independent cap predictions, and the eleven folded side-wall paths must not be counted again.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Legacy CFD group diagnostics retain their own cases, supports and operators and are not substituted for these terminal native ledgers.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Preview use",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "The following two rows preview the copied CSV only after the case and accounting definitions above.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "They retain the source\u2019s literal serialized values and are not rounded into new results or used for a derived comparison.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "Ten actual case records have thirty archive lane views; those views are not thirty independent simulations.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    },
+    {
+      "paragraph_central_idea": "Reproduction and scope",
+      "why_here": "Develop the objective, then case definition, physical accounting, limits, preview and reproduction in that order.",
+      "sentence_by_sentence": [
+        {
+          "sentence": "Run the command below from this directory to reproduce the literal copy, schema, path and equality checks.",
+          "purpose": "claim",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "The producer reads only the three pinned receiving records and the named case documentation, and invokes no original parser, scorer, observer, native solver, property function, field reader or image viewer.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        },
+        {
+          "sentence": "This is bounded native accounting support, not completion of all PAPER003/004 heat and pressure comparisons.",
+          "purpose": "explanation/qualification connecting to the preceding sentence",
+          "connection_checked": true,
+          "needed_at_this_point": true
+        }
+      ]
+    }
+  ],
+  "nine_contextual_questions_checked": [
+    "Objective and case before values",
+    "Concrete copying actions",
+    "Pressure/heat terms precise",
+    "Headings describe content",
+    "No repeated performance claims",
+    "No missing research decision invented",
+    "Signs/units and physical meaning preserved",
+    "Provenance in case/support files",
+    "Ownership and source attribution retained"
+  ],
+  "source_presentation_note": "Original case-table absolute residual bars escaped solely for valid Markdown table columns; original casebook unchanged and hashed.",
+  "author_comments": "No original author file or annotations edited; all files are new scoped companions.",
+  "remaining_evidence_limits": "Source gates/false CFD-physical flags and missing physical operators unchanged; writing review does not confer validation."
+}

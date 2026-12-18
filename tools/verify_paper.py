@@ -44,6 +44,8 @@ for lane in ['search_00','search_01','search_02']:
  for case in cases:
   base=R/'inputs/primary'/lane/'as_run'/case
   if H(base/'input.i')!=json.loads((base/'completion.json').read_text())['input_sha256']:problems.append('primary deck/completion '+lane+' '+case)
+for q in json.loads((R/'data/NATIVE_ACCOUNTING_IMPORT.json').read_text())['imports']:
+ if H(R/q['copy'])!=q['sha256']:problems.append('issued native accounting hash '+q['copy'])
 fig=json.loads((R/'data/FIGURE_RECEIPT.json').read_text());build=json.loads((R/'BUILD_RECEIPT.json').read_text());render=json.loads((R/'RENDER_RECEIPT.json').read_text())
 if fig['rows']!=200 or fig['cases']!=cases or fig['layout_outside_canvas']:problems.append('figure scope/layout')
 for name,h in fig['artifacts'].items():
@@ -59,7 +61,10 @@ secret=re.compile(rb'(?:github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,}|sk-pro
 for folder in ['inputs','sources','tools','data','history','contracts','accepted']:
  for p in (R/folder).rglob('*'):
   if p.is_file():
-   if p.stat().st_size>2500000:problems.append('oversize '+str(p.relative_to(R)))
+   if p.stat().st_size>2500000:
+    allowed={q['copy']:q for q in json.loads((R/'data/NATIVE_ACCOUNTING_IMPORT.json').read_text())['imports'] if q['copy'].endswith(('NATIVE_SECTION_TABLE.json','NATIVE_SECTION_TABLE.csv'))}
+    rec=allowed.get(str(p.relative_to(R)))
+    if not rec or p.stat().st_size!=rec['bytes'] or H(p)!=rec['sha256']:problems.append('oversize '+str(p.relative_to(R)))
    if p.suffix not in ['.pdf'] and secret.search(p.read_bytes()):problems.append('credential-like pattern '+str(p.relative_to(R)))
 x={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'PASS' if not problems else 'FAIL','cases':cases,'all_six_tests_in_main_paper':True,'source_input_records':len(idx),'initial_main_preserved':True,'checks':['immutable compact source hashes','actual deck/completion identities','case-before-result order','exact published heat/pressure rows','generated document local links','figure scope/bounds/hashes','current render and compile identity','no build warnings','initial author content preserved','bounded payload/credential-pattern check'],'problems':problems,'writer_new_scoring':False,'accepted_actual_metric_groups':102,'accepted_unique_pairs':36,'accepted_labelled_views':108,'native_calls':0,'visual_inspection':False,'analysis_status':'Accepted scalar comparison integrated; diagnostic/path/pressure/wall-profile work remains incomplete'}
 (R/'PAPER_CHECKS.json').write_text(json.dumps(x,indent=2)+'\n');print(json.dumps(x,indent=2));raise SystemExit(bool(problems))

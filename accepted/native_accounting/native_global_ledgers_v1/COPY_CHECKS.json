@@ -1,0 +1,12 @@
+{
+  "status": "LITERAL_COPY_CHECKS_PASSED",
+  "source_handoff_three_hashes_match": true,
+  "ten_unique_cases": true,
+  "original_case_objects_JSON_equal": true,
+  "CSV_ten_rows_value_strings_equal": true,
+  "original_flags_preserved": true,
+  "global_cap_already_included_warning_preserved": true,
+  "section_rows_copied": 0,
+  "sums_residuals_shares_metrics_or_original_scoring": 0,
+  "native_fields_profiles_properties_calls": 0
+}

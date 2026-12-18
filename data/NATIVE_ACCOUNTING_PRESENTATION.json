@@ -1,0 +1,12 @@
+{
+  "section_csv_sha256": "5d7869166c78572c1c5f6d6ec7ae795ddba878d4032c433213599ce74f326a5b",
+  "global_csv_sha256": "9b597a79e10cb8a224a83f572b28757ab5966142f9e9f47899e0999d6106fb8c",
+  "preview_case": "salt_1",
+  "preview_component": "pipe_00",
+  "global_rows": 10,
+  "section_rows": 320,
+  "numeric_strings_reformatted": false,
+  "sums_residuals_shares_ratios_maxima_or_grades_calculated": false,
+  "source_producers_executed": false,
+  "source_cells_preserved": true
+}

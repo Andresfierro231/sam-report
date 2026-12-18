@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-18T06:24:40.713557+00:00",
+  "as_of_utc": "2026-12-18T06:41:02.045440+00:00",
   "status": "WORKING_PAPER_ACCEPTED_SCALAR_RESULTS_INTEGRATED",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
@@ -35,5 +35,16 @@
     "shared_six": "one execution via accepted ancestry",
     "writer_evaluator_observer_rerun": false
   },
-  "receipt_history": "MainSAM alert closed; immutable result/completion and original reviewed receipt preserved additively; no retry"
+  "receipt_history": "MainSAM alert closed; immutable result/completion and original reviewed receipt preserved additively; no retry",
+  "native_accounting": {
+    "status": "issued native-only accounting integrated",
+    "section_rows": 320,
+    "global_ledgers": 10,
+    "global_exterior": "already includes caps",
+    "section_exterior": "solid exterior excludes caps",
+    "new_sums_residuals_shares_ratios_maxima_grades": false,
+    "paired_CFD_and_physical32": null,
+    "legacy_CFD": "separate",
+    "whole_PAPER003004_complete": false
+  }
 }
