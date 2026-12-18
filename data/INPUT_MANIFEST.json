@@ -1,5 +1,5 @@
 {
-  "scope": "Original input/export and as-run provenance; not a new run",
+  "scope": "SECONDARY legacy input/export and as-run provenance; not primary-lane execution proof or a new run",
   "cases": [
     "salt_1",
     "salt_2",

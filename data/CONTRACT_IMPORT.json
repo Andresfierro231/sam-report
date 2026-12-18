@@ -1,5 +1,5 @@
 {
-  "scope": "source-definition freeze and source-only heat schemas; no new numerical evaluation/admission",
+  "scope": "Source definitions, MainSAM selected existing source lanes, accepted shared-assessment ancestry and readiness only; no new observation/scoring/runtime",
   "imports": [
     {
       "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CONTRACT_FREEZE_RECEIPT.json",
@@ -42,6 +42,30 @@
       "copy": "contracts/PATH_LEDGER_SCHEMA.json",
       "sha256": "f120052828b925e859d82354b57ab8d3ea07b85b8bcd2745b65b0800c83f38b9",
       "bytes": 3035
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_SUPPORT_LOCK_GUIDANCE.json",
+      "copy": "contracts/SAM_SUPPORT_LOCK_GUIDANCE.json",
+      "bytes": 125104,
+      "sha256": "4af17fcab5d156361470b6bc7c2bd9ade0c03084ab92cc7b9dacb3345fef1928"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json",
+      "copy": "contracts/PRIMARY_FINAL_ASSESSMENT_RECEIPT.json",
+      "bytes": 54011,
+      "sha256": "cd7bc2ab063a5aefc3711b26577aaf156ad9fad2fa5791b3815056fe9d99097e"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/thermal_profiles/COMPLETION.json",
+      "copy": "contracts/THERMAL_READINESS_COMPLETION.json",
+      "bytes": 2141,
+      "sha256": "288c14a4235c827172ee30c09bdbd51bf5222a1e0b91c0cd3142bb86f3a54f3e"
+    },
+    {
+      "original": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/thermal_profiles/THERMAL_SUPPORT.json",
+      "copy": "contracts/THERMAL_SUPPORT.json",
+      "bytes": 1755650,
+      "sha256": "f04d4742694fcde739578d13925f4bbfb33e61c5fb9954da3235933f93635e9f"
     }
   ]
 }

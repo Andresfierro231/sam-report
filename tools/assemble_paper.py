@@ -9,7 +9,7 @@ intro='''# Thermal and hydraulic assessment of a retained SAM model against ten 
 
 ## Abstract
 
-A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper assesses an existing SAM model against four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new solve, parameter fit or scientific release is introduced.
+A reduced pipe-network model must reproduce circulation and temperature while representing the paths that carry heat into and out of a natural-circulation loop. This working paper identifies three separately labelled terminal-search comparisons as primary and retains the legacy comparison as secondary context, across four nominal CFD training cases and all six previously exposed heater-power tests. It explains the actual input, thermal and hydraulic closures, regional observations and numerical acceptance separately from physical validation. Existing quantitative comparisons are retained, and missing matched pressure, wall-temperature and path-budget evidence is assigned to explicit analysis tasks. Cooler duty remains a supplied boundary condition. No new solve, parameter fit or scientific release is introduced.
 
 ## Introduction: SAM and the question addressed here
 
@@ -31,6 +31,38 @@ contract=(R/'contracts/CASE_AND_OBSERVATIONS.md').read_text()
 start=contract.index('| Cases | Flow reference |');end=contract.index('\n\nThe six retrospective',start)
 observation='### Received observation definitions and scientific lanes\n\nThe coordinator’s [source-definition freeze](contracts/CONTRACT_FREEZE_RECEIPT.json), [case matrix](contracts/CASE_MATRIX.json) and [observation contract](contracts/CASE_AND_OBSERVATIONS.md) freeze all ten case identities, exact provenance and existing observation definitions. The status is SOURCE_DEFINITIONS_FROZEN_REVIEW_PENDING. This does not select a new model lane, admit observations or authorize scoring. Original candidate headers in the copied packet remain preserved under the coordinator’s freeze notice.\n\nThe quantitative tables in this paper retain the legacy frozen comparison. Three later terminal-winner input lanes remain separately identified in the matrix; they are not merged with the legacy decks merely because a coefficient point is shared. The original training contract contains four flow and fourteen fluid-temperature rows, while the separate later common comparison uses four flows and five temperatures. All six retrospective cases retain six flows and twelve temperatures. Those row sets and their objectives are not interchangeable.\n\nThe following received operator/window definitions explain the support before any reported errors. Typed missing windows remain NULL rather than assumed steady averages.\n\n'+contract[start:end]+'\n'
 s=s.replace('## What is fixed, fitted, enforced, predicted or unknown',observation+'\n## What is fixed, fitted, enforced, predicted or unknown')
+# MainSAM selected existing source lanes; do not transfer results by coefficient equality.
+lane_note='''## Selected primary and legacy source lanes
+
+[MainSAM’s source-lane guidance](contracts/SAM_SUPPORT_LOCK_GUIDANCE.json) selects search_00, search_01 and search_02 as PRIMARY terminal-campaign comparisons. Each keeps its own exact input, command, completion, freeze and received-result ancestry. The legacy frozen ten-case report is a separately labelled secondary reproduction and diagnostic context. A shared coefficient point, byte-identical deck or alias does not by itself establish execution or observation equivalence.
+
+| Source lane | Paper role | Required identity and counting |
+|---|---|---|
+| search_00 | PRIMARY terminal comparison | Exact search_00 freeze and all-ten input/command/completion bindings; retain label. |
+| search_01 | PRIMARY terminal comparison | Exact search_01 freeze and all-ten input/command/completion bindings; retain label. |
+| search_02 | PRIMARY terminal comparison | Exact search_02 freeze and all-ten input/command/completion bindings; retain label. |
+| Shared retrospective assessment | One six-case execution associated with the three exact freezes | Count once through the accepted deduplication receipt, not as three independent six-case tests. |
+| legacy_frozen_ten_case_report | SECONDARY reproduction and existing diagnostic context | Retain its own source/receiver/run identity; not a terminal-lane substitute. |
+
+The [accepted terminal assessment receipt](contracts/PRIMARY_FINAL_ASSESSMENT_RECEIPT.json) binds all three exact training freezes to the shared six-case execution. This ancestry is the basis for the single execution count; coefficient equality is not the basis. No test-error winner is selected, and all six cases remain retrospective.
+
+The original observation contract is eighteen training rows (four flow and fourteen fluid temperatures) and eighteen retrospective rows (six flow and twelve temperatures). Wall temperatures, heat paths and pressure remain diagnostic. Physical32 mapping remains NULL. The quantitative legacy tables and issued legacy heat figure below retain that lane label; they are not relabelled terminal results. Lane-specific primary numerical tables require their actual typed received outputs and original receiver/source bindings before integration, without a new observer or scorer.
+
+The [thermal-profile completion](contracts/THERMAL_READINESS_COMPLETION.json) receives source readiness only, with the [typed thermal-support catalog](contracts/THERMAL_SUPPORT.json). It does not receive endpoint/profile values, admit observations, grade predictions or qualify physical equivalence. Typed NULL endpoint receiving and mixed-radius limits remain explicit; no new score or runtime is selected.
+'''
+s=s.replace('## Case and input contract before results',lane_note+'\n## Legacy case and input contract before results')
+s=s.replace('This does not select a new model lane, admit observations or authorize scoring.','That source-definition freeze alone did not select a scientific lane, admit observations or authorize scoring. MainSAM subsequently selected the existing source lanes described above; no new observation, score or runtime was selected.')
+s=s.replace('## Solver acceptance and execution records','## Legacy solver acceptance and execution records')
+s=s.replace('## Fitting method, observed errors and uncertainty','## Legacy fitting method, observed errors and uncertainty')
+s=s.replace('### Per-case supported flow and temperature errors','### Legacy per-case supported flow and temperature errors')
+s=s.replace('## Regional heat comparison for all four training and six retrospective tests','## Legacy regional heat comparison for all four training and six retrospective tests')
+s=s.replace('### Legacy heat-transfer differences across all ten cases','### Legacy heat-transfer differences across all ten cases')
+s=s.replace('The figure displays the issued legacy-lane signed difference, SAM minus CFD,','The figure displays the issued legacy-lane signed difference, SAM minus CFD,')
+s=s.replace('![Legacy-lane signed regional heat-transfer differences in watts','![Legacy-lane signed regional heat-transfer differences in watts')
+s=s.replace('## Pressure differences, friction and buoyancy','## Legacy pressure differences, friction and buoyancy')
+s=s.replace('### Native Salt2 pressure budget','### Legacy native Salt2 pressure budget')
+s=s.replace('MainSAM selected three primary terminal lanes and a secondary legacy lane; original18training/18test flow-fluidT rows, no new admission/scoring.','All-ten source definitions received; MainSAM selected three separately labelled primary terminal lanes and a secondary legacy lane. No new observation admission/scoring.')
+s=s.replace('Source readiness catalog received; actual endpoint/profile receiving stays NULL. Wall/interface, complete path partition and temporal support remain incomplete.','Thermal readiness source catalog received; actual endpoint/profile receiving remains NULL. Wall/interface, complete path partition and temporal support remain incomplete.')
 # Annotated excerpt comprises literal selected lines, not a replacement runnable deck.
 deck=(R/'inputs/as_run/salt_3/input.i').read_text().splitlines()
 selected=deck[2:10]+['','# Selected ordinary wall parameter lines; remaining source deck is linked.']
@@ -85,7 +117,7 @@ The [machine-readable group map](data/COMPARISON_GROUPS.json) and [all signed ca
 | Cooler sections | Supplied signed fluid sink; core sections10/11 lack native wall/film states | Integral duty agreement does not qualify local wall flux, cooler skin temperature or independent capacity. |
 | Other axial/branch/storage paths | Explicit fluid_conduction=false and wall dim_wall=1; Steady execution | Selected inputs and documented intent do not prove the exact assembled historical wall operator; no transient storage inference. |
 '''
-s=s.replace('## Regional heat comparison for all four training and six retrospective tests',paths+'\n## Regional heat comparison for all four training and six retrospective tests')
+s=s.replace('## Legacy regional heat comparison for all four training and six retrospective tests',paths+'\n## Legacy regional heat comparison for all four training and six retrospective tests')
 grades='''## Hydraulic and thermal performance evidence
 
 The error tables above quantify supported observations; they do not supply universal pass/fail tolerances for a physical loop. The following evidence statuses grade what can presently be assessed. They are descriptive reporting categories, not new numerical gates, arbitrary letter grades or probability statements. PAPER-006 must establish any additional justified performance criteria before new scoring.
@@ -104,15 +136,15 @@ The error tables above quantify supported observations; they do not supply unive
 A useful assessment can therefore report flow/temperature errors and inspect grouped heat/pressure diagnostics now. It must leave unavailable wall, local-loss and complete-path conclusions open. No result has been promoted from an imposed input or a numerical receipt into independent physical validation.
 '''
 s=s.replace('## Section heat-transfer and heat-loss pathways',grades+'\n## Section heat-transfer and heat-loss pathways')
-figure='''### Heat-transfer differences across all ten cases
+figure='''### Legacy heat-transfer differences across all ten cases
 
-The actual case/model/BC tables above control every row. The figure displays the issued signed difference, SAM minus CFD, in watts for each shared group; it performs no new field extraction or scoring. Rows preserve the four training cases followed by all six retrospective tests. Left columns I01–I16 are the shared inner-wall groups; right columns C01–C04 are the separate cap paths defined in the group map. Positive values mean larger SAM fluid-to-wall or fluid-to-ambient transfer under that family’s sign convention. A common color scale compares magnitudes but does not make the two families additive or statistically independent.
+The actual case/model/BC tables above control every row. The figure displays the issued legacy-lane signed difference, SAM minus CFD, in watts for each shared group; it performs no new field extraction or scoring. Rows preserve the four training cases followed by all six retrospective tests. Left columns I01–I16 are the shared inner-wall groups; right columns C01–C04 are the separate cap paths defined in the group map. Positive values mean larger SAM fluid-to-wall or fluid-to-ambient transfer under that family’s sign convention. A common color scale compares magnitudes but does not make the two families additive or statistically independent.
 
-![Signed regional heat-transfer differences in watts for all four training and six retrospective cases. Source: issued SIGNED_HEAT_COMPARISON.csv; display groups: COMPARISON_GROUPS.json. Color shows descriptive computational differences, not physical error bounds.](figures/heat_difference.svg)
+![Legacy-lane signed regional heat-transfer differences in watts for all four training and six retrospective cases. Source: issued SIGNED_HEAT_COMPARISON.csv; display groups: COMPARISON_GROUPS.json. Color shows descriptive computational differences, not physical error bounds.](figures/heat_difference.svg)
 
 The cap and inner groups retain different physical meanings. Interpret their patterns using the pathway table and unresolved branch-temperature/operator qualifications, rather than treating a uniform color as a fitted local resistance. The [plot receipt](data/FIGURE_RECEIPT.json) identifies its source hash and programmatic layout checks; the figure has not been visually inspected.
 '''
-s=s.replace('## Pressure differences, friction and buoyancy',figure+'\n## Pressure differences, friction and buoyancy')
+s=s.replace('## Legacy pressure differences, friction and buoyancy',figure+'\n## Legacy pressure differences, friction and buoyancy')
 # Replace superseded active publication blocker with a live analysis ledger.
 s=s.split('## Sources and publication state')[0]
 s+='''## Incomplete analysis and coordinated next actions
@@ -121,10 +153,10 @@ The all-ten scope is fixed. Existing supported results are published here withou
 
 | Task | Required next deliverable | Current limit in this paper |
 |---|---|---|
-| PAPER-001 | Source definitions frozen; independent review pending | All-ten case matrix and observation definitions received, with legacy and terminal lanes separate; no new observation admission or scoring. |
+| PAPER-001 | Source definitions frozen; independent review pending | MainSAM selected three primary terminal lanes and a secondary legacy lane; original18training/18test flow-fluidT rows, no new admission/scoring. |
 | PAPER-003 | Source-supported physical-section/path crosswalk and conservative per-case ledger, including explicit NULL/unallocated terms | Issued16-inner/four-cap groups and source-only ledger schemas are received; physical32 mapping and unmatched evaluated quantities remain NULL. Full film/conduction/exterior/storage/branch ledger is incomplete. |
 | PAPER-004 | Matched hydraulic metrics and mechanical/pressure decomposition across all ten | Flow errors and native diagnostics exist; matched CFD irreversible local loss is unqualified. |
-| PAPER-005 | Matched fluid/wall profile and heat-loss-share assessment | Supported fluid rows exist; wall/interface, complete path partition and temporal support remain incomplete. |
+| PAPER-005 | Matched fluid/wall profile and heat-loss-share assessment | Source readiness catalog received; actual endpoint/profile receiving stays NULL. Wall/interface, complete path partition and temporal support remain incomplete. |
 | PAPER-006 | Freeze metrics/justified criteria before additional scoring; independent numerical review | Original raw-unit errors are reused; no new grade thresholds or uncertainty bounds introduced. |
 | PAPER-007 | One versioned compact dataset/pipeline with exact producer receipts | Existing data drive current tables/figure; no duplicate native or field campaign. |
 
@@ -145,7 +177,7 @@ Run python3 tools/plot_heat_difference.py to reproduce the figure from the issue
 (R/'REPORT.md').write_text(s)
 model='''# Actual SAM model and inputs
 
-This companion preserves the complete case/model/BC/input definitions before interpreting results. Read the main paper’s common table and every relevant case table first. The retained model is known-duty conditional; selected switches, documentation and assembled-term evidence remain distinct.
+This companion preserves the SECONDARY legacy case/model/BC/input definitions before interpreting its results. Primary search_00/01/02 source identities are separate in contracts/SAM_SUPPORT_LOCK_GUIDANCE.json; these legacy copies are not substituted by coefficient equality. Read the main paper’s common table and every relevant case table first. The retained model is known-duty conditional; selected switches, documentation and assembled-term evidence remain distinct.
 
 '''+(R/'TECHNICAL_REPORT.md').read_text().split('## Case and input contract before results',1)[1].split('## What is fixed, fitted, enforced, predicted or unknown',1)[0]
 model+='\n## Governing equations, dimensions, material laws and worked input\n\nThese are explained in REPORT.md before its result sections. Exact standalone inputs, native command/config/completion and all geometry/material/source files are in inputs/as_run/<case>/. Portable masks are in inputs/training/ and inputs/testing/ and include inputs/sam_base.i followed by inputs/model_coefficients.i. SOURCE_INDEX.json pins every original source and compact copy. No future template replaces an actual executed deck.\n'

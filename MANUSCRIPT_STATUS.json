@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-18T05:14:33.966581+00:00",
+  "as_of_utc": "2026-12-18T05:19:36.498530+00:00",
   "status": "WORKING_PAPER_ANALYSIS_INCOMPLETE",
   "active_repository": "Andresfierro231/sam-report",
   "all_four_training_and_all_six_retrospective_tests_in_main": true,
   "initial_revision_preserved": "55b7716809220428921837f6c9983bbca06ba836",
   "case_contract": "SOURCE_DEFINITIONS_FROZEN_REVIEW_PENDING",
-  "scientific_lane": "Existing legacy retained comparison; terminal-winner lanes distinct, no new lane selection",
+  "scientific_lane": "MainSAM source-only selection: search_00/01/02 PRIMARY separately labelled; legacy SECONDARY existing context",
   "heat_paths": "Existing16inner/fourcap diagnostic comparison; received source-only schemas, physical32 mapping NULL",
   "performance_grades": "Raw published discrepancies and descriptive evidence statuses; no arbitrary thresholds/new scoring",
   "remaining": [
@@ -23,5 +23,7 @@
   "author_request": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/REQUEST.md",
   "coordinator": "/root/paper_ops",
   "writer_exclusive_checkout": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/manuscripts/sam-report",
-  "Overleaf": "Superseded active target; previous source/auth evidence retained"
+  "Overleaf": "Superseded active target; previous source/auth evidence retained",
+  "shared_test_count": "One shared six-case execution through accepted dedup receipt; not three independent tests",
+  "thermal_readiness": "Received source-only catalog; actual endpoint/profile values not received"
 }

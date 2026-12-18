@@ -1,8 +1,8 @@
 {
-  "utc": "2026-12-18T05:09:01.027996+00:00",
+  "utc": "2026-12-18T05:20:18.728143+00:00",
   "source": "sources/heat/SIGNED_HEAT_COMPARISON.csv",
   "source_sha256": "14b6eab96cc5293dc3cb57b77f4983e49910c23375c6468d812ba227fb409b3f",
-  "producer_sha256": "b60f371be8eb836cd9a0ef74eaca248c74874726b5b45ccb41ea961134458351",
+  "producer_sha256": "dac94894eb745103c575104a8a5b87d32d200d8a3a90f016f8d06f8e96b2ef61",
   "rows": 200,
   "cases": [
     "salt_1",
@@ -16,6 +16,7 @@
     "salt4_lo10q",
     "salt4_hi10q"
   ],
+  "source_lane": "SECONDARY legacy frozen ten-case context",
   "display": "Existing signed Delta_SAM_minus_CFD_W only; no new scoring/field reduction",
   "group_membership_equal_across_all_cases": true,
   "layout_outside_canvas": [],
@@ -26,7 +27,7 @@
   "matplotlib": "3.4.3",
   "visual_inspection": false,
   "artifacts": {
-    "figures/heat_difference.svg": "ae5c6eb4c9c0ed14afc0a4cf2a71241d5574c671e2a2f418287f93218665bc25",
-    "figures/heat_difference.pdf": "fce3c5c2b4d1efe3b0706f3fa4f0dbb802382d094cfe920109dbb581f46c3983"
+    "figures/heat_difference.svg": "b8d9af4d2a9f96c5eb890a4d1421cca87b78507410387b53d487aeef9c021549",
+    "figures/heat_difference.pdf": "a847780cb669f34555a7e829bf9e1e5882efae172c22ffbcc018de4f5a69e903"
   }
 }

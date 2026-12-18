@@ -26,6 +26,7 @@ for family in ['inner','caps']:
 vmax=max(abs(float(q['Delta_SAM_minus_CFD_W'])) for q in rows)
 plt.rcParams.update({'font.size':12,'axes.labelsize':14,'axes.titlesize':16,'xtick.labelsize':12,'ytick.labelsize':12,'svg.fonttype':'none'})
 fig,axes=plt.subplots(1,2,figsize=(10,6),gridspec_kw={'width_ratios':[16,4]},constrained_layout=True,sharey=True)
+fig.suptitle('Legacy lane: issued diagnostic differences',fontsize=16)
 labels=['Salt1 [train]','Salt2 [train]','Salt3 [train]','Salt4 [train]','Salt2 -5% [test]','Salt2 +5% [test]','Salt2 -10% [test]','Salt2 +10% [test]','Salt4 -10% [test]','Salt4 +10% [test]']
 for ax,(gg,a),title in zip(axes,blocks,['Inner-wall groups','Cap paths']):
  im=ax.imshow(a,aspect='auto',cmap='RdBu_r',vmin=-vmax,vmax=vmax,interpolation='nearest')
@@ -42,5 +43,5 @@ assert not outside,('text outside canvas',outside)
 (R/'figures').mkdir(exist_ok=True)
 for ext in ['svg','pdf']:fig.savefig(R/f'figures/heat_difference.{ext}')
 plt.close(fig)
-receipt={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':str(src.relative_to(R)),'source_sha256':hashlib.sha256(src.read_bytes()).hexdigest(),'producer_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'rows':200,'cases':cases,'display':'Existing signed Delta_SAM_minus_CFD_W only; no new scoring/field reduction','group_membership_equal_across_all_cases':True,'layout_outside_canvas':outside,'canvas_inches':[10,6],'matplotlib':matplotlib.__version__,'visual_inspection':False,'artifacts':{str((R/f'figures/heat_difference.{e}').relative_to(R)):hashlib.sha256((R/f'figures/heat_difference.{e}').read_bytes()).hexdigest() for e in ['svg','pdf']}}
+receipt={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':str(src.relative_to(R)),'source_sha256':hashlib.sha256(src.read_bytes()).hexdigest(),'producer_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'rows':200,'cases':cases,'source_lane':'SECONDARY legacy frozen ten-case context','display':'Existing signed Delta_SAM_minus_CFD_W only; no new scoring/field reduction','group_membership_equal_across_all_cases':True,'layout_outside_canvas':outside,'canvas_inches':[10,6],'matplotlib':matplotlib.__version__,'visual_inspection':False,'artifacts':{str((R/f'figures/heat_difference.{e}').relative_to(R)):hashlib.sha256((R/f'figures/heat_difference.{e}').read_bytes()).hexdigest() for e in ['svg','pdf']}}
 (R/'data/FIGURE_RECEIPT.json').write_text(json.dumps(receipt,indent=2)+'\n');print('Issued heat differences plotted; 200 rows, all10 cases; text bounds pass; no visual inspection')

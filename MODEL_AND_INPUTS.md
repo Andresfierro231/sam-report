@@ -1,6 +1,6 @@
 # Actual SAM model and inputs
 
-This companion preserves the complete case/model/BC/input definitions before interpreting results. Read the main paper’s common table and every relevant case table first. The retained model is known-duty conditional; selected switches, documentation and assembled-term evidence remain distinct.
+This companion preserves the SECONDARY legacy case/model/BC/input definitions before interpreting its results. Primary search_00/01/02 source identities are separate in contracts/SAM_SUPPORT_LOCK_GUIDANCE.json; these legacy copies are not substituted by coefficient equality. Read the main paper’s common table and every relevant case table first. The retained model is known-duty conditional; selected switches, documentation and assembled-term evidence remain distinct.
 
 
 

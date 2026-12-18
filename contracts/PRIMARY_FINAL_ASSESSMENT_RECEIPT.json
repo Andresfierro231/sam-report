@@ -1,0 +1,768 @@
+{
+  "schema": "trident.final_six_test_and_terminal_receiving.v1",
+  "status": "ACCEPTED_FINITE_CAMPAIGN_TERMINAL_SIX_CASE_RETROSPECTIVE_ASSESSMENT",
+  "training_freeze_receiving": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json",
+    "sha256": "f3f519c859b486e53a4c09e1d774af1b25b8c420762cf984f49ba33efd6029a4"
+  },
+  "assessment_request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+  "assessment_group": {
+    "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+    "search_id": "search_00",
+    "sequence": 1,
+    "status": "ACCEPTED",
+    "native_case_calls": 6,
+    "request": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/REQUEST.json",
+      "sha256": "48b5e23775561367cd9397b9cfc0a7121566326cfe80027271cb25b34a6f5522"
+    },
+    "completed": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/COMPLETED.json",
+      "sha256": "8ad666d701c1c53820c336ca728787dfe9bc1469db8c90159e085102f3cf811f"
+    },
+    "result": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/RESULT.json",
+      "sha256": "95bb968ba5bce5a4fea7fdaa42c38dbda8a1bb34107d8ff54d5c8327f1706bb1"
+    },
+    "owned_wrapper": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/WRAPPER_TERMINAL.json",
+      "sha256": "98ed8a911e538f97a4003bd47ef30c1ca268438b3bdc94379c7b4a8889c83a88"
+    }
+  },
+  "actual_six_cases": [
+    {
+      "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+      "search_id": "search_00",
+      "case": "salt2_hi10q",
+      "classification": "ACCEPTED",
+      "native_process_accepted": true,
+      "owned_cleanup_verified": true,
+      "declared_reduced_model_acceptance": true,
+      "original_six_gates_verified": true,
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/CASE_RECORD.md",
+      "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/input.i",
+      "input_sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b",
+      "completion": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/completion.json",
+        "sha256": "598bf4acd472bf05751d39e1a440208082c2c6835a977c5490c33ae002bdc30d"
+      },
+      "native_initial_final": [
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/native/native_initial_proof.json",
+          "sha256": "704264273f5622109e2b479202e31a4700e8c12957d79cb151b2ecd4b0ab90de"
+        },
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/native/native_final_proof.json",
+          "sha256": "5e00ee62680ff8bdb19f7440a61ef25bb16906ba6d8756b6a96f72e471919dab"
+        }
+      ],
+      "resolved_config": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/CONFIG_RESOLVED.json",
+        "sha256": "57cd0190e41e5a30d6f4d1070e2a8ab705dd648267309fcaacf3be6855e6bef1"
+      },
+      "new_monitor_source_pinned_and_first_late_equal": true
+    },
+    {
+      "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+      "search_id": "search_00",
+      "case": "salt2_hi5q",
+      "classification": "ACCEPTED",
+      "native_process_accepted": true,
+      "owned_cleanup_verified": true,
+      "declared_reduced_model_acceptance": true,
+      "original_six_gates_verified": true,
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/CASE_RECORD.md",
+      "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/input.i",
+      "input_sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7",
+      "completion": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/completion.json",
+        "sha256": "29c28d4bb8d5de273fc013d88e15e691609e7e8ad810b6dbdf726bee43b6dd71"
+      },
+      "native_initial_final": [
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/native/native_initial_proof.json",
+          "sha256": "a9f40fc24a8e82148af1c111db9a9f21c0cbfcd2f00615ca547a84c440fa8d51"
+        },
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/native/native_final_proof.json",
+          "sha256": "a3f8c5e4a020b5ebe84296a43618c6b8e50c53a1342ec1bfbdde0d60ff939723"
+        }
+      ],
+      "resolved_config": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/CONFIG_RESOLVED.json",
+        "sha256": "085c9d557d45b3d24915d21133efa09f7ede16bc6c88cafea2299e20b9c3c138"
+      },
+      "new_monitor_source_pinned_and_first_late_equal": true
+    },
+    {
+      "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+      "search_id": "search_00",
+      "case": "salt2_lo10q",
+      "classification": "ACCEPTED",
+      "native_process_accepted": true,
+      "owned_cleanup_verified": true,
+      "declared_reduced_model_acceptance": true,
+      "original_six_gates_verified": true,
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/CASE_RECORD.md",
+      "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/input.i",
+      "input_sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752",
+      "completion": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/completion.json",
+        "sha256": "a00f8f927a33872cd5e2c87513d96e51cf4a5fc1a194aae3efbafc89bb391dc3"
+      },
+      "native_initial_final": [
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/native/native_initial_proof.json",
+          "sha256": "c8d8c1ea64cca7419e94e44e5a737f53b1855e464e07d7e7ec2441b902ee873e"
+        },
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/native/native_final_proof.json",
+          "sha256": "4beb26105260be1a55125a7cfdd2f1732ac0df70acae748f807b61f5745add2a"
+        }
+      ],
+      "resolved_config": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/CONFIG_RESOLVED.json",
+        "sha256": "8e95ee3a94a640b82fde63c62d96c947677401cd45912bf20417d02b45ddf6e9"
+      },
+      "new_monitor_source_pinned_and_first_late_equal": true
+    },
+    {
+      "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+      "search_id": "search_00",
+      "case": "salt2_lo5q",
+      "classification": "ACCEPTED",
+      "native_process_accepted": true,
+      "owned_cleanup_verified": true,
+      "declared_reduced_model_acceptance": true,
+      "original_six_gates_verified": true,
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/CASE_RECORD.md",
+      "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/input.i",
+      "input_sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+      "completion": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/completion.json",
+        "sha256": "bff43a2e82a61edf8b67fa01de8b8a546cb6d8063ccd8496081fa6dba307075a"
+      },
+      "native_initial_final": [
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/native/native_initial_proof.json",
+          "sha256": "71c9aa2945f6dae7d73c6694efec5a11e2362895bfe1db550172e01a212ff26e"
+        },
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/native/native_final_proof.json",
+          "sha256": "3c12d97f12cd1b5ada17a87192e46fd458930f32cb17fcf824926ebbb921aaac"
+        }
+      ],
+      "resolved_config": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/CONFIG_RESOLVED.json",
+        "sha256": "7b2ae3db3bdda2d80f1a8679716860ad05871ba809de468de563dc300321ccbc"
+      },
+      "new_monitor_source_pinned_and_first_late_equal": true
+    },
+    {
+      "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+      "search_id": "search_00",
+      "case": "salt4_hi10q",
+      "classification": "ACCEPTED",
+      "native_process_accepted": true,
+      "owned_cleanup_verified": true,
+      "declared_reduced_model_acceptance": true,
+      "original_six_gates_verified": true,
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/CASE_RECORD.md",
+      "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/input.i",
+      "input_sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132",
+      "completion": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/completion.json",
+        "sha256": "01138532b3052541c1177771b6a338a6149dfd326eb1ab41a7d2ef03ba40f211"
+      },
+      "native_initial_final": [
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/native/native_initial_proof.json",
+          "sha256": "54828ac1c18dfc491d99f0da18846bbc14b7242667b029fb0c7fe91c76834796"
+        },
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/native/native_final_proof.json",
+          "sha256": "373316f67912e9878a4ef452df9c66413a70dbf72356772bdcabc3d79bd37df8"
+        }
+      ],
+      "resolved_config": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/CONFIG_RESOLVED.json",
+        "sha256": "2f06e1b7185e4cb116592b85b16afde420f841201cfbec972ec22d5193dbe1fe"
+      },
+      "new_monitor_source_pinned_and_first_late_equal": true
+    },
+    {
+      "request_id": "5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5",
+      "search_id": "search_00",
+      "case": "salt4_lo10q",
+      "classification": "ACCEPTED",
+      "native_process_accepted": true,
+      "owned_cleanup_verified": true,
+      "declared_reduced_model_acceptance": true,
+      "original_six_gates_verified": true,
+      "actual_case_record": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/CASE_RECORD.md",
+      "executed_input": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/input.i",
+      "input_sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041",
+      "completion": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/completion.json",
+        "sha256": "b74f311a6322bc7962672fb6d35e8fc45a9eecca367259769b2017fc9ae15674"
+      },
+      "native_initial_final": [
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/native/native_initial_proof.json",
+          "sha256": "d13e47deef40aa2d476556d67f2047af1f400e6ffb8cd6c70b67757d3ba150f1"
+        },
+        {
+          "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/native/native_final_proof.json",
+          "sha256": "54670392377a4588947517c9bcad484dc64d9408e1ea4f66167d760505d9fb86"
+        }
+      ],
+      "resolved_config": {
+        "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/CONFIG_RESOLVED.json",
+        "sha256": "e089fef7d5aa8302d76b803b7937393e34acb200ff995bbddf73e6b1a76176e2"
+      },
+      "new_monitor_source_pinned_and_first_late_equal": true
+    }
+  ],
+  "all_six_original_declared_gates_accepted": true,
+  "all_six_native_initial_final_cleanup_verified": true,
+  "all_three_exact_training_freezes_bound": {
+    "search_00": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/searches/search_00/MODEL_FREEZE.json",
+      "sha256": "604213f371d431ab310c25463d53c282fa0a6d3e73f8737af18de773495c1323"
+    },
+    "search_01": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/searches/search_01/MODEL_FREEZE.json",
+      "sha256": "32b14b7f80e5f59c1b18d648bf50e59a9dc697ae7548da07b5ec35fd20455974"
+    },
+    "search_02": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/searches/search_02/MODEL_FREEZE.json",
+      "sha256": "f60a073144bbcfd4809f5757884a1344029643df994f665a27313eac1273567e"
+    }
+  },
+  "single_deduplicated_assessment_owners": [
+    "search_00",
+    "search_01",
+    "search_02"
+  ],
+  "test_targets_used_for_training": false,
+  "new_weights_or_test_tuning": false,
+  "final_state": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/STATE.json",
+    "sha256": "9d912d1f8d5aa61d18a80a267f8ac222c0061e7ee0fddebdd6daa9dc9accaf2e"
+  },
+  "closed_state_snapshot": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/STATE_CLOSED_SNAPSHOT.json",
+    "sha256": "9d912d1f8d5aa61d18a80a267f8ac222c0061e7ee0fddebdd6daa9dc9accaf2e"
+  },
+  "final_status": "COMPLETE_RETROSPECTIVE_MULTI_SEARCH_NOT_PHYSICAL_VALIDATION",
+  "phase": "TERMINAL",
+  "charged_training_groups": 35,
+  "closed_training_groups": 34,
+  "confirmed_training_case_calls": 136,
+  "confirmed_operational_case_calls": 4,
+  "confirmed_test_case_calls": 6,
+  "confirmed_total_native_case_calls": 146,
+  "charged_test_case_ceilings": 6,
+  "pending_requests": 0,
+  "execution_completion": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/COMPLETION.json",
+    "sha256": "09d0a53895aaec584d6347160538b0b14b67887f58038e3d59e3a083c2ada5d3"
+  },
+  "method_completion": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/blocks/2/COMPLETION.json",
+    "sha256": "a48eee9e759b2d4619c5e453687fbeb60c69e86746499b92df925340c5ba4156"
+  },
+  "owned_guard": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/GUARD_TERMINAL.json",
+    "sha256": "68afbc42379a66a48133989c21b12c4a922e503f44de2aee2789631c13171846"
+  },
+  "borrowed_handoff": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/BOOTSTRAP_HANDOFF.json",
+    "sha256": "f69c3dc3ea02bf406dc0690c191b8e4f2081156760727c8cf8ecb23bc80174f6"
+  },
+  "owned_controller_exit0_reaped_quiet": true,
+  "borrowed_allowance_released": true,
+  "no_parent_total_cost_claim": true,
+  "no_score_or_GP_recomputation": true,
+  "metadata_source_pins": {
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/REQUEST.json": {
+      "sha256": "48b5e23775561367cd9397b9cfc0a7121566326cfe80027271cb25b34a6f5522",
+      "identity": [
+        51,
+        10715377607049680375,
+        2561,
+        1797278265000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/COMPLETED.json": {
+      "sha256": "8ad666d701c1c53820c336ca728787dfe9bc1469db8c90159e085102f3cf811f",
+      "identity": [
+        51,
+        55471045235272901,
+        524,
+        1797278940000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/RESULT.json": {
+      "sha256": "95bb968ba5bce5a4fea7fdaa42c38dbda8a1bb34107d8ff54d5c8327f1706bb1",
+      "identity": [
+        51,
+        16588856976857036435,
+        1151169,
+        1797278939000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/WRAPPER_TERMINAL.json": {
+      "sha256": "98ed8a911e538f97a4003bd47ef30c1ca268438b3bdc94379c7b4a8889c83a88",
+      "identity": [
+        51,
+        9143815616839706785,
+        989,
+        1797278939000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/completion.json": {
+      "sha256": "598bf4acd472bf05751d39e1a440208082c2c6835a977c5490c33ae002bdc30d",
+      "identity": [
+        51,
+        16216724500056575254,
+        15264,
+        1797278600000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/input.i": {
+      "sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b",
+      "identity": [
+        51,
+        5456837527904549631,
+        308942,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/CASE_RECORD.md": {
+      "sha256": "29dc16b5845c92c80da16ee4e5dbeb40d5a2c7cf1706ccbd2c3ea3f355b794f7",
+      "identity": [
+        51,
+        273525454508243520,
+        4794,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/native/native_initial_proof.json": {
+      "sha256": "704264273f5622109e2b479202e31a4700e8c12957d79cb151b2ecd4b0ab90de",
+      "identity": [
+        51,
+        16366495287269865278,
+        6593,
+        1797278597000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/native/native_final_proof.json": {
+      "sha256": "5e00ee62680ff8bdb19f7440a61ef25bb16906ba6d8756b6a96f72e471919dab",
+      "identity": [
+        51,
+        4467586199160882609,
+        6596,
+        1797278597000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/19a226d6845f3a7796209f44/actual/CONFIG_RESOLVED.json": {
+      "sha256": "57cd0190e41e5a30d6f4d1070e2a8ab705dd648267309fcaacf3be6855e6bef1",
+      "identity": [
+        51,
+        103787377150787471,
+        84349,
+        1797278276000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/monitor_exit_boundary_01/runtime.py": {
+      "sha256": "96014201c467370e70b09673bb1435be0dbe00699fbb5489ea93cc94e8a08aea",
+      "identity": [
+        51,
+        6633293858467264377,
+        27760,
+        1797274826000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/monitor_exit_boundary_01/monitor_observation_policy.py": {
+      "sha256": "16983b3499882e9887bf05f604f1fe448a2d6ca217f935c4b21cfd5341f2518b",
+      "identity": [
+        51,
+        2905690670367091307,
+        3842,
+        1797274826000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/completion.json": {
+      "sha256": "29c28d4bb8d5de273fc013d88e15e691609e7e8ad810b6dbdf726bee43b6dd71",
+      "identity": [
+        51,
+        12491875245562998444,
+        15262,
+        1797278599000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/input.i": {
+      "sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7",
+      "identity": [
+        51,
+        15237024902884574894,
+        308940,
+        1797278274000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/CASE_RECORD.md": {
+      "sha256": "d00a2dbf9b928c8107c7b0b03c9d84f00804ca4ad86b8c0ce90af36754b6d13b",
+      "identity": [
+        51,
+        11646056162612524087,
+        4791,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/native/native_initial_proof.json": {
+      "sha256": "a9f40fc24a8e82148af1c111db9a9f21c0cbfcd2f00615ca547a84c440fa8d51",
+      "identity": [
+        51,
+        15227192677966167703,
+        6593,
+        1797278595000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/native/native_final_proof.json": {
+      "sha256": "a3f8c5e4a020b5ebe84296a43618c6b8e50c53a1342ec1bfbdde0d60ff939723",
+      "identity": [
+        51,
+        10922457526253634697,
+        6596,
+        1797278595000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/36e55e0de3001ffae0e4abf0/actual/CONFIG_RESOLVED.json": {
+      "sha256": "085c9d557d45b3d24915d21133efa09f7ede16bc6c88cafea2299e20b9c3c138",
+      "identity": [
+        51,
+        9938891053659817311,
+        84349,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/completion.json": {
+      "sha256": "a00f8f927a33872cd5e2c87513d96e51cf4a5fc1a194aae3efbafc89bb391dc3",
+      "identity": [
+        51,
+        1653168755081665216,
+        15262,
+        1797278599000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/input.i": {
+      "sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752",
+      "identity": [
+        51,
+        17445017559582777371,
+        308941,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/CASE_RECORD.md": {
+      "sha256": "cf14b074fd002f2f5d0eea56b44c9f358c6ca03e178c142a9cd0d81f1e6b4bfd",
+      "identity": [
+        51,
+        12491516759931209411,
+        4782,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/native/native_initial_proof.json": {
+      "sha256": "c8d8c1ea64cca7419e94e44e5a737f53b1855e464e07d7e7ec2441b902ee873e",
+      "identity": [
+        51,
+        6408038002119007454,
+        6593,
+        1797278596000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/native/native_final_proof.json": {
+      "sha256": "4beb26105260be1a55125a7cfdd2f1732ac0df70acae748f807b61f5745add2a",
+      "identity": [
+        51,
+        11566972745669349584,
+        6596,
+        1797278596000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/fef4f43e7748d133746b2ab0/actual/CONFIG_RESOLVED.json": {
+      "sha256": "8e95ee3a94a640b82fde63c62d96c947677401cd45912bf20417d02b45ddf6e9",
+      "identity": [
+        51,
+        1577851108217394674,
+        84349,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/completion.json": {
+      "sha256": "bff43a2e82a61edf8b67fa01de8b8a546cb6d8063ccd8496081fa6dba307075a",
+      "identity": [
+        51,
+        17986706218600816958,
+        15261,
+        1797278606000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/input.i": {
+      "sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+      "identity": [
+        51,
+        1803633413761004229,
+        308942,
+        1797278273000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/CASE_RECORD.md": {
+      "sha256": "fd0ba95ea76af032754202d126887290161c84a72ff6930c4670bbb48782c5ca",
+      "identity": [
+        51,
+        713914644528931858,
+        4791,
+        1797278273000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/native/native_initial_proof.json": {
+      "sha256": "71c9aa2945f6dae7d73c6694efec5a11e2362895bfe1db550172e01a212ff26e",
+      "identity": [
+        51,
+        12475483889167138459,
+        6593,
+        1797278604000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/native/native_final_proof.json": {
+      "sha256": "3c12d97f12cd1b5ada17a87192e46fd458930f32cb17fcf824926ebbb921aaac",
+      "identity": [
+        51,
+        6592072639799026252,
+        6596,
+        1797278604000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/f92e28a75606c7891d336c9a/actual/CONFIG_RESOLVED.json": {
+      "sha256": "7b2ae3db3bdda2d80f1a8679716860ad05871ba809de468de563dc300321ccbc",
+      "identity": [
+        51,
+        1949656217669397984,
+        84349,
+        1797278275000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/completion.json": {
+      "sha256": "01138532b3052541c1177771b6a338a6149dfd326eb1ab41a7d2ef03ba40f211",
+      "identity": [
+        51,
+        8081600098743899256,
+        15261,
+        1797278927000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/input.i": {
+      "sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132",
+      "identity": [
+        51,
+        1302313730051457974,
+        309666,
+        1797278603000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/CASE_RECORD.md": {
+      "sha256": "f2cb7af92e1df0a11d85ad85b041f8ebcd22c41d05e0cbfee506ffcb3d10acad",
+      "identity": [
+        51,
+        10088108252467435635,
+        4806,
+        1797278603000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/native/native_initial_proof.json": {
+      "sha256": "54828ac1c18dfc491d99f0da18846bbc14b7242667b029fb0c7fe91c76834796",
+      "identity": [
+        51,
+        9226845594686387960,
+        6593,
+        1797278923000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/native/native_final_proof.json": {
+      "sha256": "373316f67912e9878a4ef452df9c66413a70dbf72356772bdcabc3d79bd37df8",
+      "identity": [
+        51,
+        13293240208098708691,
+        6596,
+        1797278923000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/daac06df96c69b274537401a/actual/CONFIG_RESOLVED.json": {
+      "sha256": "2f06e1b7185e4cb116592b85b16afde420f841201cfbec972ec22d5193dbe1fe",
+      "identity": [
+        51,
+        7136391123867931377,
+        84349,
+        1797278604000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/completion.json": {
+      "sha256": "b74f311a6322bc7962672fb6d35e8fc45a9eecca367259769b2017fc9ae15674",
+      "identity": [
+        51,
+        8994915377794518632,
+        15263,
+        1797278931000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/input.i": {
+      "sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041",
+      "identity": [
+        51,
+        5383123935452152918,
+        309665,
+        1797278609000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/CASE_RECORD.md": {
+      "sha256": "c00fcb11f7ebc823bbcb0e969ddd77ba973774e84746d903f8dfa877d309440b",
+      "identity": [
+        51,
+        1564733627513183056,
+        4806,
+        1797278609000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/native/native_initial_proof.json": {
+      "sha256": "d13e47deef40aa2d476556d67f2047af1f400e6ffb8cd6c70b67757d3ba150f1",
+      "identity": [
+        51,
+        5525146940984719110,
+        6593,
+        1797278927000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/native/native_final_proof.json": {
+      "sha256": "54670392377a4588947517c9bcad484dc64d9408e1ea4f66167d760505d9fb86",
+      "identity": [
+        51,
+        6668979528609858120,
+        6596,
+        1797278927000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/requests/5f5c854d2f3e99f4361b0810a083160dc624db04757b0576838c6b94fadd5ab5/native/native_session/source_92846f65411d0bf2/evaluations/3305951d327f1513ef6581f2/actual/CONFIG_RESOLVED.json": {
+      "sha256": "e089fef7d5aa8302d76b803b7937393e34acb200ff995bbddf73e6b1a76176e2",
+      "identity": [
+        51,
+        8692720601729961566,
+        84349,
+        1797278610000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json": {
+      "sha256": "f3f519c859b486e53a4c09e1d774af1b25b8c420762cf984f49ba33efd6029a4",
+      "identity": [
+        51,
+        13402653017506805416,
+        353695,
+        1797278916000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/searches/search_00/MODEL_FREEZE.json": {
+      "sha256": "604213f371d431ab310c25463d53c282fa0a6d3e73f8737af18de773495c1323",
+      "identity": [
+        51,
+        11747802115188276496,
+        665,
+        1797277909000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/searches/search_01/MODEL_FREEZE.json": {
+      "sha256": "32b14b7f80e5f59c1b18d648bf50e59a9dc697ae7548da07b5ec35fd20455974",
+      "identity": [
+        51,
+        11178974278546993076,
+        665,
+        1797277170000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/searches/search_02/MODEL_FREEZE.json": {
+      "sha256": "f60a073144bbcfd4809f5757884a1344029643df994f665a27313eac1273567e",
+      "identity": [
+        51,
+        968668156054088227,
+        665,
+        1797278256000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/BOOTSTRAP_HANDOFF.json": {
+      "sha256": "f69c3dc3ea02bf406dc0690c191b8e4f2081156760727c8cf8ecb23bc80174f6",
+      "identity": [
+        51,
+        18324165328438704313,
+        1715,
+        1797278944000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/COMPLETION.json": {
+      "sha256": "09d0a53895aaec584d6347160538b0b14b67887f58038e3d59e3a083c2ada5d3",
+      "identity": [
+        51,
+        18076149336741276511,
+        1845,
+        1797278943000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/GUARD_TERMINAL.json": {
+      "sha256": "68afbc42379a66a48133989c21b12c4a922e503f44de2aee2789631c13171846",
+      "identity": [
+        51,
+        10813156230547805382,
+        490,
+        1797278944000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/blocks/2/COMPLETION.json": {
+      "sha256": "a48eee9e759b2d4619c5e453687fbeb60c69e86746499b92df925340c5ba4156",
+      "identity": [
+        51,
+        14898774642358104338,
+        761,
+        1797278941000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/recovery/2026/12/14/continuation_01/block_02/STATE_CLOSED_SNAPSHOT.json": {
+      "sha256": "9d912d1f8d5aa61d18a80a267f8ac222c0061e7ee0fddebdd6daa9dc9accaf2e",
+      "identity": [
+        51,
+        10975169443109875108,
+        983958,
+        1797278944000000000
+      ]
+    },
+    "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/campaign/STATE.json": {
+      "sha256": "9d912d1f8d5aa61d18a80a267f8ac222c0061e7ee0fddebdd6daa9dc9accaf2e",
+      "identity": [
+        51,
+        12674343198859460258,
+        983958,
+        1797278940000000000
+      ]
+    }
+  },
+  "source_pin_count": 52,
+  "limits": [
+    "Finite same-campaign training/retrospective test computation is terminal; this does not close full physical-validation or all modeling-form comparison objectives.",
+    "Known-duty conditional model: cooler duty remains specified. No claim of independently predicted heat loss or full CFD energy equivalence.",
+    "All three finite searches retained the same original seed incumbent; no improved/global-optimum claim.",
+    "Assessment is retrospectively exposed, not blind validation; original metric values were not recomputed or interpreted here.",
+    "Queued future jobs were not queried or retired; source receipt authorizes no scheduler/budget/cancellation action.",
+    "Owned group quiescence and borrowed allowance release are not total parent allocation cost or unrelated process-census claims."
+  ],
+  "all34_training_result_refs_and_statuses_preserved_after_assessment": true,
+  "final_slots_exact_freeze_refs_match_assessment": true
+}

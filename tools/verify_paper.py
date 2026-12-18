@@ -15,7 +15,7 @@ for c in cases:
  d=R/'inputs/as_run'/c;co=json.loads((d/'completion.json').read_text())
  if H(d/'input.i')!=co['input_sha256']:problems.append('actual deck/completion '+c)
  if '### '+c+':' not in report:problems.append('main case missing '+c)
- if report.index('### '+c+':')>report.index('## Solver acceptance'):problems.append('case after result '+c)
+ if report.index('### '+c+':')>report.index('## Legacy solver acceptance'):problems.append('case after result '+c)
 for src in [R/'sources/heat_result_report.md',R/'sources/pressure/PRESSURE_LOSS_DISTRIBUTIONS.md']:
  s=src.read_text()
  if 'heat_result' in src.name:s=s.split('## Full data and reproducibility')[0]
@@ -34,7 +34,7 @@ if build['exit_code'] or build['warnings'] or not build.get('valid_for_current_r
 initial=subprocess.check_output(['git','show','55b7716809220428921837f6c9983bbca06ba836:main.tex'],cwd=R)
 if (R/'history/initial_main.tex').read_bytes()!=initial:problems.append('initial author source changed')
 # Copy-selected input manifest; source_index remains the immutable full evidence identity.
-(R/'data/INPUT_MANIFEST.json').write_text(json.dumps({'scope':'Original input/export and as-run provenance; not a new run','cases':cases,'files':[q for q in idx if q['copy'].startswith('inputs/')]},indent=2)+'\n')
+(R/'data/INPUT_MANIFEST.json').write_text(json.dumps({'scope':'SECONDARY legacy input/export and as-run provenance; not primary-lane execution proof or a new run','cases':cases,'files':[q for q in idx if q['copy'].startswith('inputs/')]},indent=2)+'\n')
 # Credential-like patterns, without printing contents. No raw/bulk scientific payload permitted.
 secret=re.compile(rb'(?:github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,}|sk-proj-[A-Za-z0-9_-]{20,}|-----BEGIN (?:OPENSSH |RSA |EC )?PRIVATE KEY-----|Authorization: Bearer [A-Za-z0-9_-]{20,})')
 for folder in ['inputs','sources','tools','data','history','contracts']:

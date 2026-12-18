@@ -1,0 +1,2028 @@
+{
+  "utc": "2026-12-18T05:16:28.394475+00:00",
+  "owner": "MainSAM",
+  "status": "SOURCE_ONLY_SUPPORT_LOCK_SELECTED_EXISTING_FLOW_FLUID_T_LANES",
+  "scope": "Selection of existing case/source/observer lanes for the SAM versus TAMU CFD paper; no new target, score or runtime authorization.",
+  "freeze_ack": {
+    "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/SAM_FREEZE001_ACK.json",
+    "sha256": "e466300031b8b94a3d735ed3bc45f5803c6be1f54bfa8ee7d5abe6c2be52bdb0"
+  },
+  "sources": [
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_MATRIX.json",
+      "sha256": "2f5954db513ac18ec6d1eb6a25b5765bcd7f929408439767781bd0e3598d0b32"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/CASE_AND_OBSERVATIONS.md",
+      "sha256": "ea5df5432c4d15823a11dbe19852b2bdbe2577d16362b0137bb010d3b7f86161"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json",
+      "sha256": "cd7bc2ab063a5aefc3711b26577aaf156ad9fad2fa5791b3815056fe9d99097e"
+    },
+    {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/training_freeze_01/RECEIPT.json",
+      "sha256": "f3f519c859b486e53a4c09e1d774af1b25b8c420762cf984f49ba33efd6029a4"
+    }
+  ],
+  "primary_comparison_lanes": [
+    {
+      "lane_id": "search_00",
+      "role": "PRIMARY_TERMINAL_CAMPAIGN_COMPARISON",
+      "as_run_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run",
+      "cases": [
+        {
+          "case_id": "salt_1",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_1/input.i",
+            "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63",
+            "bytes": 309660,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_1/EXACT_NATIVE_COMMAND.json",
+            "sha256": "dc2ac0dc386c51f336ee9e7ff54c52ac2b6ccb8a94ab8c777ea2e0f59c2b00f1",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_1/completion.json",
+            "sha256": "51c768dc501938d06dc0ecf814dbef83cabe6055a164b7c1eb72e398ec740f02",
+            "bytes": 13188,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_1/CASE_RECORD.md",
+            "sha256": "b64324a1550f472bfac3272d9e6d0800d8de89704efeb6c7aa8de1f8ae73f4db",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_1/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_2",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_2/input.i",
+            "sha256": "9adfa8600cbe6b840153910c92f99492b2a4674e837a53225ff69e83678e45f9",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_2/EXACT_NATIVE_COMMAND.json",
+            "sha256": "8ae7db0b822bb3be0b664b27ee7f68bc65f7100e8b4147aa859a61522d20911d",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_2/completion.json",
+            "sha256": "28541e9147489ad5d46e1e129cadbff6d43a00bc78e8750d89a62e2ac7e8ddc5",
+            "bytes": 13187,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_2/CASE_RECORD.md",
+            "sha256": "3e61435fabb9b29a25c7951a962ccc4b524f0e75b67b7c9a7a74de2328b37565",
+            "bytes": 4780,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_2/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_3",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_3/input.i",
+            "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee",
+            "bytes": 309662,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_3/EXACT_NATIVE_COMMAND.json",
+            "sha256": "f4c8a0f5fc2f6b521409e90a370d209cdf81b9cf08f193bb6c4f30dd3db7dffd",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_3/completion.json",
+            "sha256": "ab6aa7fc17b0fbe22213786d0a2fd6a171f34db78b75a8bfbef2f41aba8be205",
+            "bytes": 13189,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_3/CASE_RECORD.md",
+            "sha256": "436817819fb24d8869261af89cf70ed42f88b7ea8d2d34a1abeb7090965f3b9b",
+            "bytes": 4778,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_3/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_4",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_4/input.i",
+            "sha256": "23bae6f1f6b9af60720f860fc00817401cc5ca12014d501bb70f1de6473b7ca6",
+            "bytes": 309666,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_4/EXACT_NATIVE_COMMAND.json",
+            "sha256": "b1b67c19d866bc4d36836a329a31fb87ccd6c12cfb06a4b641c7a7012c74c16d",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_4/completion.json",
+            "sha256": "2fe600941b2988c639c1d14b3034333daf801889cd12e267c170abf3e51c898a",
+            "bytes": 13186,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_4/CASE_RECORD.md",
+            "sha256": "6e0b172588f3aaed263c0920d9c89e125112d41580a679433907269933bb9828",
+            "bytes": 4792,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt_4/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_lo5q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo5q/input.i",
+            "sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo5q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "0c38c36f3fa43324e545bd2992e94fd7197e953457c8035fd8e366757e521f63",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo5q/completion.json",
+            "sha256": "bff43a2e82a61edf8b67fa01de8b8a546cb6d8063ccd8496081fa6dba307075a",
+            "bytes": 15261,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo5q/CASE_RECORD.md",
+            "sha256": "fd0ba95ea76af032754202d126887290161c84a72ff6930c4670bbb48782c5ca",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo5q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_hi5q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi5q/input.i",
+            "sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7",
+            "bytes": 308940,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi5q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "d9cbef1ebbc01fb68c26246feaeeee00c5558b6dd9309c198ca45eda2a467a73",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi5q/completion.json",
+            "sha256": "29c28d4bb8d5de273fc013d88e15e691609e7e8ad810b6dbdf726bee43b6dd71",
+            "bytes": 15262,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi5q/CASE_RECORD.md",
+            "sha256": "d00a2dbf9b928c8107c7b0b03c9d84f00804ca4ad86b8c0ce90af36754b6d13b",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi5q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_lo10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo10q/input.i",
+            "sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752",
+            "bytes": 308941,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "a6f9e05a326265eb8ebe50c96977603b0f55400a5e90c02e05e363d6dcae4ccb",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo10q/completion.json",
+            "sha256": "a00f8f927a33872cd5e2c87513d96e51cf4a5fc1a194aae3efbafc89bb391dc3",
+            "bytes": 15262,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo10q/CASE_RECORD.md",
+            "sha256": "cf14b074fd002f2f5d0eea56b44c9f358c6ca03e178c142a9cd0d81f1e6b4bfd",
+            "bytes": 4782,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_lo10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_hi10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi10q/input.i",
+            "sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "d1a92778da5d3f4870d3ba9de06239d099f41da441201ff3e6f090bf8e5095f3",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi10q/completion.json",
+            "sha256": "598bf4acd472bf05751d39e1a440208082c2c6835a977c5490c33ae002bdc30d",
+            "bytes": 15264,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi10q/CASE_RECORD.md",
+            "sha256": "29dc16b5845c92c80da16ee4e5dbeb40d5a2c7cf1706ccbd2c3ea3f355b794f7",
+            "bytes": 4794,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt2_hi10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt4_lo10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_lo10q/input.i",
+            "sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041",
+            "bytes": 309665,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_lo10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "ca6c3129e6760ab4852d081a5c0dbe2d15b35f6c1e011259662d5ec0dfb4c724",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_lo10q/completion.json",
+            "sha256": "b74f311a6322bc7962672fb6d35e8fc45a9eecca367259769b2017fc9ae15674",
+            "bytes": 15263,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_lo10q/CASE_RECORD.md",
+            "sha256": "c00fcb11f7ebc823bbcb0e969ddd77ba973774e84746d903f8dfa877d309440b",
+            "bytes": 4806,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_lo10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt4_hi10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_hi10q/input.i",
+            "sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132",
+            "bytes": 309666,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_hi10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "63db6c95c2be0ad405d1e63e1a50428a5f958cb54b5ec9ba24faaab80d85a828",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_hi10q/completion.json",
+            "sha256": "01138532b3052541c1177771b6a338a6149dfd326eb1ab41a7d2ef03ba40f211",
+            "bytes": 15261,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_hi10q/CASE_RECORD.md",
+            "sha256": "f2cb7af92e1df0a11d85ad85b041f8ebcd22c41d05e0cbfee506ffcb3d10acad",
+            "bytes": 4806,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_00/as_run/salt4_hi10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        }
+      ]
+    },
+    {
+      "lane_id": "search_01",
+      "role": "PRIMARY_TERMINAL_CAMPAIGN_COMPARISON",
+      "as_run_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run",
+      "cases": [
+        {
+          "case_id": "salt_1",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_1/input.i",
+            "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63",
+            "bytes": 309660,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_1/EXACT_NATIVE_COMMAND.json",
+            "sha256": "dc2ac0dc386c51f336ee9e7ff54c52ac2b6ccb8a94ab8c777ea2e0f59c2b00f1",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_1/completion.json",
+            "sha256": "51c768dc501938d06dc0ecf814dbef83cabe6055a164b7c1eb72e398ec740f02",
+            "bytes": 13188,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_1/CASE_RECORD.md",
+            "sha256": "b64324a1550f472bfac3272d9e6d0800d8de89704efeb6c7aa8de1f8ae73f4db",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_1/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_2",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_2/input.i",
+            "sha256": "9adfa8600cbe6b840153910c92f99492b2a4674e837a53225ff69e83678e45f9",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_2/EXACT_NATIVE_COMMAND.json",
+            "sha256": "8ae7db0b822bb3be0b664b27ee7f68bc65f7100e8b4147aa859a61522d20911d",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_2/completion.json",
+            "sha256": "28541e9147489ad5d46e1e129cadbff6d43a00bc78e8750d89a62e2ac7e8ddc5",
+            "bytes": 13187,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_2/CASE_RECORD.md",
+            "sha256": "3e61435fabb9b29a25c7951a962ccc4b524f0e75b67b7c9a7a74de2328b37565",
+            "bytes": 4780,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_2/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_3",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_3/input.i",
+            "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee",
+            "bytes": 309662,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_3/EXACT_NATIVE_COMMAND.json",
+            "sha256": "f4c8a0f5fc2f6b521409e90a370d209cdf81b9cf08f193bb6c4f30dd3db7dffd",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_3/completion.json",
+            "sha256": "ab6aa7fc17b0fbe22213786d0a2fd6a171f34db78b75a8bfbef2f41aba8be205",
+            "bytes": 13189,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_3/CASE_RECORD.md",
+            "sha256": "436817819fb24d8869261af89cf70ed42f88b7ea8d2d34a1abeb7090965f3b9b",
+            "bytes": 4778,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_3/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_4",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_4/input.i",
+            "sha256": "23bae6f1f6b9af60720f860fc00817401cc5ca12014d501bb70f1de6473b7ca6",
+            "bytes": 309666,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_4/EXACT_NATIVE_COMMAND.json",
+            "sha256": "b1b67c19d866bc4d36836a329a31fb87ccd6c12cfb06a4b641c7a7012c74c16d",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_4/completion.json",
+            "sha256": "2fe600941b2988c639c1d14b3034333daf801889cd12e267c170abf3e51c898a",
+            "bytes": 13186,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_4/CASE_RECORD.md",
+            "sha256": "6e0b172588f3aaed263c0920d9c89e125112d41580a679433907269933bb9828",
+            "bytes": 4792,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt_4/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_lo5q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo5q/input.i",
+            "sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo5q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "0c38c36f3fa43324e545bd2992e94fd7197e953457c8035fd8e366757e521f63",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo5q/completion.json",
+            "sha256": "bff43a2e82a61edf8b67fa01de8b8a546cb6d8063ccd8496081fa6dba307075a",
+            "bytes": 15261,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo5q/CASE_RECORD.md",
+            "sha256": "fd0ba95ea76af032754202d126887290161c84a72ff6930c4670bbb48782c5ca",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo5q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_hi5q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi5q/input.i",
+            "sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7",
+            "bytes": 308940,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi5q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "d9cbef1ebbc01fb68c26246feaeeee00c5558b6dd9309c198ca45eda2a467a73",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi5q/completion.json",
+            "sha256": "29c28d4bb8d5de273fc013d88e15e691609e7e8ad810b6dbdf726bee43b6dd71",
+            "bytes": 15262,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi5q/CASE_RECORD.md",
+            "sha256": "d00a2dbf9b928c8107c7b0b03c9d84f00804ca4ad86b8c0ce90af36754b6d13b",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi5q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_lo10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo10q/input.i",
+            "sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752",
+            "bytes": 308941,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "a6f9e05a326265eb8ebe50c96977603b0f55400a5e90c02e05e363d6dcae4ccb",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo10q/completion.json",
+            "sha256": "a00f8f927a33872cd5e2c87513d96e51cf4a5fc1a194aae3efbafc89bb391dc3",
+            "bytes": 15262,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo10q/CASE_RECORD.md",
+            "sha256": "cf14b074fd002f2f5d0eea56b44c9f358c6ca03e178c142a9cd0d81f1e6b4bfd",
+            "bytes": 4782,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_lo10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_hi10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi10q/input.i",
+            "sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "d1a92778da5d3f4870d3ba9de06239d099f41da441201ff3e6f090bf8e5095f3",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi10q/completion.json",
+            "sha256": "598bf4acd472bf05751d39e1a440208082c2c6835a977c5490c33ae002bdc30d",
+            "bytes": 15264,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi10q/CASE_RECORD.md",
+            "sha256": "29dc16b5845c92c80da16ee4e5dbeb40d5a2c7cf1706ccbd2c3ea3f355b794f7",
+            "bytes": 4794,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt2_hi10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt4_lo10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_lo10q/input.i",
+            "sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041",
+            "bytes": 309665,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_lo10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "ca6c3129e6760ab4852d081a5c0dbe2d15b35f6c1e011259662d5ec0dfb4c724",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_lo10q/completion.json",
+            "sha256": "b74f311a6322bc7962672fb6d35e8fc45a9eecca367259769b2017fc9ae15674",
+            "bytes": 15263,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_lo10q/CASE_RECORD.md",
+            "sha256": "c00fcb11f7ebc823bbcb0e969ddd77ba973774e84746d903f8dfa877d309440b",
+            "bytes": 4806,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_lo10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt4_hi10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_hi10q/input.i",
+            "sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132",
+            "bytes": 309666,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_hi10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "63db6c95c2be0ad405d1e63e1a50428a5f958cb54b5ec9ba24faaab80d85a828",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_hi10q/completion.json",
+            "sha256": "01138532b3052541c1177771b6a338a6149dfd326eb1ab41a7d2ef03ba40f211",
+            "bytes": 15261,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_hi10q/CASE_RECORD.md",
+            "sha256": "f2cb7af92e1df0a11d85ad85b041f8ebcd22c41d05e0cbfee506ffcb3d10acad",
+            "bytes": 4806,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_01/as_run/salt4_hi10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        }
+      ]
+    },
+    {
+      "lane_id": "search_02",
+      "role": "PRIMARY_TERMINAL_CAMPAIGN_COMPARISON",
+      "as_run_root": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run",
+      "cases": [
+        {
+          "case_id": "salt_1",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_1/input.i",
+            "sha256": "3710aa540f3d0d5104aace0ef60203cad6f7231dacd9d858c96a9a0e0b8eff63",
+            "bytes": 309660,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_1/EXACT_NATIVE_COMMAND.json",
+            "sha256": "dc2ac0dc386c51f336ee9e7ff54c52ac2b6ccb8a94ab8c777ea2e0f59c2b00f1",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_1/completion.json",
+            "sha256": "51c768dc501938d06dc0ecf814dbef83cabe6055a164b7c1eb72e398ec740f02",
+            "bytes": 13188,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_1/CASE_RECORD.md",
+            "sha256": "b64324a1550f472bfac3272d9e6d0800d8de89704efeb6c7aa8de1f8ae73f4db",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_1/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_2",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_2/input.i",
+            "sha256": "9adfa8600cbe6b840153910c92f99492b2a4674e837a53225ff69e83678e45f9",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_2/EXACT_NATIVE_COMMAND.json",
+            "sha256": "8ae7db0b822bb3be0b664b27ee7f68bc65f7100e8b4147aa859a61522d20911d",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_2/completion.json",
+            "sha256": "28541e9147489ad5d46e1e129cadbff6d43a00bc78e8750d89a62e2ac7e8ddc5",
+            "bytes": 13187,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_2/CASE_RECORD.md",
+            "sha256": "3e61435fabb9b29a25c7951a962ccc4b524f0e75b67b7c9a7a74de2328b37565",
+            "bytes": 4780,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_2/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_3",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_3/input.i",
+            "sha256": "7db9d3421f289da812a571d523c0906a59ecde5244235596546df0fa45acafee",
+            "bytes": 309662,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_3/EXACT_NATIVE_COMMAND.json",
+            "sha256": "f4c8a0f5fc2f6b521409e90a370d209cdf81b9cf08f193bb6c4f30dd3db7dffd",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_3/completion.json",
+            "sha256": "ab6aa7fc17b0fbe22213786d0a2fd6a171f34db78b75a8bfbef2f41aba8be205",
+            "bytes": 13189,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_3/CASE_RECORD.md",
+            "sha256": "436817819fb24d8869261af89cf70ed42f88b7ea8d2d34a1abeb7090965f3b9b",
+            "bytes": 4778,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_3/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt_4",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_4/input.i",
+            "sha256": "23bae6f1f6b9af60720f860fc00817401cc5ca12014d501bb70f1de6473b7ca6",
+            "bytes": 309666,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_4/EXACT_NATIVE_COMMAND.json",
+            "sha256": "b1b67c19d866bc4d36836a329a31fb87ccd6c12cfb06a4b641c7a7012c74c16d",
+            "bytes": 1570,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_4/completion.json",
+            "sha256": "2fe600941b2988c639c1d14b3034333daf801889cd12e267c170abf3e51c898a",
+            "bytes": 13186,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_4/CASE_RECORD.md",
+            "sha256": "6e0b172588f3aaed263c0920d9c89e125112d41580a679433907269933bb9828",
+            "bytes": 4792,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt_4/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_lo5q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo5q/input.i",
+            "sha256": "156232daedffe04856c05713b6d0bb6497b6bc32729c7c58e834cd832a63c614",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo5q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "0c38c36f3fa43324e545bd2992e94fd7197e953457c8035fd8e366757e521f63",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo5q/completion.json",
+            "sha256": "bff43a2e82a61edf8b67fa01de8b8a546cb6d8063ccd8496081fa6dba307075a",
+            "bytes": 15261,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo5q/CASE_RECORD.md",
+            "sha256": "fd0ba95ea76af032754202d126887290161c84a72ff6930c4670bbb48782c5ca",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo5q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_hi5q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi5q/input.i",
+            "sha256": "6a61f04989038c113d89b62e2c869e0aae0be9e13490dffed6dbe3cffeed49e7",
+            "bytes": 308940,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi5q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "d9cbef1ebbc01fb68c26246feaeeee00c5558b6dd9309c198ca45eda2a467a73",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi5q/completion.json",
+            "sha256": "29c28d4bb8d5de273fc013d88e15e691609e7e8ad810b6dbdf726bee43b6dd71",
+            "bytes": 15262,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi5q/CASE_RECORD.md",
+            "sha256": "d00a2dbf9b928c8107c7b0b03c9d84f00804ca4ad86b8c0ce90af36754b6d13b",
+            "bytes": 4791,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi5q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_lo10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo10q/input.i",
+            "sha256": "e099aec8c9496f412f8192d79e6bf1cf8a87ed345c1d95288db4c17e73e1e752",
+            "bytes": 308941,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "a6f9e05a326265eb8ebe50c96977603b0f55400a5e90c02e05e363d6dcae4ccb",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo10q/completion.json",
+            "sha256": "a00f8f927a33872cd5e2c87513d96e51cf4a5fc1a194aae3efbafc89bb391dc3",
+            "bytes": 15262,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo10q/CASE_RECORD.md",
+            "sha256": "cf14b074fd002f2f5d0eea56b44c9f358c6ca03e178c142a9cd0d81f1e6b4bfd",
+            "bytes": 4782,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_lo10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt2_hi10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi10q/input.i",
+            "sha256": "3d9794eccc1704aaa23e28f86a742332bdbe618473ff6adcc4588a7b3223a87b",
+            "bytes": 308942,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "d1a92778da5d3f4870d3ba9de06239d099f41da441201ff3e6f090bf8e5095f3",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi10q/completion.json",
+            "sha256": "598bf4acd472bf05751d39e1a440208082c2c6835a977c5490c33ae002bdc30d",
+            "bytes": 15264,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi10q/CASE_RECORD.md",
+            "sha256": "29dc16b5845c92c80da16ee4e5dbeb40d5a2c7cf1706ccbd2c3ea3f355b794f7",
+            "bytes": 4794,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt2_hi10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt4_lo10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_lo10q/input.i",
+            "sha256": "c86b8ab224e57a37edcdf208e509db6750bd9e9aacc566a9f09cb8ae1a761041",
+            "bytes": 309665,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_lo10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "ca6c3129e6760ab4852d081a5c0dbe2d15b35f6c1e011259662d5ec0dfb4c724",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_lo10q/completion.json",
+            "sha256": "b74f311a6322bc7962672fb6d35e8fc45a9eecca367259769b2017fc9ae15674",
+            "bytes": 15263,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_lo10q/CASE_RECORD.md",
+            "sha256": "c00fcb11f7ebc823bbcb0e969ddd77ba973774e84746d903f8dfa877d309440b",
+            "bytes": 4806,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_lo10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        },
+        {
+          "case_id": "salt4_hi10q",
+          "executed_input": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_hi10q/input.i",
+            "sha256": "be115a46c72ecfa2283c660d0399903224bcd09dbbb2d6def428390572fd6132",
+            "bytes": 309666,
+            "missing_reason": null
+          },
+          "exact_native_command": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_hi10q/EXACT_NATIVE_COMMAND.json",
+            "sha256": "63db6c95c2be0ad405d1e63e1a50428a5f958cb54b5ec9ba24faaab80d85a828",
+            "bytes": 1684,
+            "missing_reason": null
+          },
+          "completion": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_hi10q/completion.json",
+            "sha256": "01138532b3052541c1177771b6a338a6149dfd326eb1ab41a7d2ef03ba40f211",
+            "bytes": 15261,
+            "missing_reason": null
+          },
+          "case_record": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_hi10q/CASE_RECORD.md",
+            "sha256": "f2cb7af92e1df0a11d85ad85b041f8ebcd22c41d05e0cbfee506ffcb3d10acad",
+            "bytes": 4806,
+            "missing_reason": null
+          },
+          "model_parameters": {
+            "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/model_exports/2026/12/14/terminal_winners_01/search_02/as_run/salt4_hi10q/model_parameters.json",
+            "sha256": "8ab573d7b91c8ebdc6723106318fa5663f07a14c1b7012e81e6b25601e108c8c",
+            "bytes": 219,
+            "missing_reason": null
+          }
+        }
+      ]
+    }
+  ],
+  "legacy_lane": {
+    "lane_id": "legacy_frozen_ten_case_report",
+    "role": "SECONDARY_REPRODUCTION_AND_EXISTING_DIAGNOSTIC_CONTEXT",
+    "source_pointer": "CASE_MATRIX.json /cases/*/SAM",
+    "actual_files": "Each case SAM.files original/report_archive with its own input, native command, completion and exact receiving command.",
+    "not_a_terminal_lane_substitute": true
+  },
+  "observer_selection": {
+    "selected_contract": "ORIGINAL_OPERATOR_CORRECTED_V2_FLOW_AND_FLUID_T",
+    "case_rows": [
+      {
+        "case_id": "salt_1",
+        "split": "training",
+        "matrix_pointer": "/cases/0/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt_1:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Native mass gate mandatory: any section represents globally conserved flow; CFDzone576faces/sumphi terminal600smean. Other nominal references instant, no operator parity claim.",
+            "normalization_used": 0.011229506199983362,
+            "normalization_units": "kg/s",
+            "window_s": [
+              7284,
+              7884
+            ],
+            "window_missing_reason": null
+          },
+          {
+            "id": "salt_1:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                0,
+                0.323501,
+                0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD exported pointprobe temperature, arithmetic mean of601one-second samples over7284\u20137884s.",
+            "operator_limit": "CFD pointprobe vs nativeuniform1D temperature at printed coordinate; <=0.5micrometre positionrounding, not statisticaluncertainty. Salt1terminalmean vs othernominalinstant refs explicitlydifferent.",
+            "normalization_used": 10.082915730769287,
+            "normalization_units": "K",
+            "window_s": [
+              7284,
+              7884
+            ],
+            "window_missing_reason": null
+          },
+          {
+            "id": "salt_1:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                0,
+                0.574779,
+                0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD exported pointprobe temperature, arithmetic mean of601one-second samples over7284\u20137884s.",
+            "operator_limit": "CFD pointprobe vs nativeuniform1D temperature at printed coordinate; <=0.5micrometre positionrounding, not statisticaluncertainty. Salt1terminalmean vs othernominalinstant refs explicitlydifferent.",
+            "normalization_used": 10.082915730769287,
+            "normalization_units": "K",
+            "window_s": [
+              7284,
+              7884
+            ],
+            "window_missing_reason": null
+          }
+        ]
+      },
+      {
+        "case_id": "salt_2",
+        "split": "training",
+        "matrix_pointer": "/cases/1/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt_2:mdot_pipeleg_right_02_middle:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.8875193571784155,
+                0.22933215279999997,
+                -3.234278793816365e-19
+              ],
+              "chord_error_m": 6.217249424528093e-15
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_2:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.8875193571784155,
+                0.22933215279999997,
+                -3.234278793816365e-19
+              ],
+              "chord_error_m": 6.217249424528093e-15
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Native absolute local mass flow vs same oriented CFD facezone magnitude; native mass gate mandatory; source reference instant-only.",
+            "normalization_used": 0.013198271950313006,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_2:mdot_pipeleg_lower_05_straight:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_24",
+              "local_s_m": 0.1088717948847555,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.44428452952423375,
+                -0.12291954287653417,
+                1.7303560527921265e-20
+              ],
+              "chord_error_m": 6.048324643137333e-12
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_2:mdot_pipeleg_upper_05_cooler:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_10",
+              "local_s_m": 0.1323766492817337,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.44428378720049205,
+                0.8265962495333049,
+                1.038213631509853e-19
+              ],
+              "chord_error_m": 3.6630074084905416e-12
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_2:mdot_pipeleg_left_04_test_section:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_02_quartz",
+              "local_s_m": 0.09200066196902358,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                -6.474751067998908e-20,
+                0.4485761135999999,
+                7.853633239887564e-20
+              ],
+              "chord_error_m": 2.784964477620622e-17
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          }
+        ]
+      },
+      {
+        "case_id": "salt_3",
+        "split": "training",
+        "matrix_pointer": "/cases/2/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt_3:mdot_pipeleg_right_02_middle:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.8875193571784155,
+                0.22933215279999997,
+                -3.234278793816365e-19
+              ],
+              "chord_error_m": 6.217249424528093e-15
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.132970423076927,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_3:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.8875193571784155,
+                0.22933215279999997,
+                -3.234278793816365e-19
+              ],
+              "chord_error_m": 6.217249424528093e-15
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Native absolute local mass flow vs same oriented CFD facezone magnitude; native mass gate mandatory; source reference instant-only.",
+            "normalization_used": 0.014989450818187004,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_3:mdot_pipeleg_lower_05_straight:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_24",
+              "local_s_m": 0.1088717948847555,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.44428452952423375,
+                -0.12291954287653417,
+                1.7303560527921265e-20
+              ],
+              "chord_error_m": 6.048324643137333e-12
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.132970423076927,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_3:mdot_pipeleg_upper_05_cooler:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_10",
+              "local_s_m": 0.1323766492817337,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.44428378720049205,
+                0.8265962495333049,
+                1.038213631509853e-19
+              ],
+              "chord_error_m": 3.6630074084905416e-12
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.132970423076927,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_3:mdot_pipeleg_left_04_test_section:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_02_quartz",
+              "local_s_m": 0.09200066196902358,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                -6.474751067998908e-20,
+                0.4485761135999999,
+                7.853633239887564e-20
+              ],
+              "chord_error_m": 2.784964477620622e-17
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 8.132970423076927,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          }
+        ]
+      },
+      {
+        "case_id": "salt_4",
+        "split": "training",
+        "matrix_pointer": "/cases/3/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt_4:mdot_pipeleg_right_02_middle:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.8875193571784155,
+                0.22933215279999997,
+                -3.234278793816365e-19
+              ],
+              "chord_error_m": 6.217249424528093e-15
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_4:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.8875193571784155,
+                0.22933215279999997,
+                -3.234278793816365e-19
+              ],
+              "chord_error_m": 6.217249424528093e-15
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Native absolute local mass flow vs same oriented CFD facezone magnitude; native mass gate mandatory; source reference instant-only.",
+            "normalization_used": 0.017116063287412987,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_4:mdot_pipeleg_lower_05_straight:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_24",
+              "local_s_m": 0.1088717948847555,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.44428452952423375,
+                -0.12291954287653417,
+                1.7303560527921265e-20
+              ],
+              "chord_error_m": 6.048324643137333e-12
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_4:mdot_pipeleg_upper_05_cooler:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_10",
+              "local_s_m": 0.1323766492817337,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                0.44428378720049205,
+                0.8265962495333049,
+                1.038213631509853e-19
+              ],
+              "chord_error_m": 3.6630074084905416e-12
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          },
+          {
+            "id": "salt_4:mdot_pipeleg_left_04_test_section:transport_T",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_02_quartz",
+              "local_s_m": 0.09200066196902358,
+              "field": "temperature",
+              "source_frame": "SAM(z,x,y) from CFD(x,y,z)",
+              "source_coordinate_CFD_m": [
+                -6.474751067998908e-20,
+                0.4485761135999999,
+                7.853633239887564e-20
+              ],
+              "chord_error_m": 2.784964477620622e-17
+            },
+            "source_operator": "Instant CFD signedmass-flux sensible-equivalent temperature, h_ref=Cp(T-298.15), not centerline or area-average temperature.",
+            "operator_limit": "CFD complete-facezone transport-weighted temperature vs nativeuniform1D point. Exact printed centroid-to-chord geometry does not establish fieldprofile/surface equivalence. Instant reference state with original sourcecatalogtime, no temporalmean claim.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "Instant checkpoint; no time average"
+          }
+        ]
+      },
+      {
+        "case_id": "salt2_lo5q",
+        "split": "testing",
+        "matrix_pointer": "/cases/4/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt2_lo5q:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero.",
+            "normalization_used": 0.01269025272,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt2_lo5q:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.323501,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Processed boundary-layer landmark reconstructed coretemperature t_core_k; unweighted mean over two adjacent-span landmark rows. NOT native time-series pointprobe mean.",
+            "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt2_lo5q:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.574779,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Processed boundary-layer landmark reconstructed coretemperature t_core_k; unweighted mean over two adjacent-span landmark rows. NOT native time-series pointprobe mean.",
+            "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          }
+        ]
+      },
+      {
+        "case_id": "salt2_hi5q",
+        "split": "testing",
+        "matrix_pointer": "/cases/5/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt2_hi5q:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero.",
+            "normalization_used": 0.01367903252,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt2_hi5q:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.323501,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Processed boundary-layer landmark reconstructed coretemperature t_core_k; unweighted mean over two adjacent-span landmark rows. NOT native time-series pointprobe mean.",
+            "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt2_hi5q:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.574779,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Processed boundary-layer landmark reconstructed coretemperature t_core_k; unweighted mean over two adjacent-span landmark rows. NOT native time-series pointprobe mean.",
+            "operator_limit": "Conditional physicalstation association from TP landmark at source spanend/start and retained samecaseprobe coordinate. Ray/core reconstruction differs from CFDpointprobe and nativeuniform1D. Source snapshot10275s(lo5q)/9780s(hi5q); do not call samewindow PM10 or matchfullprofile/materialinterface. Exact native point does not certify identical source wall/material geometry.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          }
+        ]
+      },
+      {
+        "case_id": "salt2_lo10q",
+        "split": "testing",
+        "matrix_pointer": "/cases/6/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt2_lo10q:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero.",
+            "normalization_used": 0.011976513833970099,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt2_lo10q:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.323501,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": [
+              14507.0,
+              14807.0
+            ],
+            "window_missing_reason": null
+          },
+          {
+            "id": "salt2_lo10q:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.574779,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": [
+              14507.0,
+              14807.0
+            ],
+            "window_missing_reason": null
+          }
+        ]
+      },
+      {
+        "case_id": "salt2_hi10q",
+        "split": "testing",
+        "matrix_pointer": "/cases/7/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt2_hi10q:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero.",
+            "normalization_used": 0.014521329606843852,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt2_hi10q:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.323501,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": [
+              13469.0,
+              13769.0
+            ],
+            "window_missing_reason": null
+          },
+          {
+            "id": "salt2_hi10q:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.574779,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 8.97046438461524,
+            "normalization_units": "K",
+            "window_s": [
+              13469.0,
+              13769.0
+            ],
+            "window_missing_reason": null
+          }
+        ]
+      },
+      {
+        "case_id": "salt4_lo10q",
+        "split": "testing",
+        "matrix_pointer": "/cases/8/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt4_lo10q:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero.",
+            "normalization_used": 0.015527853340514949,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt4_lo10q:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.323501,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": [
+              15092.0,
+              15392.0
+            ],
+            "window_missing_reason": null
+          },
+          {
+            "id": "salt4_lo10q:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.574779,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": [
+              15092.0,
+              15392.0
+            ],
+            "window_missing_reason": null
+          }
+        ]
+      },
+      {
+        "case_id": "salt4_hi10q",
+        "split": "testing",
+        "matrix_pointer": "/cases/9/admitted_flow_temperature_observation_definitions",
+        "rows": [
+          {
+            "id": "salt4_hi10q:mdot",
+            "family": "flow",
+            "units": "kg/s",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_17",
+              "local_s_m": 0.1756290598269234,
+              "field": "mass_magnitude"
+            },
+            "source_operator": "Magnitude of native CFD facezone mass sum; sourcewindow/aggregation explicit in row. Compared with nativegloballyconserved1Dmass only after massgate.",
+            "operator_limit": "Historical released terminal CFD scalar flow vs native conserved mass; native mass gate mandatory. Time windows differ from current nominal instant catalogs; same-QoI mesh uncertainty missing, not zero.",
+            "normalization_used": 0.01884380536032392,
+            "normalization_units": "kg/s",
+            "window_s": null,
+            "window_missing_reason": "No explicit interval in admitted row; retain original operator/source, do not substitute heat checkpoint"
+          },
+          {
+            "id": "salt4_hi10q:TP4",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_00",
+              "local_s_m": 0.30537880555499997,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.323501,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": [
+              15354.0,
+              15654.0
+            ],
+            "window_missing_reason": null
+          },
+          {
+            "id": "salt4_hi10q:TP5",
+            "family": "fluid_temperature",
+            "units": "K",
+            "support": {
+              "kind": "component_point",
+              "component": "pipe_04",
+              "local_s_m": 0.000571750000000093,
+              "field": "temperature",
+              "source_coordinate_CFD_m": [
+                -0.0,
+                0.574779,
+                0.0
+              ],
+              "source_coordinate_precision_m": 5e-07
+            },
+            "source_operator": "Native CFD pointprobe temperature terminal301-sample300s arithmetic mean; source release explicitly records probe index/coordinate/window.",
+            "operator_limit": "CFDpointprobe vs nativeuniform1D temperature at published rounded coordinates; <=0.5micrometre locationrounding. PM10stationarity released but same-QoI mesh uncertainty missing. Not same operator/window as PM5reconstructedraycore target.",
+            "normalization_used": 6.627807038461583,
+            "normalization_units": "K",
+            "window_s": [
+              15354.0,
+              15654.0
+            ],
+            "window_missing_reason": null
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "training": {
+        "flow": 4,
+        "fluid_temperature": 14
+      },
+      "testing": {
+        "flow": 6,
+        "fluid_temperature": 12
+      }
+    },
+    "native_selection": "Use each selected lane actual typed received outputs and original observation/operator definitions, bound through its exact case completion and source pins. Do not rerun observers or join by coefficient point alone.",
+    "terminal_result_authority": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-11_SAM-CFD-TRAIN-010_multiday_optimization/receiving/2026/12/14/final_assessment_01/RECEIPT.json",
+      "sha256": "cd7bc2ab063a5aefc3711b26577aaf156ad9fad2fa5791b3815056fe9d99097e"
+    },
+    "legacy_receiver_identity": "Per-case SAM.runtime_source_pins and EXACT_RECEIVING_COMMAND.json in frozen matrix, including the distinct nominal/constrained receiver routes.",
+    "terminal_observer_source_override": null,
+    "override_null_reason": "No new observer is selected. The accepted campaign request/result and original case receiver custody remain controlling; no transfer of legacy observations to a terminal lane by coefficient equality."
+  },
+  "identity_rules": [
+    "Keep search_00, search_01 and search_02 labels and exact freezes separate.",
+    "Shared six-case assessment is eligible only through the accepted deduplicated receipt binding all three exact freezes; report one shared execution, not three independent tests.",
+    "Byte-identical inputs, coefficients or aliases alone do not prove run/observation equivalence. Require exact command/completion/received-result and accepted cache or shared-assessment ancestry.",
+    "Do not select a winner using test errors. All six tests are retrospective, not blind validation."
+  ],
+  "weighting_contract": {
+    "source": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/REPORT.md",
+      "sha256": "625b9f8ed1ee4668a83c3c3a6e04b3998dcd4f3552fec70da2b7a298a0338dc3",
+      "bytes": 258953,
+      "missing_reason": null
+    },
+    "normalization": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-08_SAM-CFD-TRAIN-010_ten_case_comparison/reference/training/TEMPERATURE_NORMALIZATION.json",
+      "sha256": "1fb995a1b75706d9e1321c71c2b725662ed3d980bee141b58b193f0e826788c7",
+      "bytes": 10848,
+      "missing_reason": null
+    },
+    "flow": "max(abs(reference),1e-6 kg/s)",
+    "temperature": "Fixed nominal-parent six-TP engineering range; not uncertainty; raw target scale=1 is historical placeholder",
+    "objective": "For complete flow/T cohorts: two equally weighted families, equal required cases within each family, mean normalized squared error over observations within each case/family. Incomplete required groups NULL, no reduced denominator. Preserve producer order; no score calculated here.",
+    "common_master_native_support": "Separate 4 flow+5 T training subset; six flow+12 T testing. Do not substitute for native 4 flow+14 T training contract.",
+    "common_support_source": {
+      "path": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/reports/solver/2026/12/native_pbpipe_cfd_matching_audit/2026-12-08/ten_case_model_comparison/2026-12-11/master_form_equation_comparison_01/ALL_TEN_SHARED_OBSERVABLE_COMPARISON.md",
+      "sha256": "5c7164ccac36ffbbb38bfdada29d7409315cc4883aff3630a0d0111ef9036d9c",
+      "bytes": 18037,
+      "missing_reason": null
+    }
+  },
+  "comparison_supports": {
+    "native_original_training": "4 flow +14 fluid-temperature rows",
+    "native_original_testing": "6 flow +12 fluid-temperature rows",
+    "master_native_common_training": "Separate already-declared 4 flow +5 temperature subset only for cross-form comparison; never relabel as the full native objective.",
+    "master_native_common_testing": "6 flow +12 temperature rows; preserve exact operator, time and support qualifications."
+  },
+  "diagnostic_only": [
+    "wall temperature",
+    "fluid-to-wall heat transfer",
+    "exterior heat loss",
+    "source/cooler heat",
+    "pressure and reconstructed local hydraulic terms"
+  ],
+  "physical_32_mapping": null,
+  "restrictions": {
+    "new_observation_admission": false,
+    "new_score_or_metric_evaluation": false,
+    "native_calls": 0,
+    "raw_field_reads": 0,
+    "runtime_release": false,
+    "physical_validation": false
+  },
+  "typed_gaps": "Retain all frozen NULLs/reasons. Source-defined comparison eligibility does not certify surface equivalence, CFD uncertainty, supplied-cooler predictivity, native h/e equivalence or full physical validation."
+}

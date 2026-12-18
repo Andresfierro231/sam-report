@@ -1,0 +1,40 @@
+{
+  "status": "SOURCE_READINESS_COMPLETE_NO_SCIENTIFIC_ACCEPTANCE",
+  "exit_code": 0,
+  "elapsed_s": 0.39847668599395547,
+  "utc": "2026-12-18T05:15:04.659521+00:00",
+  "output": "/scratch/09748/andresfierro231/projects_scratch/Trident/andrew_WorkSpace/trident_modeling_initiative/runs/2026-12-17_OPS-TRANS-003_durable_agent_team/author_requests/2026-12-17_sam_cfd_validation_paper/operations/thermal_profiles/THERMAL_SUPPORT.json",
+  "sha256": "f04d4742694fcde739578d13925f4bbfb33e61c5fb9954da3235933f93635e9f",
+  "checks": {
+    "status": "PASS_SOURCE_SCHEMA_AND_COVERAGE_ONLY",
+    "all_ten_cases": true,
+    "all_six_tests_exposed": true,
+    "original_common_contracts_distinct": true,
+    "typed_NULL_receiving_320_endpoints": true,
+    "mixed_radius_holds_20": true,
+    "all_source_paths_exist_and_hashes_match": true,
+    "source_files_checked": 14,
+    "source_locators_checked": 1522,
+    "no_numeric_result_fields": true,
+    "physical_validation_claimed": false
+  },
+  "remaining": "Actual endpoint/profile receiving, lane/observation eligibility, dependency acceptance and numerical reporting contract remain owner decisions; no PAPER005 full acceptance",
+  "native_calls": 0,
+  "new_scores": false,
+  "locator_checks": {
+    "status": "PASS",
+    "source_json_pointers_resolve": 1486,
+    "typed_NULLs_checked": true,
+    "per_row_schema_checked": true,
+    "response_values_absent": true,
+    "physical_claims_absent": true,
+    "note": "Two compound locator strings were replaced by valid exact JSON pointers before this passing check; no scientific definitions changed."
+  },
+  "producer_scripts": {
+    "assemble_support.py": "d7cb12627b92a09957ca5e5d089b9bc87b165157833406497223454572bf4369",
+    "verify_support.py": "73db873a0b5a9a34fe7f8e6560a9bc25aac355481dea0a427fcdb450d0b71f80"
+  },
+  "declarative_schema_check": "PASS_jsonschema",
+  "schema_sha256": "1b90870e52a78b0e0e0532bd687bd4818cc4a6b024a0c9125a307b6e1c36a016",
+  "scope_limit": "Source definitions only. No all-case receiving, new observation admission, scientific lane selection, numerical grading, physical equivalence or physical validation claimed."
+}
